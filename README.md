@@ -1,4 +1,4 @@
-# PETLOXTUS — EmDash CMS Website (`petloxtus.com`)
+# PETLOXTUS — EmDash CMS Website (`chopkii.com`)
 
 Trang web chính thức của **Petloxtus Co., Ltd** được chuyển đổi hoàn toàn từ WordPress sang nền tảng **EmDash CMS (Astro + Cloudflare Workers + D1 + R2)** với bố cục B2B xuất khẩu chuẩn chỉnh theo phong cách `delamcoffee.com` và bảng màu hài hòa theo logo Petloxtus (Cam đất Terracotta `#DF7A27`, Đen than `#161412`, Kem yến mạch tự nhiên `#F7F2EA`).
 
@@ -6,7 +6,7 @@ Trang web chính thức của **Petloxtus Co., Ltd** được chuyển đổi ho
 
 ## Tính năng & Nội dung đã chuyển đổi
 
-- **Toàn bộ 71 sản phẩm thật từ `petloxtus.com`** thuộc đầy đủ **9 danh mục** (`Wood`, `Cat Tree`, `Bed`, `Clothing`, `Metal Cage`, `Silicone`, `Toys`, `Reed And Water Hyacinth`, `Plastic`), đã tối ưu toàn bộ ảnh thành định dạng WebP lưu trực tiếp trong repo (không bị lỗi ảnh khi tắt WordPress cũ).
+- **Toàn bộ 71 sản phẩm thật từ `chopkii.com`** thuộc đầy đủ **9 danh mục** (`Wood`, `Cat Tree`, `Bed`, `Clothing`, `Metal Cage`, `Silicone`, `Toys`, `Reed And Water Hyacinth`, `Plastic`), đã tối ưu toàn bộ ảnh thành định dạng WebP lưu trực tiếp trong repo (không bị lỗi ảnh khi tắt WordPress cũ).
 - **Quản trị động qua EmDash CMS (`/_emdash/admin`)**: Thêm/sửa/ẩn sản phẩm, tải ảnh mới lên Cloudflare R2, viết bài blog/tin tức (`/posts`), chỉnh sửa trang chính sách (`/privacy-policy`, `/terms-of-service`).
 - **Cổng B2B Lead Gate + Form Yêu Cầu Báo Giá (không hiển thị giá bán lẻ)** tích hợp Webhook (`PUBLIC_LEAD_WEBHOOK_URL` cho Make.com / Zapier / n8n / Google Sheets).
 - **Hỗ trợ 7 ngôn ngữ**: English, Tiếng Việt, 中文, 日本語, 한국어, Deutsch, Français.
@@ -20,7 +20,7 @@ Trang web chính thức của **Petloxtus Co., Ltd** được chuyển đổi ho
 Kiến trúc EmDash + Cloudflare + GitHub cho phép bạn và đội ngũ vận hành linh hoạt trên mọi máy tính / điện thoại mà không bị phụ thuộc vào 1 máy cố định:
 
 ### 1. Quản lý nội dung (Sản phẩm, Bài viết, Hình ảnh) từ bất kỳ máy nào
-- Sau khi deploy lên Cloudflare Workers, truy cập: **`https://petloxtus.com/_emdash/admin`**
+- Sau khi deploy lên Cloudflare Workers, truy cập: **`https://chopkii.com/_emdash/admin`**
 - **Lần đầu tiên**: Hoàn tất thiết lập chủ sở hữu bằng Passkey (Touch ID / Face ID / Windows Hello / iCloud Keychain / Google Password Manager).
 - **Dùng trên nhiều máy tính**:
   - Đăng nhập cùng tài khoản **iCloud Keychain** (Mac/iPhone) hoặc **Google Password Manager / 1Password** (Windows/Mac) để Passkey tự đồng bộ qua mọi máy, **HOẶC**
@@ -39,7 +39,7 @@ Toàn bộ mã nguồn nằm trên GitHub repository `lamduong9/lamduong95`:
 4. Vào **Settings → Variables and Secrets**, thêm:
    - `EMDASH_ENCRYPTION_KEY`: tạo ngẫu nhiên bằng lệnh `pnpm dlx emdash secrets generate`
    - `PUBLIC_LEAD_WEBHOOK_URL`: dán link Webhook Make.com / Zapier / n8n của bạn (để nhận data khách hàng từ Lead Gate và Form Báo Giá)
-5. Gắn tên miền **`petloxtus.com`** và **`www.petloxtus.com`** trong mục **Domains & Routes**.
+5. Gắn tên miền **`chopkii.com`** và **`www.chopkii.com`** trong mục **Domains & Routes**.
 6. Từ đó về sau, trên bất kỳ máy tính nào bạn chỉ cần `git pull`, chỉnh sửa và `git push` — Cloudflare sẽ tự động build và cập nhật website!
 
 #### Cách B — Deploy thủ công bằng lệnh từ bất kỳ máy tính nào

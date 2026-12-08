@@ -1,6 +1,6 @@
 /* ==========================================================================
    PETLOXTUS — Lead Gate, Silent Webhook Fetch & Interactive B2B Controls
-   Domain: petloxtus.com | Platform: EmDash CMS on Cloudflare Workers
+   Domain: chopkii.com | Platform: EmDash CMS on Cloudflare Workers
    ========================================================================== */
 
 /**
@@ -26,7 +26,7 @@ async function sendLeadToWebhook(payload) {
   const webhookUrl = getWebhookUrl();
   const enrichedPayload = {
     brand: "Petloxtus Co., Ltd",
-    domain: "petloxtus.com",
+    domain: "chopkii.com",
     timestamp: new Date().toISOString(),
     pageUrl: window.location.href,
     language: document.documentElement.lang || "en",

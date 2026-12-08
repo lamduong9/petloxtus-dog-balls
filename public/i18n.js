@@ -1,6 +1,6 @@
 /* ==========================================================================
    PETLOXTUS — Dog Ball Toys Multi-Language Dictionary (EN, VI, ZH, JA, KO, DE, FR)
-   Domain: petloxtus.com | Vietnam High-Bounce Dog Ball Toys OEM Factory
+   Domain: chopkii.com | Vietnam High-Bounce Dog Ball Toys OEM Factory
    ========================================================================== */
 
 const PETLOXTUS_TRANSLATIONS = {
