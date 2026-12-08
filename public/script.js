@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PETLOXTUS — Lead Gate, Silent Webhook Fetch & Interactive B2B Controls
+   CHOPKII — Lead Gate, Silent Webhook Fetch & Interactive B2B Controls
    Domain: chopkii.com | Platform: EmDash CMS on Cloudflare Workers
    ========================================================================== */
 
@@ -18,14 +18,14 @@ function getWebhookUrl() {
 }
 
 const STORAGE_KEYS = {
-  UNLOCKED: "petloxtus_gate_unlocked_v1",
-  PROFILE: "petloxtus_partner_profile_v1"
+  UNLOCKED: "chopkii_gate_unlocked_v1",
+  PROFILE: "chopkii_partner_profile_v1"
 };
 
 async function sendLeadToWebhook(payload) {
   const webhookUrl = getWebhookUrl();
   const enrichedPayload = {
-    brand: "Petloxtus Co., Ltd",
+    brand: "Chopkii Co., Ltd",
     domain: "chopkii.com",
     timestamp: new Date().toISOString(),
     pageUrl: window.location.href,
@@ -36,7 +36,7 @@ async function sendLeadToWebhook(payload) {
   };
 
   if (!webhookUrl) {
-    console.info("[Petloxtus Lead Webhook] Ready (set PUBLIC_LEAD_WEBHOOK_URL to enable POST):", enrichedPayload);
+    console.info("[Chopkii Lead Webhook] Ready (set PUBLIC_LEAD_WEBHOOK_URL to enable POST):", enrichedPayload);
     return { ok: true, demo: true };
   }
 
@@ -62,7 +62,7 @@ async function sendLeadToWebhook(payload) {
       });
       return { ok: true, opaque: true };
     } catch (fallbackErr) {
-      console.warn("[Petloxtus Webhook] Network error (non-blocking):", fallbackErr);
+      console.warn("[Chopkii Webhook] Network error (non-blocking):", fallbackErr);
       return { ok: false, error: fallbackErr };
     }
   }
@@ -70,19 +70,19 @@ async function sendLeadToWebhook(payload) {
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Multi-language i18n initialization
-  if (window.PetloxtusI18n) {
-    const detectedLang = window.PetloxtusI18n.detectPreferredLanguage();
-    window.PetloxtusI18n.applyLanguage(detectedLang);
+  if (window.ChopkiiI18n) {
+    const detectedLang = window.ChopkiiI18n.detectPreferredLanguage();
+    window.ChopkiiI18n.applyLanguage(detectedLang);
 
     document.querySelectorAll(".js-lang-switcher").forEach((selectEl) => {
       selectEl.addEventListener("change", (e) => {
-        window.PetloxtusI18n.applyLanguage(e.target.value);
+        window.ChopkiiI18n.applyLanguage(e.target.value);
       });
     });
   }
 
   const tr = (key, fb) =>
-    window.PetloxtusI18n && window.PetloxtusI18n.t ? window.PetloxtusI18n.t(key, fb) : fb;
+    window.ChopkiiI18n && window.ChopkiiI18n.t ? window.ChopkiiI18n.t(key, fb) : fb;
 
   // 2. B2B Lead Gate Overlay (on Homepage)
   const leadGate = document.getElementById("lead-gate");
@@ -185,7 +185,7 @@ document.addEventListener("DOMContentLoaded", () => {
         ...profile
       });
 
-      leadGateStatus.textContent = tr("msg_verified", "Verified! Welcome to Petloxtus B2B Manufacturing Portal.");
+      leadGateStatus.textContent = tr("msg_verified", "Verified! Welcome to Chopkii B2B Manufacturing Portal.");
       leadGateStatus.className = "form-status is-success";
 
       setTimeout(() => {
@@ -306,7 +306,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       quoteStatus.textContent = tr(
         "msg_quote_ok",
-        "Thank you! Your inquiry has been received. Petloxtus responds within 24 hours and provides detailed quotations within 72 hours."
+        "Thank you! Your inquiry has been received. Chopkii responds within 24 hours and provides detailed quotations within 72 hours."
       );
       quoteStatus.className = "form-status is-success";
       submitBtn.disabled = false;

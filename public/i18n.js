@@ -1,9 +1,9 @@
 /* ==========================================================================
-   PETLOXTUS — Dog Ball Toys Multi-Language Dictionary (EN, VI, ZH, JA, KO, DE, FR)
+   CHOPKII — Dog Ball Toys Multi-Language Dictionary (EN, VI, ZH, JA, KO, DE, FR)
    Domain: chopkii.com | Vietnam High-Bounce Dog Ball Toys OEM Factory
    ========================================================================== */
 
-const PETLOXTUS_TRANSLATIONS = {
+const CHOPKII_TRANSLATIONS = {
   en: {
     announcement: "VIETNAM DOG BALL TOYS OEM FACTORY • HIGH-BOUNCE NATURAL RUBBER & E-TPU • LOW MOQ 1,000 PCS • EN71, ASTM F963 & BSCI CERTIFIED",
     nav_home: "Home",
@@ -17,7 +17,7 @@ const PETLOXTUS_TRANSLATIONS = {
     nav_journal: "Journal",
     btn_quote: "Request Quote",
     hero_eyebrow: "Vietnam B2B Dog Ball Toys Factory • Direct OEM / ODM",
-    hero_desc: "Petloxtus manufactures Chuckit!-grade natural rubber and floating E-TPU dog fetch balls direct from our Vietnam factory. Sculpted X-rib jaw grip, universal 65mm ball launcher compatibility, custom dual-color Pantone molding, and low 1,000 PCS MOQ for global pet brands and retail chains.",
+    hero_desc: "Chopkii manufactures Chuckit!-grade natural rubber and floating E-TPU dog fetch balls direct from our Vietnam factory. Sculpted X-rib jaw grip, universal 65mm ball launcher compatibility, custom dual-color Pantone molding, and low 1,000 PCS MOQ for global pet brands and retail chains.",
     hero_check_1: "40%+ Higher Bounce Than Tennis Balls",
     hero_check_2: "Floats High on Water • Easy-Rinse Rubber",
     hero_check_3: "Universal 65mm (2.5\") Launcher Fit",
@@ -26,15 +26,15 @@ const PETLOXTUS_TRANSLATIONS = {
     catalog_eyebrow: "Factory-Direct Dog Ball Lineup",
     catalog_title: "High-Performance Dog Fetch Balls in Every Colorway",
     catalog_sub: "Every model is precision-molded in the universal 65mm (2.5\") standard diameter — available across multiple rubber/E-TPU densities and custom Pantone brand palettes.",
-    footer_desc: "Petloxtus Co., Ltd is a specialized Vietnam B2B manufacturer of high-bounce natural rubber and floating E-TPU dog fetch balls. Low MOQ 1,000 PCS, custom Pantone dual-color molding, and EN71 / ASTM F963 / BSCI certified export supply.",
+    footer_desc: "Chopkii Co., Ltd is a specialized Vietnam B2B manufacturer of high-bounce natural rubber and floating E-TPU dog fetch balls. Low MOQ 1,000 PCS, custom Pantone dual-color molding, and EN71 / ASTM F963 / BSCI certified export supply.",
     footer_col_lines: "Dog Ball Collections",
     footer_col_company: "Factory & Policies",
-    footer_col_desk: "Petloxtus Co., Ltd",
+    footer_col_desk: "Chopkii Co., Ltd",
     footer_journal: "Sourcing Journal (CMS)",
     footer_privacy: "Privacy Policy",
     footer_terms: "Terms of Service",
     footer_admin: "CMS Admin",
-    footer_copy: "© 2026 PETLOXTUS LTD. Vietnam Dog Ball Toys Manufacturer. All rights reserved.",
+    footer_copy: "© 2026 CHOPKII LTD. Vietnam Dog Ball Toys Manufacturer. All rights reserved.",
     footer_reset_gate: "🔒 Preview Lead Gate",
     modal_eyebrow: "Direct Vietnam Dog Ball Factory",
     modal_title: "Request B2B Factory Quote & Color Samples",
@@ -74,7 +74,7 @@ const PETLOXTUS_TRANSLATIONS = {
     nav_journal: "Tin tức",
     btn_quote: "Yêu cầu báo giá",
     hero_eyebrow: "Nhà máy sản xuất bóng đồ chơi cho chó tại Việt Nam • Trực tiếp OEM / ODM",
-    hero_desc: "Petloxtus chuyên sản xuất bóng ném cao su tự nhiên siêu nảy và bóng E-TPU nổi trên nước chuẩn chất lượng Chuckit! trực tiếp từ nhà máy Việt Nam. Rãnh bám chữ X chống trượt, tương thích cần ném 65mm, phối 2 màu Pantone theo yêu cầu và MOQ chỉ từ 1.000 quả.",
+    hero_desc: "Chopkii chuyên sản xuất bóng ném cao su tự nhiên siêu nảy và bóng E-TPU nổi trên nước chuẩn chất lượng Chuckit! trực tiếp từ nhà máy Việt Nam. Rãnh bám chữ X chống trượt, tương thích cần ném 65mm, phối 2 màu Pantone theo yêu cầu và MOQ chỉ từ 1.000 quả.",
     hero_check_1: "Độ nảy cao hơn 40% so với bóng tennis thường",
     hero_check_2: "Nổi cao trên mặt nước • Rửa sạch tức thì",
     hero_check_3: "Chuẩn size 65mm tương thích cần ném Launcher",
@@ -83,15 +83,15 @@ const PETLOXTUS_TRANSLATIONS = {
     catalog_eyebrow: "Danh mục bóng chó sản xuất trực tiếp",
     catalog_title: "Các dòng bóng ném siêu bền đủ phối màu thương mại",
     catalog_sub: "Tất cả mẫu bóng sử dụng khuôn rãnh X 2 màu chuẩn đường kính 65mm (2.5\") — nhiều độ cứng cao su/E-TPU và phối màu Pantone theo bộ nhận diện thương hiệu của bạn.",
-    footer_desc: "Petloxtus Co., Ltd là nhà máy Việt Nam chuyên sản xuất & xuất khẩu B2B bóng đồ chơi cao su tự nhiên và E-TPU cho chó. MOQ thấp 1.000 quả, đúc 2 màu Pantone & khắc logo khuôn, đạt chuẩn EN71 / ASTM F963 / BSCI.",
+    footer_desc: "Chopkii Co., Ltd là nhà máy Việt Nam chuyên sản xuất & xuất khẩu B2B bóng đồ chơi cao su tự nhiên và E-TPU cho chó. MOQ thấp 1.000 quả, đúc 2 màu Pantone & khắc logo khuôn, đạt chuẩn EN71 / ASTM F963 / BSCI.",
     footer_col_lines: "Dòng sản phẩm bóng chó",
     footer_col_company: "Nhà máy & Chính sách",
-    footer_col_desk: "Công ty TNHH Petloxtus",
+    footer_col_desk: "Công ty TNHH Chopkii",
     footer_journal: "Tin tức ngành (CMS)",
     footer_privacy: "Chính sách bảo mật",
     footer_terms: "Điều khoản dịch vụ",
     footer_admin: "Quản trị CMS",
-    footer_copy: "© 2026 PETLOXTUS LTD. Nhà máy sản xuất bóng đồ chơi cho chó Việt Nam.",
+    footer_copy: "© 2026 CHOPKII LTD. Nhà máy sản xuất bóng đồ chơi cho chó Việt Nam.",
     footer_reset_gate: "🔒 Xem thử cổng Lead Gate",
     modal_eyebrow: "Nhà máy sản xuất bóng chó trực tiếp Việt Nam",
     modal_title: "Yêu cầu báo giá sỉ & bộ mẫu màu",
@@ -116,7 +116,7 @@ const PETLOXTUS_TRANSLATIONS = {
     err_email: "Vui lòng nhập địa chỉ email hợp lệ.",
     err_phone: "Vui lòng nhập số điện thoại / WhatsApp hợp lệ.",
     msg_sending: "Đang gửi yêu cầu báo giá...",
-    msg_quote_sent: "Đã nhận yêu cầu! Bộ phận xuất khẩu Petloxtus sẽ phản hồi trong vòng 24 giờ.",
+    msg_quote_sent: "Đã nhận yêu cầu! Bộ phận xuất khẩu Chopkii sẽ phản hồi trong vòng 24 giờ.",
   },
   zh: {
     announcement: "越南高弹宠物狗球玩具OEM工厂 • 天然橡胶与浮水E-TPU • 1,000只低起订量 • EN71 / ASTM F963 / BSCI认证",
@@ -131,7 +131,7 @@ const PETLOXTUS_TRANSLATIONS = {
     nav_journal: "行业资讯",
     btn_quote: "获取报价",
     hero_eyebrow: "越南B2B宠物狗球玩具工厂 • 源头OEM / ODM",
-    hero_desc: "Petloxtus越南工厂专注生产Chuckit!级高弹天然橡胶狗球与浮水E-TPU宠物球。立体X型防滑纹、通用65mm抛球器尺寸、双色潘通定制，1,000只起订直供全球宠物品牌。",
+    hero_desc: "Chopkii越南工厂专注生产Chuckit!级高弹天然橡胶狗球与浮水E-TPU宠物球。立体X型防滑纹、通用65mm抛球器尺寸、双色潘通定制，1,000只起订直供全球宠物品牌。",
     hero_cta_1: "获取工厂报价与色样",
     catalog_eyebrow: "源头工厂宠物球系列",
     catalog_title: "全配色高性能宠物巡回球系列",
@@ -216,32 +216,32 @@ const PETLOXTUS_TRANSLATIONS = {
   },
 };
 
-window.PetloxtusI18n = {
+window.ChopkiiI18n = {
   currentLang: "en",
 
   detectPreferredLanguage() {
-    const saved = localStorage.getItem("petloxtus_lang_v2");
-    if (saved && PETLOXTUS_TRANSLATIONS[saved]) return saved;
+    const saved = localStorage.getItem("chopkii_lang_v2");
+    if (saved && CHOPKII_TRANSLATIONS[saved]) return saved;
     return "en";
   },
 
   t(key, fallback) {
-    const dict = PETLOXTUS_TRANSLATIONS[this.currentLang] || PETLOXTUS_TRANSLATIONS.en;
-    return dict[key] || PETLOXTUS_TRANSLATIONS.en[key] || fallback || key;
+    const dict = CHOPKII_TRANSLATIONS[this.currentLang] || CHOPKII_TRANSLATIONS.en;
+    return dict[key] || CHOPKII_TRANSLATIONS.en[key] || fallback || key;
   },
 
   applyLanguage(lang) {
-    const chosen = PETLOXTUS_TRANSLATIONS[lang] ? lang : "en";
+    const chosen = CHOPKII_TRANSLATIONS[lang] ? lang : "en";
     this.currentLang = chosen;
-    localStorage.setItem("petloxtus_lang_v2", chosen);
+    localStorage.setItem("chopkii_lang_v2", chosen);
     document.documentElement.lang = chosen;
 
     document.querySelectorAll(".js-lang-switcher").forEach((sel) => {
       sel.value = chosen;
     });
 
-    const dict = PETLOXTUS_TRANSLATIONS[chosen];
-    const enDict = PETLOXTUS_TRANSLATIONS.en;
+    const dict = CHOPKII_TRANSLATIONS[chosen];
+    const enDict = CHOPKII_TRANSLATIONS.en;
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");

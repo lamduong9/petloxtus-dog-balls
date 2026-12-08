@@ -1,6 +1,6 @@
-# PETLOXTUS — EmDash CMS Website (`chopkii.com`)
+# CHOPKII — EmDash CMS Website (`chopkii.com`)
 
-Trang web chính thức của **Petloxtus Co., Ltd** được chuyển đổi hoàn toàn từ WordPress sang nền tảng **EmDash CMS (Astro + Cloudflare Workers + D1 + R2)** với bố cục B2B xuất khẩu chuẩn chỉnh theo phong cách `delamcoffee.com` và bảng màu hài hòa theo logo Petloxtus (Cam đất Terracotta `#DF7A27`, Đen than `#161412`, Kem yến mạch tự nhiên `#F7F2EA`).
+Trang web chính thức của **Chopkii Co., Ltd** được chuyển đổi hoàn toàn từ WordPress sang nền tảng **EmDash CMS (Astro + Cloudflare Workers + D1 + R2)** với bố cục B2B xuất khẩu chuẩn chỉnh theo phong cách `delamcoffee.com` và bảng màu hài hòa theo logo Chopkii (Cam đất Terracotta `#DF7A27`, Đen than `#161412`, Kem yến mạch tự nhiên `#F7F2EA`).
 
 ---
 
@@ -59,4 +59,4 @@ pnpm dev
 pnpm run deploy
 ```
 
-> Lưu ý: Ở lần deploy đầu tiên, Wrangler tự động tạo Cloudflare D1 database (`petloxtus-emdash`) và R2 bucket (`petloxtus-media`) theo cấu hình trong `wrangler.jsonc`. Khi bạn mở website lần đầu tiên, EmDash sẽ tự động nạp toàn bộ 71 sản phẩm, 3 bài viết mẫu và các trang chính sách từ `seed/seed.json` vào cơ sở dữ liệu D1.
+> Lưu ý: Ở lần deploy đầu tiên, Wrangler tự động tạo Cloudflare D1 database (`chopkii-emdash`) và R2 bucket (`chopkii-media`) theo cấu hình trong `wrangler.jsonc`. Khi bạn mở website lần đầu tiên, EmDash sẽ tự động nạp toàn bộ 71 sản phẩm, 3 bài viết mẫu và các trang chính sách từ `seed/seed.json` vào cơ sở dữ liệu D1.

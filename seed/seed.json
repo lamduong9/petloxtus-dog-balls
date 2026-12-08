@@ -2,12 +2,12 @@
   "$schema": "https://emdashcms.com/seed.schema.json",
   "version": "1",
   "meta": {
-    "name": "Petloxtus Dog Ball Toys — B2B Export & OEM CMS",
+    "name": "Chopkii Dog Ball Toys — B2B Export & OEM CMS",
     "description": "Vietnam B2B & OEM/ODM Manufacturer Specializing Exclusively in High-Bounce Performance Dog Fetch Balls (Natural Rubber, E-TPU, Water-Floating, Glow & Heavy Chewer).",
-    "author": "Petloxtus Co., Ltd"
+    "author": "Chopkii Co., Ltd"
   },
   "settings": {
-    "title": "Petloxtus",
+    "title": "Chopkii",
     "tagline": "Vietnam High-Bounce Dog Ball Toys Manufacturer — OEM/ODM Export Factory"
   },
   "collections": [
@@ -250,14 +250,14 @@
   ],
   "bylines": [
     {
-      "id": "byline-petloxtus",
-      "slug": "petloxtus-export-desk",
-      "displayName": "Petloxtus Export Desk"
+      "id": "byline-chopkii",
+      "slug": "chopkii-export-desk",
+      "displayName": "Chopkii Export Desk"
     },
     {
       "id": "byline-product",
-      "slug": "petloxtus-product-team",
-      "displayName": "Petloxtus Product Team"
+      "slug": "chopkii-product-team",
+      "displayName": "Chopkii Product Team"
     }
   ],
   "menus": [
@@ -327,7 +327,7 @@
       "widgets": [
         {
           "type": "content",
-          "title": "About Petloxtus",
+          "title": "About Chopkii",
           "content": [
             {
               "_type": "block",
@@ -337,7 +337,7 @@
                 {
                   "_type": "span",
                   "_key": "fw1",
-                  "text": "Petloxtus Co., Ltd — One-Stop Vietnam Custom Pet Product Manufacturer & Sourcing. No. 10, Quy Nhat Town, Ninh Binh, Viet Nam. Email: info@chopkii.com | Tel/WhatsApp: (+84) 977-654-455."
+                  "text": "Chopkii Co., Ltd — One-Stop Vietnam Custom Pet Product Manufacturer & Sourcing. No. 10, Quy Nhat Town, Ninh Binh, Viet Nam. Email: info@chopkii.com | Tel/WhatsApp: (+84) 977-654-455."
                 }
               ]
             }
@@ -354,7 +354,7 @@
         "slug": "ultra-fetch-ball-signature-orange-navy",
         "status": "published",
         "data": {
-          "title": "Petloxtus Ultra Fetch Ball — Signature Orange & Deep Navy",
+          "title": "Chopkii Ultra Fetch Ball — Signature Orange & Deep Navy",
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 1,
@@ -449,7 +449,7 @@
         "slug": "ultra-fetch-ball-pastel-sky-pink",
         "status": "published",
         "data": {
-          "title": "Petloxtus Ultra Fetch Ball — Sky Blue & Blush Pink",
+          "title": "Chopkii Ultra Fetch Ball — Sky Blue & Blush Pink",
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 2,
@@ -544,7 +544,7 @@
         "slug": "all-terrain-fetch-ball-volt-lime-charcoal",
         "status": "published",
         "data": {
-          "title": "Petloxtus All-Terrain Fetch Ball — Volt Lime & Matte Charcoal",
+          "title": "Chopkii All-Terrain Fetch Ball — Volt Lime & Matte Charcoal",
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 3,
@@ -639,7 +639,7 @@
         "slug": "hydro-float-water-fetch-ball-aqua-coral",
         "status": "published",
         "data": {
-          "title": "Petloxtus Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral",
+          "title": "Chopkii Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral",
           "category": "Water & Floating",
           "featured": true,
           "sort_order": 4,
@@ -734,7 +734,7 @@
         "slug": "acoustic-whistler-fetch-ball-yellow-cobalt",
         "status": "published",
         "data": {
-          "title": "Petloxtus Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue",
+          "title": "Chopkii Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue",
           "category": "Sound & Glow",
           "featured": true,
           "sort_order": 5,
@@ -829,7 +829,7 @@
         "slug": "max-glow-night-fetch-ball-luminescent-mint",
         "status": "published",
         "data": {
-          "title": "Petloxtus Max-Glow Night Fetch Ball — Luminescent Mint & Slate",
+          "title": "Chopkii Max-Glow Night Fetch Ball — Luminescent Mint & Slate",
           "category": "Sound & Glow",
           "featured": true,
           "sort_order": 6,
@@ -924,7 +924,7 @@
         "slug": "heavy-chewer-tough-ball-crimson-obsidian",
         "status": "published",
         "data": {
-          "title": "Petloxtus Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black",
+          "title": "Chopkii Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black",
           "category": "Heavy Chewer",
           "featured": true,
           "sort_order": 7,
@@ -1019,7 +1019,7 @@
         "slug": "soft-bounce-fetch-ball-lavender-sage-mint",
         "status": "published",
         "data": {
-          "title": "Petloxtus Soft-Bounce Pastel Ball — Lilac Lavender & Sage Mint",
+          "title": "Chopkii Soft-Bounce Pastel Ball — Lilac Lavender & Sage Mint",
           "category": "Ultra Rubber",
           "featured": false,
           "sort_order": 8,
@@ -1090,7 +1090,7 @@
         "slug": "4-color-retail-value-pack-custom-pantone-oem",
         "status": "published",
         "data": {
-          "title": "Petloxtus 4-Color Retail Value Pack & Custom Pantone OEM Kit",
+          "title": "Chopkii 4-Color Retail Value Pack & Custom Pantone OEM Kit",
           "category": "Multipacks & OEM",
           "featured": true,
           "sort_order": 9,
@@ -1270,7 +1270,7 @@
                 {
                   "_type": "span",
                   "_key": "post1_6s",
-                  "text": "Every Petloxtus dog ball compound is formulated 100% free of BPA, phthalates, and abrasive tennis-ball fiberglass felt, with batch testing support for EN71, ASTM F963, REACH, and CPSIA standards."
+                  "text": "Every Chopkii dog ball compound is formulated 100% free of BPA, phthalates, and abrasive tennis-ball fiberglass felt, with batch testing support for EN71, ASTM F963, REACH, and CPSIA standards."
                 }
               ]
             }
@@ -1286,7 +1286,7 @@
           ]
         },
         "bylines": [
-          "petloxtus-team"
+          "chopkii-team"
         ]
       },
       {
@@ -1353,7 +1353,7 @@
                 {
                   "_type": "span",
                   "_key": "post2_4s",
-                  "text": "At Petloxtus Vietnam, buyers can pair custom Pantone body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."
+                  "text": "At Chopkii Vietnam, buyers can pair custom Pantone body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."
                 }
               ]
             }
@@ -1369,7 +1369,7 @@
           ]
         },
         "bylines": [
-          "petloxtus-team"
+          "chopkii-team"
         ]
       },
       {
@@ -1412,7 +1412,7 @@
                 {
                   "_type": "span",
                   "_key": "post3_2s",
-                  "text": "Sourcing direct from Petloxtus eliminates multi-layer trading commissions while giving importers transparent Certificate of Origin documentation, strict batch QC on wall thickness and rebound height, and signed NDAs safeguarding proprietary molds."
+                  "text": "Sourcing direct from Chopkii eliminates multi-layer trading commissions while giving importers transparent Certificate of Origin documentation, strict batch QC on wall thickness and rebound height, and signed NDAs safeguarding proprietary molds."
                 }
               ]
             }
@@ -1428,7 +1428,7 @@
           ]
         },
         "bylines": [
-          "petloxtus-team"
+          "chopkii-team"
         ]
       }
     ],
@@ -1438,7 +1438,7 @@
         "slug": "about",
         "status": "published",
         "data": {
-          "title": "About Petloxtus — Vietnam Dog Ball Toys Factory",
+          "title": "About Chopkii — Vietnam Dog Ball Toys Factory",
           "content": [
             {
               "_type": "block",
@@ -1460,7 +1460,7 @@
                 {
                   "_type": "span",
                   "_key": "about_1s",
-                  "text": "Petloxtus Co., Ltd is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and E-TPU dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."
+                  "text": "Chopkii Co., Ltd is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and E-TPU dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."
                 }
               ]
             },
@@ -2132,7 +2132,7 @@
                 {
                   "_type": "span",
                   "_key": "tos_9s",
-                  "text": "Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to PETLOXTUS, No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"
+                  "text": "Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to CHOPKII, No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"
                 }
               ]
             },

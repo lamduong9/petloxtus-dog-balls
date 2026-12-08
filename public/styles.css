@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PETLOXTUS — Vietnam High-Bounce Dog Ball Toys Manufacturer & OEM Factory
+   CHOPKII — Vietnam High-Bounce Dog Ball Toys Manufacturer & OEM Factory
    Design Direction: Athletic Outdoor Fetch (Chuckit!-inspired high-energy B2B)
    Palette: Obsidian Charcoal (#0E131A), Clean Studio White (#FFFFFF),
             Cool Athletic Mist (#F3F6FA), High-Vis Fetch Orange (#F26522)
@@ -7,7 +7,7 @@
    ========================================================================== */
 
 :root {
-  /* Core Athletic Brand Palette — Petloxtus Logo Orange + Outdoor Fetch Energy */
+  /* Core Athletic Brand Palette — Chopkii Logo Orange + Outdoor Fetch Energy */
   --ink-950:      #0E131A;
   --ink-900:      #171E28;
   --ink-800:      #263040;
@@ -1396,7 +1396,7 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
-   7B. ABOUT PETLOXTUS (JOURNEY, MISSION & WHY PARTNER WITH US)
+   7B. ABOUT CHOPKII (JOURNEY, MISSION & WHY PARTNER WITH US)
    ========================================================================== */
 .about-journey-grid {
   display: grid;
@@ -1586,7 +1586,7 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
-   9. 6-STEP PRODUCTION PROCESS OF PETLOXTUS
+   9. 6-STEP PRODUCTION PROCESS OF CHOPKII
    ========================================================================== */
 .steps-grid {
   display: grid;
@@ -2251,7 +2251,7 @@ body.modal-open .whatsapp-float {
   transform: none;
 }
 
-/* Journal / Sourcing Blog Grid (Unified Petloxtus Theme) */
+/* Journal / Sourcing Blog Grid (Unified Chopkii Theme) */
 .journal-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

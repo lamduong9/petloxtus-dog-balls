@@ -29,7 +29,7 @@ export const CATEGORY_ORDER = [
 ] as const;
 
 // Legacy multi-category pet products from the old WordPress import — hidden so the
-// storefront remains 100% focused on Petloxtus Dog Ball Toys even before clearing old D1 rows.
+// storefront remains 100% focused on Chopkii Dog Ball Toys even before clearing old D1 rows.
 const LEGACY_CATEGORIES = new Set([
   "Wood",
   "Cat Tree",
