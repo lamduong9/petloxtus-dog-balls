@@ -3,17 +3,18 @@ interface Props {
   defaultProduct?: string;
 }
 
-const { defaultProduct = "Full B2B Factory Catalog & Price Sheet" } = Astro.props;
+const { defaultProduct = "Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit" } = Astro.props;
 ---
 
 <div id="quote-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal-dialog">
     <button type="button" class="modal-close js-close-quote" aria-label="Close modal">&times;</button>
-    <span class="eyebrow" data-i18n="modal_eyebrow">Direct Vietnam Factory Desk</span>
-    <h3 id="modal-title" data-i18n="modal_title">Get Advice &amp; the Latest B2B Quotes</h3>
+    <span class="eyebrow" data-i18n="modal_eyebrow">Direct Vietnam Dog Ball Factory</span>
+    <h3 id="modal-title" data-i18n="modal_title">Request B2B Factory Quote &amp; Color Samples</h3>
     <p data-i18n="modal_desc">
-      Share your target product, order quantity, material or OEM packaging specs. We reply within 24 hours and send complete quotations within 72 hours.
+      Share your target ball model, Pantone colors, size (S/M/L/XL), logo embossing, or retail pack specs. We reply within 24 hours with factory FOB/CIF pricing and 7–10 day sample timelines.
     </p>
+
     <form id="quote-form" class="form-grid">
       <div class="form-row-2">
         <div class="form-group">
@@ -38,7 +39,7 @@ const { defaultProduct = "Full B2B Factory Catalog & Price Sheet" } = Astro.prop
             id="quote-port"
             class="form-control"
             data-i18n-placeholder="ph_port"
-            placeholder="e.g. USA, Germany, Australia, Japan"
+            placeholder="e.g. USA, Germany, UK, Australia, Japan"
             required
           />
         </div>
@@ -46,54 +47,69 @@ const { defaultProduct = "Full B2B Factory Catalog & Price Sheet" } = Astro.prop
 
       <div class="form-row-2">
         <div class="form-group">
-          <label for="quote-product" data-i18n="lbl_product">Product / Category</label>
+          <label for="quote-product" data-i18n="lbl_product">Dog Ball Model / Collection</label>
           <select id="quote-product" class="form-control">
-            <option value="Full B2B Factory Catalog & Price Sheet" selected={defaultProduct === "Full B2B Factory Catalog & Price Sheet"} data-i18n="opt_full_quote">
-              Full B2B Factory Catalog &amp; Price Sheet
+            <option
+              value="Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit"
+              selected={defaultProduct === "Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit"}
+              data-i18n="opt_full_quote"
+            >
+              Full Dog Ball Catalog &amp; Color Sample Kit
             </option>
-            <option value="Wood Pet Accessories">Wood Pet Accessories</option>
-            <option value="Cat Trees & Towers">Cat Trees &amp; Towers</option>
-            <option value="Pet Beds & Sofas">Pet Beds &amp; Sofas</option>
-            <option value="Pet Clothing & Apparel">Pet Clothing &amp; Apparel</option>
-            <option value="Metal Cages & Crates">Metal Cages &amp; Crates</option>
-            <option value="Silicone Feeders & Mats">Silicone Feeders &amp; Mats</option>
-            <option value="E-TPU & Chew Toys">E-TPU &amp; Chew Toys</option>
-            <option value="Reed & Water Hyacinth">Reed &amp; Water Hyacinth</option>
-            <option value="Plastic Pet Essentials">Plastic Pet Essentials</option>
-            <option value="Custom OEM / ODM Project & NDA" data-i18n="opt_oem_custom">
-              Custom OEM / ODM Project &amp; NDA
+            <option value="Petloxtus Ultra Fetch Ball — Signature Orange & Deep Navy">
+              Ultra Fetch Ball — Orange &amp; Deep Navy
             </option>
-            <option value="Custom Sample Kit (7–10 Days)" data-i18n="opt_samples">
-              Custom Sample Kit (7–10 Days)
+            <option value="Petloxtus Ultra Fetch Ball — Sky Blue & Blush Pink">
+              Ultra Fetch Ball — Sky Blue &amp; Blush Pink
+            </option>
+            <option value="Petloxtus All-Terrain Fetch Ball — Volt Lime & Matte Charcoal">
+              All-Terrain Ball — Volt Lime &amp; Charcoal
+            </option>
+            <option value="Petloxtus Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral">
+              Hydro-Float Ball — Aqua Teal &amp; Coral
+            </option>
+            <option value="Petloxtus Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue">
+              Acoustic Whistler Ball — Yellow &amp; Cobalt
+            </option>
+            <option value="Petloxtus Max-Glow Night Fetch Ball — Luminescent Mint & Slate">
+              Max-Glow Night Ball — Luminescent Mint
+            </option>
+            <option value="Petloxtus Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black">
+              Heavy-Chewer Tough Ball — Crimson &amp; Black
+            </option>
+            <option value="Petloxtus Soft-Bounce Pastel Ball — Lilac Lavender & Sage Mint">
+              Soft-Bounce Pastel Ball — Lavender &amp; Mint
+            </option>
+            <option value="Petloxtus 4-Color Retail Value Pack & Custom Pantone OEM Kit">
+              4-Color Retail Value Pack / Custom Pantone OEM
             </option>
           </select>
         </div>
-
         <div class="form-group">
           <label for="quote-volume" data-i18n="lbl_volume">Estimated Order Quantity</label>
           <select id="quote-volume" class="form-control">
-            <option value="Custom Sample Request (7–10 Days)" data-i18n="vol_1">Custom Sample Request (7–10 Days)</option>
-            <option value="Low MOQ Trial (500 – 1,000 PCS)" data-i18n="vol_2">Low MOQ Trial (500 – 1,000 PCS)</option>
-            <option value="Wholesale Order (1,000 – 5,000 PCS)" data-i18n="vol_3">Wholesale Order (1,000 – 5,000 PCS)</option>
+            <option value="Color Sample Kit (7–10 Days)" data-i18n="vol_1">Color Sample Kit (7–10 Days)</option>
+            <option value="Low MOQ Trial (1,000 – 3,000 PCS)" data-i18n="vol_2">Low MOQ Trial (1,000 – 3,000 PCS)</option>
+            <option value="Wholesale Run (3,000 – 10,000 PCS)" data-i18n="vol_3">Wholesale Run (3,000 – 10,000 PCS)</option>
             <option value="Full Container (20ft / 40ft FCL)" data-i18n="vol_4">Full Container (20ft / 40ft FCL)</option>
-            <option value="Ongoing OEM / Private Label Program" data-i18n="vol_5">Ongoing OEM / Private Label Program</option>
+            <option value="Custom Mold & Private Label Program" data-i18n="vol_5">Custom Mold &amp; Private Label Program</option>
           </select>
         </div>
       </div>
 
       <div class="form-group">
-        <label for="quote-notes" data-i18n="lbl_notes">Custom Specs (Size, Material, Artwork, Packaging, NDA)</label>
+        <label for="quote-notes" data-i18n="lbl_notes">Custom Specs (Sizes S/M/L/XL, Pantone Codes, Logo Embossing, Retail Pack)</label>
         <textarea
           id="quote-notes"
           rows="3"
           class="form-control"
           data-i18n-placeholder="ph_notes"
-          placeholder="Tell us dimensions, wood/fabric/silicone material, custom logo engraving, kraft labels, or target shipping date..."
+          placeholder="Tell us target diameters (50/65/75/89mm), Shore hardness (50A/55A/65A), Pantone body & X-rib colors, embossed logo, or 2-pack / 4-pack retail box requirements..."
         ></textarea>
       </div>
 
       <button type="submit" class="btn btn--brand btn--full" data-i18n="modal_submit">
-        Send Quotation Request
+        Send Factory Quote Request
       </button>
       <div id="quote-status" class="form-status" aria-live="polite"></div>
     </form>

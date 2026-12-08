@@ -24,7 +24,7 @@ if (!product) {
 if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
 
 const related = allProducts
-  .filter((p) => p.slug !== product.slug && p.category === product.category)
+  .filter((p) => p.slug !== product.slug)
   .slice(0, 3);
 
 const webhookUrl = resolveWebhookUrl(Astro.locals);
@@ -34,7 +34,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
 <html lang="en">
   <head>
     <HeadMeta
-      title={`${product.title} — Petloxtus Export | petloxtus.com`}
+      title={`${product.title} — Petloxtus Dog Ball OEM | petloxtus.com`}
       description={product.shortDescription || `${product.title} manufactured in Vietnam by Petloxtus Co., Ltd.`}
       ogImage={product.primaryImage}
     />
@@ -45,9 +45,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     <main class="detail-wrap">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/" data-i18n="nav_home">Home</a>
+          <a href="/">Home</a>
           <span>/</span>
-          <a href="/products" data-i18n="nav_products">Products</a>
+          <a href="/products">Dog Balls</a>
           <span>/</span>
           <a href={`/products?category=${encodeURIComponent(product.category)}`}>{product.category}</a>
           <span>/</span>
@@ -56,12 +56,13 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
 
         <div class="detail-grid">
           <div>
-            <div class="detail-media">
+            <div class="detail-media" style="background:#FFFFFF; padding: 20px;">
               <img
                 id="detail-main-img"
                 src={product.primaryImage}
                 alt={product.title}
                 class="detail-media__main"
+                style="object-fit: contain;"
               />
             </div>
 
@@ -74,7 +75,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                     data-src={src}
                     aria-label={`View image ${idx + 1}`}
                   >
-                    <img src={src} alt={`${product.title} view ${idx + 1}`} loading="lazy" />
+                    <img src={src} alt={`${product.title} view ${idx + 1}`} />
                   </button>
                 ))}
               </div>
@@ -82,8 +83,16 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           </div>
 
           <div>
-            <span class="eyebrow">{product.category}</span>
-            <h1 class="section-title" style="margin-bottom: 16px; font-size: clamp(1.95rem, 3.2vw, 2.75rem);">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
+              <span class="eyebrow" style="margin:0;">{product.category}</span>
+              <span class="ball-swatch-pair">
+                <span class="ball-swatch-dot" style={`background:${product.swatches[0]};`}></span>
+                <span class="ball-swatch-dot" style={`background:${product.swatches[1]};`}></span>
+                <span>Custom Pantone Available</span>
+              </span>
+            </div>
+
+            <h1 class="section-title detail-title" style="margin-bottom: 16px; font-size: clamp(2.1rem, 3.6vw, 3.1rem);">
               {product.title}
             </h1>
             <p class="section-subtitle" style="margin-bottom: 20px;">
@@ -97,100 +106,94 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
             </div>
 
             <div class="detail-specs-box">
-              <h4 data-i18n="detail_readiness">Factory Export &amp; OEM Readiness</h4>
-              <ul>
-                <li>
-                  <strong data-i18n="detail_spec_1_b">Pricing Terms:</strong>{" "}
-                  <span data-i18n="detail_spec_1_t">
-                    Factory-Direct B2B Quotation Only (FOB Hai Phong / Cat Lai or CIF / Air)
-                  </span>
-                </li>
-                <li>
-                  <strong data-i18n="detail_spec_2_b">MOQ &amp; Customization:</strong>{" "}
-                  <span data-i18n="detail_spec_2_t">
-                    Low MOQ (1,000 PCS) • Custom size, color, wood/material &amp; private-label packaging
-                  </span>
-                </li>
-                <li>
-                  <strong data-i18n="detail_spec_3_b">Certifications:</strong>{" "}
-                  <span data-i18n="detail_spec_3_t">
-                    BSCI, IEPT, CVS, Walmart (FCCA &amp; SCS), Sedex, FSC, ISO9001, GSV
-                  </span>
-                </li>
-                <li>
-                  <strong data-i18n="detail_spec_4_b">Samples &amp; Lead Time:</strong>{" "}
-                  <span data-i18n="detail_spec_4_t">
-                    Samples in 7–10 days • Bulk production 30–45 business days • 95–98% similarity
-                  </span>
-                </li>
-              </ul>
+              <h4>B2B Dog Ball Factory Specifications</h4>
+              <div class="detail-spec-row">
+                <span>Sizes Available</span>
+                <strong>S (50mm) • M (65mm Launcher Fit) • L (75mm) • XL (89mm)</strong>
+              </div>
+              <div class="detail-spec-row">
+                <span>MOQ &amp; Trade Terms</span>
+                <strong>{product.moq} • FOB Vietnam / CIF Worldwide</strong>
+              </div>
+              <div class="detail-spec-row">
+                <span>OEM Customization</span>
+                <strong>Pantone Body + X-Rib Colors • Embossed Logo • 2/4-Pack Retail Boxes</strong>
+              </div>
+              <div class="detail-spec-row">
+                <span>Safety Compliance</span>
+                <strong>BPA/Phthalate-Free • EN71, ASTM F963, REACH, BSCI, ISO 9001</strong>
+              </div>
+              <div class="detail-spec-row">
+                <span>Sample Lead Time</span>
+                <strong>3–5 Days Stock Kit • 7–10 Days Custom Pantone Samples</strong>
+              </div>
             </div>
 
-            <div style="display:flex; gap:14px; flex-wrap:wrap;">
+            <div class="detail-actions">
               <button
                 type="button"
                 class="btn btn--brand js-open-quote"
                 data-product={product.title}
-                data-i18n="btn_req_quote"
               >
-                Request Quote
+                Request Quote for This Model
               </button>
-              <a href="/products" class="btn btn--outline" data-i18n="btn_back_products">
-                ← Back to All Products
+              <a
+                href={`https://wa.me/84977654455?text=${encodeURIComponent(`Hello Petloxtus, I would like B2B FOB pricing and color samples for: ${product.title}`)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline"
+              >
+                WhatsApp Factory Desk
               </a>
             </div>
+
+            {product.description.length > 0 && (
+              <div class="detail-prose">
+                <PortableText value={product.description} />
+              </div>
+            )}
           </div>
         </div>
 
-        <!-- Full Product Description migrated from petloxtus.com -->
-        {product.description.length > 0 && (
-          <section class="detail-rich-description" aria-label="Full Product Specifications">
-            <span class="eyebrow">Full Product Specifications &amp; Details</span>
-            <PortableText value={product.description} />
-          </section>
-        )}
-
-        <!-- Related Products in Same Category -->
         {related.length > 0 && (
-          <section style="margin-top: 68px;">
-            <div class="catalog-header" style="margin-bottom: 28px;">
+          <section style="margin-top: 76px; padding-top: 56px; border-top: 1px solid var(--border-subtle);">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:28px;">
               <div>
-                <span class="eyebrow">More in {product.category}</span>
-                <h2 class="section-title" style="font-size: clamp(1.8rem, 3vw, 2.4rem);">
-                  Related Pet Products
-                </h2>
+                <span class="eyebrow">More Colorways &amp; Performance Lines</span>
+                <h2 class="section-title" style="margin:0;">Other Dog Ball Models</h2>
               </div>
-              <a href={`/products?category=${encodeURIComponent(product.category)}`} class="btn btn--outline btn--sm">
-                View All {product.category} →
-              </a>
+              <a href="/products" class="btn btn--outline btn--sm">View All {allProducts.length} Models →</a>
             </div>
 
-            <div class="product-grid product-grid--3">
-              {related.map((item) => (
+            <div class="catalog-grid">
+              {related.map((rel) => (
                 <article class="product-card">
-                  <div class="product-card__media">
-                    <a href={`/products/${item.slug}`}>
-                      <img src={item.primaryImage} alt={item.title} loading="lazy" />
-                    </a>
-                    <span class="product-card__tag">{item.category}</span>
-                  </div>
+                  <a href={`/products/${rel.slug}`} class="product-card__media">
+                    <img src={rel.primaryImage} alt={rel.title} />
+                    <span class="product-card__badge">{rel.category}</span>
+                  </a>
                   <div class="product-card__body">
-                    <h3>
-                      <a href={`/products/${item.slug}`}>{item.title}</a>
-                    </h3>
-                    <p class="product-card__desc">{item.shortDescription}</p>
+                    <div class="ball-swatch-row">
+                      <span class="ball-swatch-pair">
+                        <span class="ball-swatch-dot" style={`background:${rel.swatches[0]};`}></span>
+                        <span class="ball-swatch-dot" style={`background:${rel.swatches[1]};`}></span>
+                        <span>Dual-Tone Mold</span>
+                      </span>
+                    </div>
+                    <h3><a href={`/products/${rel.slug}`}>{rel.title}</a></h3>
+                    <p class="product-card__desc">{rel.shortDescription}</p>
                     <div class="product-card__footer">
-                      <a href={`/products/${item.slug}`} class="spec-link" data-i18n="btn_details">
-                        Details
-                      </a>
-                      <button
-                        type="button"
-                        class="btn btn--brand btn--sm js-open-quote"
-                        data-product={item.title}
-                        data-i18n="btn_req_quote"
-                      >
-                        Request Quote
-                      </button>
+                      <span class="moq-label">{rel.moq}</span>
+                      <div class="product-card__actions">
+                        <a href={`/products/${rel.slug}`} class="btn btn--outline btn--xs">Specs</a>
+                        <button
+                          type="button"
+                          class="btn btn--brand btn--xs js-open-quote"
+                          data-product={rel.title}
+                        >
+                          Quote
+                        </button>
+                      </div>
                     </div>
                   </div>
                 </article>
@@ -201,10 +204,15 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
       </div>
     </main>
 
-    <SiteFooter quoteProduct={product.title} />
+    <SiteFooter
+      mobileLeftHref="/products"
+      mobileLeftLabelKey="nav_products"
+      mobileLeftLabel="All Dog Balls"
+      quoteProduct={product.title}
+    />
     <QuoteModal defaultProduct={product.title} />
 
-    <script src="/i18n.js?v=20261124" is:inline></script>
-    <script src="/script.js?v=20261124d" is:inline></script>
+    <script src="/i18n.js?v=20261207" is:inline></script>
+    <script src="/script.js?v=20261207" is:inline></script>
   </body>
 </html>

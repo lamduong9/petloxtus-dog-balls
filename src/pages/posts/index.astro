@@ -29,10 +29,10 @@ const tagsByEntry = await getTermsForEntries(
 );
 
 const FALLBACK_COVERS = [
-  "/assets/factory-craft.webp",
-  "/assets/oem-packaging.webp",
-  "/assets/qc-inspection.webp",
-  "/assets/hero-showcase.webp",
+  "/assets/balls/hero-fetch-action.webp",
+  "/assets/balls/oem-factory-pack.webp",
+  "/assets/balls/water-fetch-action.webp",
+  "/assets/balls/ball-multipack-4color.webp",
 ];
 
 const postsWithMeta = posts.map((post, idx) => ({
@@ -50,8 +50,8 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
 <html lang="en">
   <head>
     <HeadMeta
-      title="Sourcing Journal & Manufacturing Insights — Petloxtus | petloxtus.com"
-      description="B2B insights from Petloxtus Vietnam factory: sustainable pet materials, OEM & ODM custom packaging, compliance audits, and global pet product sourcing guides."
+      title="Dog Ball Manufacturing Journal & B2B Insights — Petloxtus | petloxtus.com"
+      description="Technical sourcing insights from Petloxtus Vietnam dog ball factory: natural rubber vs. E-TPU compounds, Pantone dual-color molding, EN71/ASTM F963 compliance, and retail packaging."
     />
   </head>
   <body data-webhook-url={webhookUrl}>
@@ -63,21 +63,21 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           <div class="container products-hero__inner">
             <div>
               <span class="eyebrow">Petloxtus Sourcing Journal</span>
-              <h1>Manufacturing &amp; Export Insights</h1>
+              <h1>Dog Ball Engineering &amp; Export Insights</h1>
               <p>
-                Practical guides from our Vietnam factory and 20-member sourcing desk on FSC timber, natural fibers, OEM packaging, quality audits, and global retail compliance.
+                B2B guides from our Vietnam molding team on natural rubber vs. E-TPU buoyancy, Shore A hardness, custom Pantone packaging, and pet-safe toy compliance.
               </p>
               <div style="margin-top: 26px; display: flex; gap: 14px; flex-wrap: wrap;">
                 <button
                   type="button"
                   class="btn btn--brand js-open-quote"
-                  data-product="Custom OEM / ODM Project & NDA"
+                  data-product="Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit"
                   data-i18n="btn_quote"
                 >
-                  Request a Quote
+                  Request Factory Quote
                 </button>
                 <a href="/products" class="btn btn--outline-light">
-                  Explore 71+ Products
+                  Explore Dog Ball Models
                 </a>
               </div>
             </div>
@@ -90,7 +90,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
               <div class="text-center" style="padding: 48px 20px;">
                 <h2 class="section-title">No articles published yet</h2>
                 <p class="section-subtitle">
-                  Publish your first article in EmDash Admin and it will appear here automatically.
+                  Publish your first dog ball sourcing article in EmDash Admin and it will appear here automatically.
                 </p>
               </div>
             ) : (
@@ -156,9 +156,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
       <SiteFooter />
     </div>
 
-    <QuoteModal defaultProduct="Full B2B Factory Catalog & Price Sheet" />
+    <QuoteModal defaultProduct="Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit" />
 
-    <script src="/i18n.js?v=20261124" is:inline></script>
-    <script src="/script.js?v=20261124d" is:inline></script>
+    <script src="/i18n.js?v=20261207" is:inline></script>
+    <script src="/script.js?v=20261207" is:inline></script>
   </body>
 </html>

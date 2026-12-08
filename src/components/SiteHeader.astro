@@ -8,7 +8,7 @@ interface Props {
 const {
   active = "home",
   showAnnouncement = true,
-  quoteProduct = "Full B2B Factory Catalog & Price Sheet",
+  quoteProduct = "Petloxtus Dog Ball Toys — Full OEM Catalog & Sample Kit",
 } = Astro.props;
 
 const isHome = active === "home";
@@ -17,7 +17,7 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
 
 {showAnnouncement && (
   <div class="announcement-bar" data-i18n="announcement">
-    One-Stop Vietnam Custom Pet Product Manufacturer &amp; Sourcing • Low MOQ (1,000 PCS) • BSCI, FSC, Sedex, ISO9001 &amp; Walmart Certified
+    VIETNAM DOG BALL TOYS OEM FACTORY • HIGH-BOUNCE NATURAL RUBBER &amp; E-TPU • LOW MOQ 1,000 PCS • EN71, ASTM F963 &amp; BSCI CERTIFIED
   </div>
 )}
 
@@ -31,19 +31,19 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
       <ul class="nav-links">
         <li>
           <a href="/products" class={active === "products" ? "is-active" : undefined} data-i18n="nav_products">
-            Products
+            Dog Balls
           </a>
         </li>
         <li>
           <a href="/services" class={active === "services" ? "is-active" : undefined} data-i18n="nav_services">
-            Services
+            OEM &amp; Packaging
           </a>
         </li>
         <li>
-          <a href={anchor("#why-us")} data-i18n="nav_why">Why Petloxtus</a>
+          <a href={anchor("#why-us")} data-i18n="nav_why">Performance</a>
         </li>
         <li>
-          <a href={anchor("#quality")} data-i18n="nav_quality">Certifications</a>
+          <a href={anchor("#sizes")} data-i18n="nav_sizes">Sizes &amp; Specs</a>
         </li>
         <li>
           <a href={anchor("#process")} data-i18n="nav_process">Process</a>
@@ -73,7 +73,7 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
         data-product={quoteProduct}
         data-i18n="btn_quote"
       >
-        Request a Quote
+        Request Quote
       </button>
 
       <button
@@ -94,10 +94,10 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
   <div id="mobile-drawer" class="mobile-drawer">
     <ul>
       <li><a href="/" data-i18n="nav_home">Home</a></li>
-      <li><a href="/products" data-i18n="nav_products">Products</a></li>
-      <li><a href="/services" data-i18n="nav_services">Services</a></li>
-      <li><a href={anchor("#why-us")} data-i18n="nav_why">Why Petloxtus</a></li>
-      <li><a href={anchor("#about")} data-i18n="nav_about">About Us</a></li>
+      <li><a href="/products" data-i18n="nav_products">Dog Balls</a></li>
+      <li><a href="/services" data-i18n="nav_services">OEM &amp; Packaging</a></li>
+      <li><a href={anchor("#why-us")} data-i18n="nav_why">Performance</a></li>
+      <li><a href={anchor("#sizes")} data-i18n="nav_sizes">Sizes &amp; Specs</a></li>
       <li><a href={anchor("#quality")} data-i18n="nav_quality">Certifications</a></li>
       <li><a href={anchor("#process")} data-i18n="nav_process">Process</a></li>
       <li><a href={anchor("#faq")} data-i18n="nav_faq">FAQs</a></li>
@@ -109,7 +109,7 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
       data-product={quoteProduct}
       data-i18n="btn_quote"
     >
-      Request a Quote
+      Request Quote
     </button>
   </div>
 </header>

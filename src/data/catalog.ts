@@ -17,9 +17,20 @@ export interface CatalogProduct {
   description: PortableTextBlock[];
   primaryImage: string;
   gallery: string[];
+  swatches: [string, string];
 }
 
 export const CATEGORY_ORDER = [
+  "Ultra Rubber",
+  "Water & Floating",
+  "Sound & Glow",
+  "Heavy Chewer",
+  "Multipacks & OEM",
+] as const;
+
+// Legacy multi-category pet products from the old WordPress import — hidden so the
+// storefront remains 100% focused on Petloxtus Dog Ball Toys even before clearing old D1 rows.
+const LEGACY_CATEGORIES = new Set([
   "Wood",
   "Cat Tree",
   "Bed",
@@ -29,14 +40,26 @@ export const CATEGORY_ORDER = [
   "Toys",
   "Reed And Water Hyacinth",
   "Plastic",
-] as const;
+]);
+
+const SWATCH_MAP: Record<string, [string, string]> = {
+  "ultra-fetch-ball-signature-orange-navy": ["#F26522", "#143560"],
+  "ultra-fetch-ball-pastel-sky-pink": ["#AED2E8", "#F0B6C5"],
+  "all-terrain-fetch-ball-volt-lime-charcoal": ["#A4E82C", "#252629"],
+  "hydro-float-water-fetch-ball-aqua-coral": ["#16B5BC", "#F3674A"],
+  "acoustic-whistler-fetch-ball-yellow-cobalt": ["#F6D419", "#1B55B5"],
+  "max-glow-night-fetch-ball-luminescent-mint": ["#A8F7BC", "#788591"],
+  "heavy-chewer-tough-ball-crimson-obsidian": ["#BE2226", "#17181A"],
+  "soft-bounce-fetch-ball-lavender-sage-mint": ["#CDBAD8", "#B4D9C3"],
+  "4-color-retail-value-pack-custom-pantone-oem": ["#F26522", "#16B5BC"],
+};
 
 function normalizeRawProduct(
   slug: string,
   data: Partial<Product> & { title: string; category?: string }
 ): CatalogProduct {
   const uploadedSrc = data.featured_image?.src || "";
-  const staticSrc = data.image_url || "/assets/hero-showcase.webp";
+  const staticSrc = data.image_url || "/assets/balls/ball-orange-navy.webp";
   const primaryImage = uploadedSrc || staticSrc;
 
   const rawGallery = (data.gallery_urls || "")
@@ -50,7 +73,7 @@ function normalizeRawProduct(
       ? rawGallery
       : [primaryImage];
 
-  const specs = (data.specs || "Made in Vietnam, OEM/ODM Custom, Non-Toxic Pet-Safe")
+  const specs = (data.specs || "Natural High-Bounce Rubber, S/M/L/XL (50–89mm), Launcher Compatible, Pet-Safe")
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean)
@@ -60,15 +83,16 @@ function normalizeRawProduct(
     id: data.id || slug,
     slug,
     title: data.title,
-    category: data.category || "Wood",
+    category: data.category || "Ultra Rubber",
     featured: Boolean(data.featured),
     sortOrder: typeof data.sort_order === "number" ? data.sort_order : 999,
-    moq: data.moq || "Low MOQ (1,000 PCS) • Custom FOB/CIF",
+    moq: data.moq || "MOQ 1,000 PCS • Custom Pantone & Logo",
     specs,
     shortDescription: data.short_description || "",
     description: Array.isArray(data.description) ? (data.description as PortableTextBlock[]) : [],
     primaryImage,
     gallery,
+    swatches: SWATCH_MAP[slug] || ["#F26522", "#17181A"],
   };
 }
 
@@ -110,10 +134,13 @@ export async function loadAllProducts() {
   });
 
   if (entries && entries.length > 0) {
-    const products = entries
-      .map((e) => normalizeRawProduct(e.id, e.data))
-      .sort((a, b) => a.sortOrder - b.sortOrder || a.title.localeCompare(b.title));
-    return { products, cacheHint, source: "cms" as const };
+    const ballEntries = entries.filter((e) => !LEGACY_CATEGORIES.has(e.data.category || ""));
+    if (ballEntries.length > 0) {
+      const products = ballEntries
+        .map((e) => normalizeRawProduct(e.id, e.data))
+        .sort((a, b) => a.sortOrder - b.sortOrder || a.title.localeCompare(b.title));
+      return { products, cacheHint, source: "cms" as const };
+    }
   }
 
   return {
@@ -125,7 +152,7 @@ export async function loadAllProducts() {
 
 export async function loadProductBySlug(slug: string) {
   const { entry, cacheHint } = await getEmDashEntry("products", slug);
-  if (entry) {
+  if (entry && !LEGACY_CATEGORIES.has(entry.data.category || "")) {
     return {
       product: normalizeRawProduct(entry.id, entry.data),
       entry,
