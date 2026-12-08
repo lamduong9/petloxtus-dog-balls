@@ -1759,6 +1759,13 @@ h1, h2, h3, h4 {
   margin-bottom: 16px;
 }
 
+.footer-logo-pill img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
 .footer-brand img {
   height: 40px;
   width: auto;

@@ -1,1 +1,2516 @@
-{"$schema":"https://emdashcms.com/seed.schema.json","version":"1","meta":{"name":"Petloxtus Dog Ball Toys — B2B Export & OEM CMS","description":"Vietnam B2B & OEM/ODM Manufacturer Specializing Exclusively in High-Bounce Performance Dog Fetch Balls (Natural Rubber, E-TPU, Water-Floating, Glow & Heavy Chewer).","author":"Petloxtus Co., Ltd"},"settings":{"title":"Petloxtus","tagline":"Vietnam High-Bounce Dog Ball Toys Manufacturer — OEM/ODM Export Factory"},"collections":[{"slug":"products","label":"Products","labelSingular":"Product","urlPattern":"/products/{slug}","supports":["drafts","revisions","preview","search","seo"],"fields":[{"slug":"title","label":"Product Name","type":"string","required":true,"searchable":true},{"slug":"category","label":"Primary Category","type":"string","required":true,"searchable":true},{"slug":"featured","label":"Featured on Homepage","type":"boolean"},{"slug":"sort_order","label":"Sort Order","type":"integer"},{"slug":"moq","label":"MOQ & Terms","type":"string"},{"slug":"specs","label":"Key Specs (comma-separated)","type":"string","searchable":true},{"slug":"short_description","label":"Short Summary","type":"text","searchable":true},{"slug":"description","label":"Full Product Description","type":"portableText","searchable":true},{"slug":"featured_image","label":"Uploaded Product Image (R2)","type":"image"},{"slug":"image_url","label":"Static Image Path / URL","type":"string"},{"slug":"gallery_urls","label":"Gallery Image Paths (one per line)","type":"text"}]},{"slug":"posts","label":"Journal Posts","labelSingular":"Post","urlPattern":"/posts/{slug}","supports":["drafts","revisions","preview","search","seo"],"commentsEnabled":false,"fields":[{"slug":"title","label":"Title","type":"string","required":true,"searchable":true},{"slug":"featured_image","label":"Featured Image","type":"image"},{"slug":"content","label":"Content","type":"portableText","searchable":true},{"slug":"excerpt","label":"Excerpt","type":"text","searchable":true}]},{"slug":"pages","label":"Pages","labelSingular":"Page","urlPattern":"/pages/{slug}","supports":["drafts","revisions","preview","search","seo"],"fields":[{"slug":"title","label":"Title","type":"string","required":true,"searchable":true},{"slug":"content","label":"Content","type":"portableText","searchable":true}]}],"taxonomies":[{"name":"product_category","label":"Product Categories","labelSingular":"Product Category","hierarchical":true,"collections":["products"],"terms":[{"slug":"ultra-rubber","label":"Ultra Rubber"},{"slug":"water-floating","label":"Water & Floating"},{"slug":"sound-glow","label":"Sound & Glow"},{"slug":"heavy-chewer","label":"Heavy Chewer"},{"slug":"multipacks-oem","label":"Multipacks & OEM"}]},{"name":"category","label":"Journal Categories","labelSingular":"Category","hierarchical":true,"collections":["posts"],"terms":[{"slug":"sourcing-guides","label":"Vietnam Sourcing"},{"slug":"oem-odm","label":"OEM & ODM"},{"slug":"sustainability","label":"Sustainability"}]},{"name":"tag","label":"Tags","labelSingular":"Tag","hierarchical":false,"collections":["posts"],"terms":[{"slug":"vietnam-sourcing","label":"Vietnam Sourcing"},{"slug":"export-compliance","label":"Export Compliance"},{"slug":"packaging","label":"Custom Packaging"},{"slug":"oem-odm","label":"OEM/ODM"},{"slug":"pet-products","label":"Pet Products"},{"slug":"sustainability","label":"Sustainability"}]}],"bylines":[{"id":"byline-petloxtus","slug":"petloxtus-export-desk","displayName":"Petloxtus Export Desk"},{"id":"byline-product","slug":"petloxtus-product-team","displayName":"Petloxtus Product Team"}],"menus":[{"name":"primary","label":"Primary Navigation","items":[{"type":"custom","label":"Home","url":"/"},{"type":"custom","label":"Products","url":"/products"},{"type":"custom","label":"Services","url":"/services"},{"type":"custom","label":"Journal","url":"/posts"}]}],"widgetAreas":[{"name":"sidebar","label":"Sidebar","description":"Widget area displayed on single journal post pages","widgets":[{"type":"component","componentId":"core:search","title":"Search"},{"type":"component","componentId":"core:categories","title":"Categories"},{"type":"component","componentId":"core:tags","title":"Tags"},{"type":"component","componentId":"core:recent-posts","title":"Recent Posts","props":{"count":5,"showDate":true}}]},{"name":"footer","label":"Footer","description":"Widget area displayed in the journal footer","widgets":[{"type":"content","title":"About Petloxtus","content":[{"_type":"block","_key":"fw0","style":"normal","children":[{"_type":"span","_key":"fw1","text":"Petloxtus Co., Ltd — One-Stop Vietnam Custom Pet Product Manufacturer & Sourcing. No. 10, Quy Nhat Town, Ninh Binh, Viet Nam. Email: info@petloxtus.com | Tel/WhatsApp: (+84) 977-654-455."}]}]}]}],"sections":[],"content":{"products":[{"id":"ball-pro-orange-navy","slug":"ultra-fetch-ball-signature-orange-navy","status":"published","data":{"title":"Petloxtus Ultra Fetch Ball — Signature Orange & Deep Navy","category":"Ultra Rubber","featured":true,"sort_order":1,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Natural High-Bounce Rubber, S/M/L/XL (50–89mm), Floats on Water, Launcher Compatible","short_description":"Our flagship high-visibility outdoor fetch ball engineered with precision contoured X-rib grip grooves, ultra-high bounce natural rubber core, and standard 2.5-inch ball launcher compatibility.","description":[{"_type":"block","_key":"ball-pro-orange-navy_0","style":"h2","children":[{"_type":"span","_key":"ball-pro-orange-navy_0s","text":"Flagship High-Visibility Performance Fetch Ball"}]},{"_type":"block","_key":"ball-pro-orange-navy_1","style":"normal","children":[{"_type":"span","_key":"ball-pro-orange-navy_1s","text":"Designed for active outdoor fetch on grass, turf, and beaches, the Signature Orange & Deep Navy Ultra Fetch Ball combines high-contrast visual tracking for dogs and owners with an elastic natural rubber compound that rebounds higher and lasts far longer than felt tennis balls."}]},{"_type":"block","_key":"ball-pro-orange-navy_2","style":"h3","children":[{"_type":"span","_key":"ball-pro-orange-navy_2s","text":"Key B2B Manufacturing Specifications"}]},{"_type":"block","_key":"ball-pro-orange-navy_3","style":"normal","children":[{"_type":"span","_key":"ball-pro-orange-navy_3s","text":"• Material: 100% Non-Toxic Natural Rubber (BPA-free, Phthalate-free, EN71 & ASTM F963 compliant). • Textured Grip: Micro-pebbled outer shell with dual-color contoured X-rib channels for easy jaw grip and slobber-free pickup. • Sizes Available: Small 50mm (2.0\"), Medium 65mm (2.5\" — universal launcher fit), Large 75mm (3.0\"), X-Large 89mm (3.5\")."}]},{"_type":"block","_key":"ball-pro-orange-navy_4","style":"h3","children":[{"_type":"span","_key":"ball-pro-orange-navy_4s","text":"OEM / Private Label Customization"}]},{"_type":"block","_key":"ball-pro-orange-navy_5","style":"normal","children":[{"_type":"span","_key":"ball-pro-orange-navy_5s","text":"Custom embossed brand logo inside the mold cavity, custom Pantone dual-color combinations, recyclable kraft retail display sleeves (1-pack, 2-pack, 4-pack), and master export cartons with barcode labeling. Samples ready in 7–10 days."}]}],"image_url":"/assets/balls/ball-orange-navy.webp","gallery_urls":"/assets/balls/ball-orange-navy.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/ball-multipack-4color.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["ultra-rubber"]}},{"id":"ball-pastel-sky-pink","slug":"ultra-fetch-ball-pastel-sky-pink","status":"published","data":{"title":"Petloxtus Ultra Fetch Ball — Sky Blue & Blush Pink","category":"Ultra Rubber","featured":true,"sort_order":2,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Natural Pet-Safe Rubber, Gentle on Teeth & Gums, S/M/L/XL Sizes, Easy-Rinse Surface","short_description":"Modern boutique-ready pastel colorway pairing powder sky blue with blush pink contoured X-rib bands. Built with our signature high-bounce rubber mold for DTC pet brands and specialty retailers.","description":[{"_type":"block","_key":"ball-pastel-sky-pink_0","style":"h2","children":[{"_type":"span","_key":"ball-pastel-sky-pink_0s","text":"Boutique Pastel Edition — Engineered for DTC & Modern Pet Retail"}]},{"_type":"block","_key":"ball-pastel-sky-pink_1","style":"normal","children":[{"_type":"span","_key":"ball-pastel-sky-pink_1s","text":"Crafted on the exact same high-resilience natural rubber platform as our pro outdoor series, the Sky Blue & Blush Pink edition targets fast-growing lifestyle pet brands, boutique stores, and Instagram-first dog accessory labels seeking clean modern palettes without sacrificing chew durability."}]},{"_type":"block","_key":"ball-pastel-sky-pink_2","style":"h3","children":[{"_type":"span","_key":"ball-pastel-sky-pink_2s","text":"Technical & Material Highlights"}]},{"_type":"block","_key":"ball-pastel-sky-pink_3","style":"normal","children":[{"_type":"span","_key":"ball-pastel-sky-pink_3s","text":"• Compound: Tooth-friendly Shore 55A natural rubber — zero abrasive tennis fuzz that wears down canine enamel. • Surface: Pebbled non-slip finish that rinses mud and saliva clean in seconds. • Compatibility: Precision-molded 65mm Medium size snaps smoothly into standard fetch launchers."}]},{"_type":"block","_key":"ball-pastel-sky-pink_4","style":"h3","children":[{"_type":"span","_key":"ball-pastel-sky-pink_4s","text":"Wholesale & Custom Packaging"}]},{"_type":"block","_key":"ball-pastel-sky-pink_5","style":"normal","children":[{"_type":"span","_key":"ball-pastel-sky-pink_5s","text":"Available in single polybag, 2-pack mesh header bag, or custom FSC-certified kraft gift boxes with low 1,000 PCS MOQ per colorway."}]}],"image_url":"/assets/balls/ball-sky-pink.webp","gallery_urls":"/assets/balls/ball-sky-pink.webp\n/assets/balls/ball-multipack-4color.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["ultra-rubber"]}},{"id":"ball-volt-lime-charcoal","slug":"all-terrain-fetch-ball-volt-lime-charcoal","status":"published","data":{"title":"Petloxtus All-Terrain Fetch Ball — Volt Lime & Matte Charcoal","category":"Ultra Rubber","featured":true,"sort_order":3,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"High-Rebound Rubber, All-Weather Mud Grip, Launcher Ready (65mm), Non-Abrasive","short_description":"High-contrast volt lime and stealth charcoal fetch ball built for parks, trails, and multi-surface bounce. Engineered for rapid spotting in brush, gravel, and low light.","description":[{"_type":"block","_key":"ball-volt-lime-charcoal_0","style":"h2","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_0s","text":"Built for High-Energy Park & Trail Fetch"}]},{"_type":"block","_key":"ball-volt-lime-charcoal_1","style":"normal","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_1s","text":"Featuring an electric volt lime outer shell contrasted against deep matte charcoal X-rib channels, this colorway delivers athletic shelf appeal and instant visibility across dirt trails, snow, and wooded parks."}]},{"_type":"block","_key":"ball-volt-lime-charcoal_2","style":"h3","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_2s","text":"Performance Specs"}]},{"_type":"block","_key":"ball-volt-lime-charcoal_3","style":"normal","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_3s","text":"• High-Bounce Core: Thick-walled hollow rubber core bounces 40% higher than standard tennis balls on concrete and turf. • All-Terrain Durability: Resists cracking from UV exposure, freezing temperatures, and heavy outdoor fetch sessions. • Sizes: S (50mm), M (65mm), L (75mm), XL (89mm)."}]},{"_type":"block","_key":"ball-volt-lime-charcoal_4","style":"h3","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_4s","text":"B2B Export Readiness"}]},{"_type":"block","_key":"ball-volt-lime-charcoal_5","style":"normal","children":[{"_type":"span","_key":"ball-volt-lime-charcoal_5s","text":"Manufactured in our BSCI & ISO9001-certified Vietnam facility with full third-party lab testing support (CPSIA, REACH, EN71, ASTM F963)."}]}],"image_url":"/assets/balls/ball-lime-charcoal.webp","gallery_urls":"/assets/balls/ball-lime-charcoal.webp\n/assets/balls/ball-multipack-4color.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["ultra-rubber"]}},{"id":"ball-hydro-aqua-coral","slug":"hydro-float-water-fetch-ball-aqua-coral","status":"published","data":{"title":"Petloxtus Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral","category":"Water & Floating","featured":true,"sort_order":4,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"100% High-Buoyancy Float, Ultralight E-TPU / Rubber, Saltwater Safe, Quick-Dry","short_description":"Ultra-buoyant lake, beach, and pool fetch ball that rides high on the waterline for effortless spotting. Engineered in lightweight closed-cell E-TPU & waterproof rubber.","description":[{"_type":"block","_key":"ball-hydro-aqua-coral_0","style":"h2","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_0s","text":"High-Buoyancy Water Fetch for Lake, Beach & Pool"}]},{"_type":"block","_key":"ball-hydro-aqua-coral_1","style":"normal","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_1s","text":"Standard heavy balls sink or sit low under ripples. Our Hydro-Float Aqua Teal & Bright Coral ball uses a closed-cell buoyant formulation so it floats high above the surface — keeping it instantly visible to swimming retrievers in waves and currents."}]},{"_type":"block","_key":"ball-hydro-aqua-coral_2","style":"h3","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_2s","text":"Engineered for Aquatic Play"}]},{"_type":"block","_key":"ball-hydro-aqua-coral_3","style":"normal","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_3s","text":"• Zero Water Absorption: Sealed closed-cell structure never gets waterlogged or mildewed. • Featherlight Jaw Carry: Gentle on teeth while still delivering long-distance throw aerodynamics and launcher compatibility. • Salt & Chlorine Resistant: Holds vivid Pantone pigments after repeated ocean and pool use."}]},{"_type":"block","_key":"ball-hydro-aqua-coral_4","style":"h3","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_4s","text":"Available Sizes & OEM Options"}]},{"_type":"block","_key":"ball-hydro-aqua-coral_5","style":"normal","children":[{"_type":"span","_key":"ball-hydro-aqua-coral_5s","text":"Offered in M (65mm / 58g) and L (75mm / 82g) with custom logo embossing and waterproof hang-tag retail packaging."}]}],"image_url":"/assets/balls/ball-aqua-coral.webp","gallery_urls":"/assets/balls/ball-aqua-coral.webp\n/assets/balls/water-fetch-action.webp\n/assets/balls/ball-multipack-4color.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["water-floating"]}},{"id":"ball-whistler-yellow-cobalt","slug":"acoustic-whistler-fetch-ball-yellow-cobalt","status":"published","data":{"title":"Petloxtus Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue","category":"Sound & Glow","featured":true,"sort_order":5,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Canine High-Contrast Colors, Precision Air-Whistle Option, High Bounce, BPA-Free","short_description":"Canine-optimized yellow & cobalt blue spectrum (the exact two hues dogs see sharpest!) paired with optional mid-air acoustic whistle vents that ignite chasing instinct.","description":[{"_type":"block","_key":"ball-whistler-yellow-cobalt_0","style":"h2","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_0s","text":"Scientifically Tuned for Canine Vision & Chase Drive"}]},{"_type":"block","_key":"ball-whistler-yellow-cobalt_1","style":"normal","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_1s","text":"Dogs have dichromatic vision that perceives yellow and blue with maximum contrast. Our Sunburst Yellow & Cobalt Blue fetch ball pairs canine-optimized optics with optional precision-molded acoustic channels that create a soft mid-air whistling sound when launched."}]},{"_type":"block","_key":"ball-whistler-yellow-cobalt_2","style":"h3","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_2s","text":"Key Specifications"}]},{"_type":"block","_key":"ball-whistler-yellow-cobalt_3","style":"normal","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_3s","text":"• Acoustic Options: Solid quiet bounce or integrated whistle/airflow core (no loose internal squeaker parts to swallow). • High-Elasticity Natural Rubber: Crisp bounce across grass, sand, and indoor floors. • Sizes: S (50mm), M (65mm — Launcher Standard), L (75mm)."}]},{"_type":"block","_key":"ball-whistler-yellow-cobalt_4","style":"h3","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_4s","text":"Private Label Ready"}]},{"_type":"block","_key":"ball-whistler-yellow-cobalt_5","style":"normal","children":[{"_type":"span","_key":"ball-whistler-yellow-cobalt_5s","text":"Ideal hero SKU for specialty pet chains and Amazon private-label brands looking to differentiate on canine science and interactive play."}]}],"image_url":"/assets/balls/ball-yellow-cobalt.webp","gallery_urls":"/assets/balls/ball-yellow-cobalt.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["sound-glow"]}},{"id":"ball-max-glow-mint","slug":"max-glow-night-fetch-ball-luminescent-mint","status":"published","data":{"title":"Petloxtus Max-Glow Night Fetch Ball — Luminescent Mint & Slate","category":"Sound & Glow","featured":true,"sort_order":6,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Photoluminescent Glow Rubber, 5-Min Rapid Charge, Battery-Free Safe, Launcher Fit","short_description":"Battery-free photoluminescent dog ball that charges under sunlight or a flashlight in minutes for 30+ minutes of bright dusk and nighttime fetch.","description":[{"_type":"block","_key":"ball-max-glow-mint_0","style":"h2","children":[{"_type":"span","_key":"ball-max-glow-mint_0s","text":"Extend Fetch After Sunset — Zero Batteries, 100% Pet-Safe"}]},{"_type":"block","_key":"ball-max-glow-mint_1","style":"normal","children":[{"_type":"span","_key":"ball-max-glow-mint_1s","text":"Engineered with high-grade non-toxic strontium aluminate photoluminescent pigment blended directly into the rubber compound (never surface-painted), the Max-Glow Night Fetch Ball charges rapidly under daylight or phone flashlights and glows vividly through evening park sessions."}]},{"_type":"block","_key":"ball-max-glow-mint_2","style":"h3","children":[{"_type":"span","_key":"ball-max-glow-mint_2s","text":"Technical Specs"}]},{"_type":"block","_key":"ball-max-glow-mint_3","style":"normal","children":[{"_type":"span","_key":"ball-max-glow-mint_3s","text":"• Safe Luminescence: Zero LED electronics or button batteries — completely safe for water and vigorous chewing. • Charge & Glow: 5 minutes of bright light delivers 25–35 minutes of glowing play. • Mold Spec: 65mm Medium (launcher compatible) and 75mm Large."}]},{"_type":"block","_key":"ball-max-glow-mint_4","style":"h3","children":[{"_type":"span","_key":"ball-max-glow-mint_4s","text":"High-Margin Retail Bestseller"}]},{"_type":"block","_key":"ball-max-glow-mint_5","style":"normal","children":[{"_type":"span","_key":"ball-max-glow-mint_5s","text":"Consistently ranks among the highest-converting seasonal Q4/winter fetch SKUs across US, UK, Canadian, and Northern European markets."}]}],"image_url":"/assets/balls/ball-glow-mint.webp","gallery_urls":"/assets/balls/ball-glow-mint.webp\n/assets/balls/oem-factory-pack.webp\n/assets/balls/ball-multipack-4color.webp"},"taxonomies":{"product_category":["sound-glow"]}},{"id":"ball-tough-crimson-black","slug":"heavy-chewer-tough-ball-crimson-obsidian","status":"published","data":{"title":"Petloxtus Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black","category":"Heavy Chewer","featured":true,"sort_order":7,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Extra-Thick Wall Shore 65A, Puncture-Resistant Rubber, Large Breed Ready, 65–89mm","short_description":"Reinforced extra-thick natural rubber wall (Shore 65A) built specifically for power chewers and large breeds like German Shepherds, Pitbulls, and Huskies.","description":[{"_type":"block","_key":"ball-tough-crimson-black_0","style":"h2","children":[{"_type":"span","_key":"ball-tough-crimson-black_0s","text":"Reinforced Wall Compound for Aggressive Chewers"}]},{"_type":"block","_key":"ball-tough-crimson-black_1","style":"normal","children":[{"_type":"span","_key":"ball-tough-crimson-black_1s","text":"Standard hollow balls collapse quickly under powerful jaws. Our Heavy-Chewer Crimson & Obsidian edition steps up to a higher-durometer Shore 65A vulcanized natural rubber formulation with thickened rib walls that resist punctures while still preserving lively bounce."}]},{"_type":"block","_key":"ball-tough-crimson-black_2","style":"h3","children":[{"_type":"span","_key":"ball-tough-crimson-black_2s","text":"Heavy-Duty Engineering"}]},{"_type":"block","_key":"ball-tough-crimson-black_3","style":"normal","children":[{"_type":"span","_key":"ball-tough-crimson-black_3s","text":"• Tear-Resistant Matrix: High-tensile natural rubber engineered to withstand repeated jaw compression without splitting. • Deep X-Rib Traction: Promotes gum massage and easier pickup during tug-and-fetch play. • Recommended Sizes: M (65mm / 105g), L (75mm / 148g), XL (89mm / 225g)."}]},{"_type":"block","_key":"ball-tough-crimson-black_4","style":"h3","children":[{"_type":"span","_key":"ball-tough-crimson-black_4s","text":"Quality Assurance"}]},{"_type":"block","_key":"ball-tough-crimson-black_5","style":"normal","children":[{"_type":"span","_key":"ball-tough-crimson-black_5s","text":"Every production batch undergoes durometer, tensile tear, and drop-rebound inspection at our Vietnam factory prior to shipment."}]}],"image_url":"/assets/balls/ball-crimson-black.webp","gallery_urls":"/assets/balls/ball-crimson-black.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["heavy-chewer"]}},{"id":"ball-pastel-lavender-mint","slug":"soft-bounce-fetch-ball-lavender-sage-mint","status":"published","data":{"title":"Petloxtus Soft-Bounce Pastel Ball — Lilac Lavender & Sage Mint","category":"Ultra Rubber","featured":false,"sort_order":8,"moq":"MOQ 1,000 PCS • Custom Pantone & Logo","specs":"Soft Shore 50A Rubber, Puppy & Small Breed Friendly, S/M Sizes (50–65mm), Non-Toxic","short_description":"Gentle-durometer Shore 50A pastel fetch ball crafted for puppies, seniors, and small-to-medium breeds. Pairs seamlessly with our Sky Blue & Pink boutique collection.","description":[{"_type":"block","_key":"ball-pastel-lavender-mint_0","style":"h2","children":[{"_type":"span","_key":"ball-pastel-lavender-mint_0s","text":"Gentle Bounce & Modern Aesthetic for Boutique Pet Brands"}]},{"_type":"block","_key":"ball-pastel-lavender-mint_1","style":"normal","children":[{"_type":"span","_key":"ball-pastel-lavender-mint_1s","text":"Formulated with a slightly softer Shore 50A elastic natural rubber compound, the Lilac Lavender & Sage Mint ball cushions impact for teething puppies, small breeds, and indoor hardwood fetch while maintaining vibrant matte colorfastness."}]},{"_type":"block","_key":"ball-pastel-lavender-mint_2","style":"h3","children":[{"_type":"span","_key":"ball-pastel-lavender-mint_2s","text":"Collection Pairing"}]},{"_type":"block","_key":"ball-pastel-lavender-mint_3","style":"normal","children":[{"_type":"span","_key":"ball-pastel-lavender-mint_3s","text":"Bundle together with our Sky Blue & Blush Pink edition to create a cohesive 2-pack or 4-pack pastel gift collection for specialty pet boutiques and online lifestyle brands."}]}],"image_url":"/assets/balls/ball-lavender-mint.webp","gallery_urls":"/assets/balls/ball-lavender-mint.webp\n/assets/balls/ball-sky-pink.webp\n/assets/balls/oem-factory-pack.webp"},"taxonomies":{"product_category":["ultra-rubber"]}},{"id":"ball-multipack-4color-oem","slug":"4-color-retail-value-pack-custom-pantone-oem","status":"published","data":{"title":"Petloxtus 4-Color Retail Value Pack & Custom Pantone OEM Kit","category":"Multipacks & OEM","featured":true,"sort_order":9,"moq":"MOQ 500 Packs (2,000 Balls) • Full Retail Packaging","specs":"Mixed 4-Color Assortment, Custom Pantone Matching, FSC Kraft / Mesh Pack, FBA Ready","short_description":"Turnkey 2-pack and 4-pack retail assortment ready for Amazon FBA, pet supermarkets, and private-label launches. Mix any Pantone colorways, sizes, and branded packaging.","description":[{"_type":"block","_key":"ball-multipack-4color-oem_0","style":"h2","children":[{"_type":"span","_key":"ball-multipack-4color-oem_0s","text":"Turnkey Retail Multipacks Built for Shelf Velocity & Amazon FBA"}]},{"_type":"block","_key":"ball-multipack-4color-oem_1","style":"normal","children":[{"_type":"span","_key":"ball-multipack-4color-oem_1s","text":"Boost average order value with curated 2-pack, 3-pack, or 4-pack assortments combining our top-performing colorways — or specify your own exclusive Pantone palette across the body and contoured X-rib grip."}]},{"_type":"block","_key":"ball-multipack-4color-oem_2","style":"h3","children":[{"_type":"span","_key":"ball-multipack-4color-oem_2s","text":"Complete OEM & Retail Packaging Options"}]},{"_type":"block","_key":"ball-multipack-4color-oem_3","style":"normal","children":[{"_type":"span","_key":"ball-multipack-4color-oem_3s","text":"• Packaging Styles: Recyclable FSC kraft window sleeve, breathable mesh bag with custom header card, PDQ counter display trays, or FBA polybags with FNSKU stickers. • Mold Customization: Embossed/debossed brand logo in the X-rib center, custom durometer tuning (50A / 55A / 65A), and mixed size packs. • Lead Time: 7–10 days for custom color samples; 25–35 days for mass production."}]},{"_type":"block","_key":"ball-multipack-4color-oem_4","style":"h3","children":[{"_type":"span","_key":"ball-multipack-4color-oem_4s","text":"Tariff-Smart Vietnam Export"}]},{"_type":"block","_key":"ball-multipack-4color-oem_5","style":"normal","children":[{"_type":"span","_key":"ball-multipack-4color-oem_5s","text":"Shipped direct from Vietnam (FOB Hai Phong / Cat Lai or CIF worldwide) with Certificate of Origin, BSCI/ISO9001 audit reports, and signed NDA protection for every private-label mold."}]}],"image_url":"/assets/balls/ball-multipack-4color.webp","gallery_urls":"/assets/balls/ball-multipack-4color.webp\n/assets/balls/oem-factory-pack.webp\n/assets/balls/ball-orange-navy.webp\n/assets/balls/ball-sky-pink.webp"},"taxonomies":{"product_category":["multipacks-oem"]}}],"posts":[{"id":"post-rubber-vs-etpu-dog-balls","slug":"natural-rubber-vs-etpu-dog-fetch-balls-b2b-guide","status":"published","data":{"title":"Natural Rubber vs. E-TPU Dog Balls: Choosing the Right Compound for Your Pet Brand","excerpt":"A technical B2B sourcing breakdown of bounce height, buoyancy, Shore A hardness, chew durability, and landed unit cost for high-performance dog fetch balls.","content":[{"_type":"block","_key":"post1_0","style":"normal","children":[{"_type":"span","_key":"post1_0s","text":"When launching or expanding a Chuckit!-style dog fetch ball line, the single most important engineering decision is selecting the right polymer compound for your target customer segment."}]},{"_type":"block","_key":"post1_1","style":"h2","children":[{"_type":"span","_key":"post1_1s","text":"1. High-Bounce Natural Rubber (Shore 50A–65A)"}]},{"_type":"block","_key":"post1_2","style":"normal","children":[{"_type":"span","_key":"post1_2s","text":"Natural rubber delivers the classic athletic snap, superior abrasion resistance on concrete and gravel, and rich matte dual-color molding. Tuning durometer from Shore 50A (puppy/soft fetch) up to 65A (heavy chewer) lets brands serve multiple breed sizes from a unified mold family."}]},{"_type":"block","_key":"post1_3","style":"h2","children":[{"_type":"span","_key":"post1_3s","text":"2. Ultralight E-TPU & Buoyant Compounds"}]},{"_type":"block","_key":"post1_4","style":"normal","children":[{"_type":"span","_key":"post1_4s","text":"For aquatic fetch and featherlight long-distance throws, closed-cell E-TPU and buoyant rubber blends ride high on the water surface without absorbing moisture or developing odor — making them summer retail bestsellers."}]},{"_type":"block","_key":"post1_5","style":"h2","children":[{"_type":"span","_key":"post1_5s","text":"3. Compliance & Pet-Safe Testing"}]},{"_type":"block","_key":"post1_6","style":"normal","children":[{"_type":"span","_key":"post1_6s","text":"Every Petloxtus dog ball compound is formulated 100% free of BPA, phthalates, and abrasive tennis-ball fiberglass felt, with batch testing support for EN71, ASTM F963, REACH, and CPSIA standards."}]}]},"taxonomies":{"category":["sourcing-guides"],"tag":["oem-odm","pet-products"]},"bylines":["petloxtus-team"]},{"id":"post-pantone-oem-ball-packaging","slug":"custom-pantone-colorways-and-retail-packaging-for-dog-balls","status":"published","data":{"title":"How Dual-Color Pantone Molding & Multipack Packaging Double Retail Sell-Through","excerpt":"Why two-tone contoured fetch balls outperform plain single-color toys on Amazon and retail shelves — plus MOQ and mold embossing specs from our Vietnam factory.","content":[{"_type":"block","_key":"post2_0","style":"normal","children":[{"_type":"span","_key":"post2_0s","text":"Walk any major pet retail aisle or scroll top-selling Amazon dog ball listings and one pattern stands out immediately: two-tone high-contrast balls with sculpted grip channels consistently dominate click-through and repeat purchases."}]},{"_type":"block","_key":"post2_1","style":"h2","children":[{"_type":"span","_key":"post2_1s","text":"High-Visibility Sports Palettes vs. Boutique Pastels"}]},{"_type":"block","_key":"post2_2","style":"normal","children":[{"_type":"span","_key":"post2_2s","text":"Outdoor performance buyers gravitate toward Signature Orange/Navy, Volt Lime/Charcoal, and Canine-Vision Yellow/Cobalt. Meanwhile, modern DTC brands are seeing explosive growth with curated pastel pairings like Sky Blue/Blush Pink and Lavender/Sage Mint."}]},{"_type":"block","_key":"post2_3","style":"h2","children":[{"_type":"span","_key":"post2_3s","text":"Turnkey Multipacks & Low 1,000 PCS MOQ"}]},{"_type":"block","_key":"post2_4","style":"normal","children":[{"_type":"span","_key":"post2_4s","text":"At Petloxtus Vietnam, buyers can pair custom Pantone body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."}]}]},"taxonomies":{"category":["oem-odm"],"tag":["custom-packaging","oem-odm"]},"bylines":["petloxtus-team"]},{"id":"post-vietnam-dog-ball-sourcing","slug":"why-global-pet-brands-source-dog-ball-toys-from-vietnam","status":"published","data":{"title":"Why Global Pet Retailers Are Moving Dog Ball Toy Production to Vietnam","excerpt":"How Vietnam's rubber supply ecosystem, favorable US/EU export tariffs, and audited BSCI/ISO9001 factories protect retail margins for private-label fetch toys.","content":[{"_type":"block","_key":"post3_0","style":"normal","children":[{"_type":"span","_key":"post3_0s","text":"As one of the world's top natural rubber producers with strong bilateral trade agreements across the US, EU, UK, Japan, and Australia, Vietnam has become the premier manufacturing hub for high-margin rubber and E-TPU dog fetch toys."}]},{"_type":"block","_key":"post3_1","style":"h2","children":[{"_type":"span","_key":"post3_1s","text":"Direct Factory Control & Tariff Advantage"}]},{"_type":"block","_key":"post3_2","style":"normal","children":[{"_type":"span","_key":"post3_2s","text":"Sourcing direct from Petloxtus eliminates multi-layer trading commissions while giving importers transparent Certificate of Origin documentation, strict batch QC on wall thickness and rebound height, and signed NDAs safeguarding proprietary molds."}]}]},"taxonomies":{"category":["sourcing-guides"],"tag":["sustainability","pet-products"]},"bylines":["petloxtus-team"]}],"pages":[{"id":"page-about","slug":"about","status":"published","data":{"title":"About Petloxtus — Vietnam Dog Ball Toys Factory","content":[{"_type":"block","_key":"about_0","style":"h2","children":[{"_type":"span","_key":"about_0s","text":"Dedicated Vietnam Manufacturer of High-Bounce Dog Ball Toys"}]},{"_type":"block","_key":"about_1","style":"normal","children":[{"_type":"span","_key":"about_1s","text":"Petloxtus Co., Ltd is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and E-TPU dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."}]},{"_type":"block","_key":"about_2","style":"normal","children":[{"_type":"span","_key":"about_2s","text":"From our 2,000 m² Ninh Binh facility with 50+ skilled manufacturing technicians and a 20-member OEM/sourcing team, we manage every stage from Pantone color compounding and precision dual-color molding to drop-bounce QC, custom retail packaging, and worldwide FOB/CIF export."}]}]}},{"id":"page-privacy-policy","slug":"privacy-policy","status":"published","data":{"title":"Privacy Policy","content":[{"_type":"block","_key":"pp_0","style":"h2","children":[{"_type":"span","_key":"pp_0s","text":"Privacy Policy"}]},{"_type":"block","_key":"pp_1","style":"normal","children":[{"_type":"span","_key":"pp_1s","text":"This Privacy Policy describes our policies and procedures on the collection, use, and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You."}]},{"_type":"block","_key":"pp_2","style":"normal","children":[{"_type":"span","_key":"pp_2s","text":"We use your data to provide and improve the Service. By using the Service, you agree to the collection and use of information by this Privacy Policy."}]},{"_type":"block","_key":"pp_3","style":"h2","children":[{"_type":"span","_key":"pp_3s","text":"Interpretation and Definitions"}]},{"_type":"block","_key":"pp_4","style":"h3","children":[{"_type":"span","_key":"pp_4s","text":"Interpretation"}]},{"_type":"block","_key":"pp_5","style":"normal","children":[{"_type":"span","_key":"pp_5s","text":"The words whose initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in the singular or plural."}]},{"_type":"block","_key":"pp_6","style":"h3","children":[{"_type":"span","_key":"pp_6s","text":"Definitions"}]},{"_type":"block","_key":"pp_7","style":"normal","children":[{"_type":"span","_key":"pp_7s","text":"For this Privacy Policy:"}]},{"_type":"block","_key":"pp_8","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_8s","text":"Account means a unique account created for you to access our Service or parts of our Service."}]},{"_type":"block","_key":"pp_9","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_9s","text":"Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"}]},{"_type":"block","_key":"pp_10","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_10s","text":"Cookies are small files that are placed on your computer, mobile device, or any other device by a website, containing the details of your browsing history on that website among its many uses."}]},{"_type":"block","_key":"pp_11","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_11s","text":"Country refers to: Vietnam"}]},{"_type":"block","_key":"pp_12","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_12s","text":"Device means any device that can access the Service, such as a computer, a cellphone, or a digital tablet."}]},{"_type":"block","_key":"pp_13","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_13s","text":"Personal Data is any information that relates to an identified or identifiable individual."}]},{"_type":"block","_key":"pp_14","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_14s","text":"Service refers to the Website."}]},{"_type":"block","_key":"pp_15","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_15s","text":"Service Provider means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service, or to assist the Company in analyzing how the Service is used."}]},{"_type":"block","_key":"pp_16","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_16s","text":"Usage Data refers to data collected automatically, either generated by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit)."}]},{"_type":"block","_key":"pp_17","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_17s","text":"Website refers to Natural Wood Toys, accessible from https://petloxtus.com"}]},{"_type":"block","_key":"pp_18","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_18s","text":"You mean the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."}]},{"_type":"block","_key":"pp_19","style":"h2","children":[{"_type":"span","_key":"pp_19s","text":"Collecting and Using Your Data"}]},{"_type":"block","_key":"pp_20","style":"normal","children":[{"_type":"span","_key":"pp_20s","text":"Types of Data Collected"}]},{"_type":"block","_key":"pp_21","style":"h3","children":[{"_type":"span","_key":"pp_21s","text":"Personal Data"}]},{"_type":"block","_key":"pp_22","style":"normal","children":[{"_type":"span","_key":"pp_22s","text":"While using Our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:"}]},{"_type":"block","_key":"pp_23","style":"h3","children":[{"_type":"span","_key":"pp_23s","text":"Usage Data"}]},{"_type":"block","_key":"pp_24","style":"normal","children":[{"_type":"span","_key":"pp_24s","text":"Usage Data is collected automatically when using the Service."}]},{"_type":"block","_key":"pp_25","style":"normal","children":[{"_type":"span","_key":"pp_25s","text":"Usage Data may include information such as Your Device’s Internet Protocol address (e.g., IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers, and other diagnostic data."}]},{"_type":"block","_key":"pp_26","style":"normal","children":[{"_type":"span","_key":"pp_26s","text":"When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data."}]},{"_type":"block","_key":"pp_27","style":"normal","children":[{"_type":"span","_key":"pp_27s","text":"We may also collect information that your browser sends whenever you visit our Service or when you access the Service by or through a mobile device."}]},{"_type":"block","_key":"pp_28","style":"h2","children":[{"_type":"span","_key":"pp_28s","text":"Tracking Technologies and Cookies"}]},{"_type":"block","_key":"pp_29","style":"normal","children":[{"_type":"span","_key":"pp_29s","text":"We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service. The technologies we use may include:"}]},{"_type":"block","_key":"pp_30","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_30s","text":"Cookies or Browser Cookies. A cookie is a small file placed on Your Device. You can instruct your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if you do not accept Cookies, you may not be able to use some parts of our Service. Unless you have adjusted your browser settings so that it will refuse Cookies, our Service may use Cookies."}]},{"_type":"block","_key":"pp_31","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_31s","text":"Flash Cookies. Certain features of our Service may use local stored objects (or Flash Cookies) to collect and store information about your preferences or your activity on our Service. Flash Cookies are not managed by the same browser settings as those used for Browser Cookies. For more information on how you can delete Flash Cookies, please read “Where can I change the settings for disabling, or deleting local shared objects?”"}]},{"_type":"block","_key":"pp_32","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_32s","text":"Web Beacons. Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity)."}]},{"_type":"block","_key":"pp_33","style":"normal","children":[{"_type":"span","_key":"pp_33s","text":"Cookies can be “Persistent” or “Session” Cookies. Persistent Cookies remain on your personal computer or mobile device when you go offline, while Session Cookies are deleted as soon as you close your web browser."}]},{"_type":"block","_key":"pp_34","style":"normal","children":[{"_type":"span","_key":"pp_34s","text":"We use both Session and Persistent Cookies for the purposes set out below:"}]},{"_type":"block","_key":"pp_35","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_35s","text":"Necessary / Essential Cookies Type: Session Cookies Administered by: UsPurpose: These Cookies are essential to provide you with services available through the Website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these Cookies, the services that you have asked for cannot be provided, and we only use these Cookies to provide you with those services."}]},{"_type":"block","_key":"pp_36","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_36s","text":"Cookies Policy / Notice Acceptance Cookies Type: Persistent Cookies Administered by: UsPurpose: These Cookies identify if users have accepted the use of cookies on the Website."}]},{"_type":"block","_key":"pp_37","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"pp_37s","text":"Functionality Cookies Type: Persistent Cookies Administered by: UsPurpose: These Cookies allow us to remember choices you make when you use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide you with a more personal experience and to avoid you having to re-enter your preferences every time you use the Website."}]},{"_type":"block","_key":"pp_38","style":"normal","children":[{"_type":"span","_key":"pp_38s","text":"For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of our Privacy Policy."}]},{"_type":"block","_key":"pp_39","style":"h2","children":[{"_type":"span","_key":"pp_39s","text":"Use of Your Data"}]}]}},{"id":"page-terms-of-service","slug":"terms-of-service","status":"published","data":{"title":"Terms Of Service","content":[{"_type":"block","_key":"tos_0","style":"h2","children":[{"_type":"span","_key":"tos_0s","text":"Terms and Conditions"}]},{"_type":"block","_key":"tos_1","style":"normal","children":[{"_type":"span","_key":"tos_1s","text":"Please read these terms and conditions carefully before using Our Service."}]},{"_type":"block","_key":"tos_2","style":"h2","children":[{"_type":"span","_key":"tos_2s","text":"Interpretation and Definitions"}]},{"_type":"block","_key":"tos_3","style":"h3","children":[{"_type":"span","_key":"tos_3s","text":"Interpretation"}]},{"_type":"block","_key":"tos_4","style":"normal","children":[{"_type":"span","_key":"tos_4s","text":"The words whose initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or plural."}]},{"_type":"block","_key":"tos_5","style":"h3","children":[{"_type":"span","_key":"tos_5s","text":"Definitions"}]},{"_type":"block","_key":"tos_6","style":"normal","children":[{"_type":"span","_key":"tos_6s","text":"For these Terms and Conditions:"}]},{"_type":"block","_key":"tos_7","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_7s","text":"Affiliate means an entity that controls, is controlled by, or is under common control with a party, where “control” means ownership of 50% or more of the shares, equity interest, or other securities entitled to vote for election of directors or other managing authority."}]},{"_type":"block","_key":"tos_8","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_8s","text":"Country refers to: Vietnam"}]},{"_type":"block","_key":"tos_9","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_9s","text":"Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to PETLOXTUS, No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"}]},{"_type":"block","_key":"tos_10","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_10s","text":"Device means any device that can access the Service, such as a computer, a cellphone, or a digital tablet."}]},{"_type":"block","_key":"tos_11","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_11s","text":"Service refers to the Website."}]},{"_type":"block","_key":"tos_12","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_12s","text":"Terms and Conditions (also referred to as “Terms”) mean these Terms and Conditions that form the entire agreement between You and the Company regarding the use of the Service."}]},{"_type":"block","_key":"tos_13","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_13s","text":"Third-party Social Media Service means any services or content (including data, information, products, or services) provided by a third party that may be displayed, included, or made available by the Service."}]},{"_type":"block","_key":"tos_14","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_14s","text":"Website refers to natural wood toys, accessible from https://petloxtus.com"}]},{"_type":"block","_key":"tos_15","style":"normal","listItem":"bullet","level":1,"children":[{"_type":"span","_key":"tos_15s","text":"You mean the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."}]},{"_type":"block","_key":"tos_16","style":"h2","children":[{"_type":"span","_key":"tos_16s","text":"Acknowledgment"}]},{"_type":"block","_key":"tos_17","style":"normal","children":[{"_type":"span","_key":"tos_17s","text":"These are the Terms and Conditions governing the use of this Service and the agreement that operates between You and the Company. These Terms and Conditions set out the rights and obligations of all users regarding the use of the Service."}]},{"_type":"block","_key":"tos_18","style":"normal","children":[{"_type":"span","_key":"tos_18s","text":"Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms and Conditions. These Terms and Conditions apply to all visitors, users and others who access or use the Service."}]},{"_type":"block","_key":"tos_19","style":"normal","children":[{"_type":"span","_key":"tos_19s","text":"By accessing or using the Service, you agree to be bound by these Terms and Conditions. If you disagree with any part of these Terms and Conditions, then you may not access the Service."}]},{"_type":"block","_key":"tos_20","style":"normal","children":[{"_type":"span","_key":"tos_20s","text":"You represent that you are over the age of 18. The Company does not permit those under 18 to use the Service."}]},{"_type":"block","_key":"tos_21","style":"normal","children":[{"_type":"span","_key":"tos_21s","text":"Your access to and use of the Service is also conditioned on your acceptance of and compliance with the Privacy Policy of the Company. Our Privacy Policy describes our policies and procedures on the collection, use, and disclosure of your personal information when you use the Application or the Website and tells you about your privacy rights and how the law protects you. Please read our Privacy Policy carefully before using our Service."}]},{"_type":"block","_key":"tos_22","style":"h2","children":[{"_type":"span","_key":"tos_22s","text":"Links to Other Websites"}]},{"_type":"block","_key":"tos_23","style":"normal","children":[{"_type":"span","_key":"tos_23s","text":"Our Service may contain links to third-party websites or services that are not owned or controlled by the Company."}]},{"_type":"block","_key":"tos_24","style":"normal","children":[{"_type":"span","_key":"tos_24s","text":"The Company has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party websites or services. You further acknowledge and agree that the Company shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with the use of or reliance on any such content, goods, or services available on or through any such websites or services."}]},{"_type":"block","_key":"tos_25","style":"normal","children":[{"_type":"span","_key":"tos_25s","text":"We strongly advise you to read the terms and conditions and privacy policies of any third-party websites or services that you visit."}]},{"_type":"block","_key":"tos_26","style":"h2","children":[{"_type":"span","_key":"tos_26s","text":"Termination"}]},{"_type":"block","_key":"tos_27","style":"normal","children":[{"_type":"span","_key":"tos_27s","text":"We may terminate or suspend your access immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms and Conditions."}]},{"_type":"block","_key":"tos_28","style":"normal","children":[{"_type":"span","_key":"tos_28s","text":"Upon termination, your right to use the Service will cease immediately."}]},{"_type":"block","_key":"tos_29","style":"h2","children":[{"_type":"span","_key":"tos_29s","text":"Limitation of Liability"}]},{"_type":"block","_key":"tos_30","style":"normal","children":[{"_type":"span","_key":"tos_30s","text":"Notwithstanding any damages that you might incur, the entire liability of the Company and any of its suppliers under any provision of these Terms and your exclusive remedy for all of the foregoing shall be limited to the amount paid by you through the Service if you haven’t purchased anything through the Service."}]},{"_type":"block","_key":"tos_31","style":"normal","children":[{"_type":"span","_key":"tos_31s","text":"To the maximum extent permitted by applicable law, in no event shall the Company or its suppliers be liable for any special, incidental, indirect, or consequential damages whatsoever (including, but not limited to, damages for loss of profits, loss of data or other information, for business interruption, for personal injury, loss of privacy arising out of or in any way related to the use of or inability to use the Service, third-party software and/or third-party hardware used with the Service, or otherwise in connection with any provision of this Terms), even if the Company or any supplier has been advised of the possibility of such damages and even if the remedy fails of its essential purpose."}]},{"_type":"block","_key":"tos_32","style":"normal","children":[{"_type":"span","_key":"tos_32s","text":"Some states do not allow the exclusion of implied warranties or limitation of liability for incidental or consequential damages, which means that some of the above limitations may not apply. In these states, each party’s liability will be limited to the greatest extent permitted by law."}]},{"_type":"block","_key":"tos_33","style":"h2","children":[{"_type":"span","_key":"tos_33s","text":"“AS IS” and “AS AVAILABLE” Disclaimer"}]},{"_type":"block","_key":"tos_34","style":"normal","children":[{"_type":"span","_key":"tos_34s","text":"The Service is provided to You “AS IS” and “AS AVAILABLE” and with all faults and defects without warranty of any kind. To the maximum extent permitted under applicable law, the Company, on its behalf and behalf of its Affiliates and its and their respective licensors and service providers, expressly disclaims all warranties, whether express, implied, statutory or otherwise, concerning the Service, including all implied warranties of merchantability, fitness for a particular purpose, title and non-infringement, and warranties that may arise out of course of dealing, course of performance, usage or trade practice. Without limitation to the foregoing, the Company provides no warranty or undertaking, and makes no representation of any kind that the Service will meet Your requirements, achieve any intended results, be compatible or work with any other software, applications, systems or services, operate without interruption, meet any performance or reliability standards or be error free or that any errors or defects can or will be corrected."}]},{"_type":"block","_key":"tos_35","style":"normal","children":[{"_type":"span","_key":"tos_35s","text":"Without limiting the foregoing, neither the Company nor any of the company’s provider makes any representation or warranty of any kind, express or implied: (i) as to the operation or availability of the Service, or the information, content, and materials or products included thereon; (ii) that the Service will be uninterrupted or error-free; (iii) as to the accuracy, reliability, or currency of any information or content provided through the Service; or (iv) that the Service, its servers, the content, or e-mails sent from or on behalf of the Company are free of viruses, scripts, trojan horses, worms, malware, timebombs or other harmful components."}]},{"_type":"block","_key":"tos_36","style":"normal","children":[{"_type":"span","_key":"tos_36s","text":"Some jurisdictions do not allow the exclusion of certain types of warranties or limitations on applicable statutory rights of a consumer, so some or all of the above exclusions and limitations may not apply to You. But in such a case, the exclusions and limitations outlined in this section shall be applied to the greatest extent enforceable under applicable law."}]},{"_type":"block","_key":"tos_37","style":"h2","children":[{"_type":"span","_key":"tos_37s","text":"Governing Law"}]},{"_type":"block","_key":"tos_38","style":"normal","children":[{"_type":"span","_key":"tos_38s","text":"The laws of the Country, excluding its conflicts of law rules, shall govern these Terms and your use of the Service. Your use of the Application may also be subject to other local, state, national, or international laws."}]},{"_type":"block","_key":"tos_39","style":"h2","children":[{"_type":"span","_key":"tos_39s","text":"Disputes Resolution"}]}]}}]}}
+{
+  "$schema": "https://emdashcms.com/seed.schema.json",
+  "version": "1",
+  "meta": {
+    "name": "Petloxtus Dog Ball Toys — B2B Export & OEM CMS",
+    "description": "Vietnam B2B & OEM/ODM Manufacturer Specializing Exclusively in High-Bounce Performance Dog Fetch Balls (Natural Rubber, E-TPU, Water-Floating, Glow & Heavy Chewer).",
+    "author": "Petloxtus Co., Ltd"
+  },
+  "settings": {
+    "title": "Petloxtus",
+    "tagline": "Vietnam High-Bounce Dog Ball Toys Manufacturer — OEM/ODM Export Factory"
+  },
+  "collections": [
+    {
+      "slug": "products",
+      "label": "Products",
+      "labelSingular": "Product",
+      "urlPattern": "/products/{slug}",
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "search",
+        "seo"
+      ],
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Product Name",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "category",
+          "label": "Primary Category",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "featured",
+          "label": "Featured on Homepage",
+          "type": "boolean"
+        },
+        {
+          "slug": "sort_order",
+          "label": "Sort Order",
+          "type": "integer"
+        },
+        {
+          "slug": "moq",
+          "label": "MOQ & Terms",
+          "type": "string"
+        },
+        {
+          "slug": "specs",
+          "label": "Key Specs (comma-separated)",
+          "type": "string",
+          "searchable": true
+        },
+        {
+          "slug": "short_description",
+          "label": "Short Summary",
+          "type": "text",
+          "searchable": true
+        },
+        {
+          "slug": "description",
+          "label": "Full Product Description",
+          "type": "portableText",
+          "searchable": true
+        },
+        {
+          "slug": "featured_image",
+          "label": "Uploaded Product Image (R2)",
+          "type": "image"
+        },
+        {
+          "slug": "image_url",
+          "label": "Static Image Path / URL",
+          "type": "string"
+        },
+        {
+          "slug": "gallery_urls",
+          "label": "Gallery Image Paths (one per line)",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "slug": "posts",
+      "label": "Journal Posts",
+      "labelSingular": "Post",
+      "urlPattern": "/posts/{slug}",
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "search",
+        "seo"
+      ],
+      "commentsEnabled": false,
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "featured_image",
+          "label": "Featured Image",
+          "type": "image"
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        },
+        {
+          "slug": "excerpt",
+          "label": "Excerpt",
+          "type": "text",
+          "searchable": true
+        }
+      ]
+    },
+    {
+      "slug": "pages",
+      "label": "Pages",
+      "labelSingular": "Page",
+      "urlPattern": "/pages/{slug}",
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "search",
+        "seo"
+      ],
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        }
+      ]
+    }
+  ],
+  "taxonomies": [
+    {
+      "name": "product_category",
+      "label": "Product Categories",
+      "labelSingular": "Product Category",
+      "hierarchical": true,
+      "collections": [
+        "products"
+      ],
+      "terms": [
+        {
+          "slug": "ultra-rubber",
+          "label": "Ultra Rubber"
+        },
+        {
+          "slug": "water-floating",
+          "label": "Water & Floating"
+        },
+        {
+          "slug": "sound-glow",
+          "label": "Sound & Glow"
+        },
+        {
+          "slug": "heavy-chewer",
+          "label": "Heavy Chewer"
+        },
+        {
+          "slug": "multipacks-oem",
+          "label": "Multipacks & OEM"
+        }
+      ]
+    },
+    {
+      "name": "category",
+      "label": "Journal Categories",
+      "labelSingular": "Category",
+      "hierarchical": true,
+      "collections": [
+        "posts"
+      ],
+      "terms": [
+        {
+          "slug": "sourcing-guides",
+          "label": "Vietnam Sourcing"
+        },
+        {
+          "slug": "oem-odm",
+          "label": "OEM & ODM"
+        },
+        {
+          "slug": "sustainability",
+          "label": "Sustainability"
+        }
+      ]
+    },
+    {
+      "name": "tag",
+      "label": "Tags",
+      "labelSingular": "Tag",
+      "hierarchical": false,
+      "collections": [
+        "posts"
+      ],
+      "terms": [
+        {
+          "slug": "vietnam-sourcing",
+          "label": "Vietnam Sourcing"
+        },
+        {
+          "slug": "export-compliance",
+          "label": "Export Compliance"
+        },
+        {
+          "slug": "packaging",
+          "label": "Custom Packaging"
+        },
+        {
+          "slug": "oem-odm",
+          "label": "OEM/ODM"
+        },
+        {
+          "slug": "pet-products",
+          "label": "Pet Products"
+        },
+        {
+          "slug": "sustainability",
+          "label": "Sustainability"
+        }
+      ]
+    }
+  ],
+  "bylines": [
+    {
+      "id": "byline-petloxtus",
+      "slug": "petloxtus-export-desk",
+      "displayName": "Petloxtus Export Desk"
+    },
+    {
+      "id": "byline-product",
+      "slug": "petloxtus-product-team",
+      "displayName": "Petloxtus Product Team"
+    }
+  ],
+  "menus": [
+    {
+      "name": "primary",
+      "label": "Primary Navigation",
+      "items": [
+        {
+          "type": "custom",
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "type": "custom",
+          "label": "Products",
+          "url": "/products"
+        },
+        {
+          "type": "custom",
+          "label": "Services",
+          "url": "/services"
+        },
+        {
+          "type": "custom",
+          "label": "Journal",
+          "url": "/posts"
+        }
+      ]
+    }
+  ],
+  "widgetAreas": [
+    {
+      "name": "sidebar",
+      "label": "Sidebar",
+      "description": "Widget area displayed on single journal post pages",
+      "widgets": [
+        {
+          "type": "component",
+          "componentId": "core:search",
+          "title": "Search"
+        },
+        {
+          "type": "component",
+          "componentId": "core:categories",
+          "title": "Categories"
+        },
+        {
+          "type": "component",
+          "componentId": "core:tags",
+          "title": "Tags"
+        },
+        {
+          "type": "component",
+          "componentId": "core:recent-posts",
+          "title": "Recent Posts",
+          "props": {
+            "count": 5,
+            "showDate": true
+          }
+        }
+      ]
+    },
+    {
+      "name": "footer",
+      "label": "Footer",
+      "description": "Widget area displayed in the journal footer",
+      "widgets": [
+        {
+          "type": "content",
+          "title": "About Petloxtus",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "fw0",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "fw1",
+                  "text": "Petloxtus Co., Ltd — One-Stop Vietnam Custom Pet Product Manufacturer & Sourcing. No. 10, Quy Nhat Town, Ninh Binh, Viet Nam. Email: info@petloxtus.com | Tel/WhatsApp: (+84) 977-654-455."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [],
+  "content": {
+    "products": [
+      {
+        "id": "ball-pro-orange-navy",
+        "slug": "ultra-fetch-ball-signature-orange-navy",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Ultra Fetch Ball — Signature Orange & Deep Navy",
+          "category": "Ultra Rubber",
+          "featured": true,
+          "sort_order": 1,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Natural High-Bounce Rubber, 65mm (2.5\") Standard, Floats on Water, Launcher Compatible",
+          "short_description": "Our flagship high-visibility outdoor fetch ball engineered with precision contoured X-rib grip grooves, ultra-high bounce natural rubber core, and standard 2.5-inch ball launcher compatibility.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_0s",
+                  "text": "Flagship High-Visibility Performance Fetch Ball"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_1s",
+                  "text": "Designed for active outdoor fetch on grass, turf, and beaches, the Signature Orange & Deep Navy Ultra Fetch Ball combines high-contrast visual tracking for dogs and owners with an elastic natural rubber compound that rebounds higher and lasts far longer than felt tennis balls."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_2s",
+                  "text": "Key B2B Manufacturing Specifications"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_3s",
+                  "text": "• Material: 100% Non-Toxic Natural Rubber (BPA-free, Phthalate-free, EN71 & ASTM F963 compliant). • Textured Grip: Micro-pebbled outer shell with dual-color contoured X-rib channels for easy jaw grip and slobber-free pickup. • Sizes Available: Standard 65mm (2.5\" — precision ±0.5mm universal ball launcher fit)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_4s",
+                  "text": "OEM / Private Label Customization"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pro-orange-navy_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pro-orange-navy_5s",
+                  "text": "Custom embossed brand logo inside the mold cavity, custom Pantone dual-color combinations, recyclable kraft retail display sleeves (1-pack, 2-pack, 4-pack), and master export cartons with barcode labeling. Samples ready in 7–10 days."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-orange-navy.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-orange-navy.webp?v=chopkii\n/assets/balls/ball-orange-navy-side.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/ball-multipack-4color.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "ultra-rubber"
+          ]
+        }
+      },
+      {
+        "id": "ball-pastel-sky-pink",
+        "slug": "ultra-fetch-ball-pastel-sky-pink",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Ultra Fetch Ball — Sky Blue & Blush Pink",
+          "category": "Ultra Rubber",
+          "featured": true,
+          "sort_order": 2,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Natural Pet-Safe Rubber, Gentle on Teeth & Gums, 65mm (2.5\") Standard, Easy-Rinse Surface",
+          "short_description": "Modern boutique-ready pastel colorway pairing powder sky blue with blush pink contoured X-rib bands. Built with our signature high-bounce rubber mold for DTC pet brands and specialty retailers.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_0s",
+                  "text": "Boutique Pastel Edition — Engineered for DTC & Modern Pet Retail"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_1s",
+                  "text": "Crafted on the exact same high-resilience natural rubber platform as our pro outdoor series, the Sky Blue & Blush Pink edition targets fast-growing lifestyle pet brands, boutique stores, and Instagram-first dog accessory labels seeking clean modern palettes without sacrificing chew durability."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_2s",
+                  "text": "Technical & Material Highlights"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_3s",
+                  "text": "• Compound: Tooth-friendly Shore 55A natural rubber — zero abrasive tennis fuzz that wears down canine enamel. • Surface: Pebbled non-slip finish that rinses mud and saliva clean in seconds. • Compatibility: Precision-molded 65mm Medium size snaps smoothly into standard fetch launchers."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_4s",
+                  "text": "Wholesale & Custom Packaging"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-sky-pink_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-sky-pink_5s",
+                  "text": "Available in single polybag, 2-pack mesh header bag, or custom FSC-certified kraft gift boxes with low 1,000 PCS MOQ per colorway."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-sky-pink.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-sky-pink.webp?v=chopkii\n/assets/balls/ball-sky-pink-side.webp\n/assets/balls/ball-multipack-4color.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "ultra-rubber"
+          ]
+        }
+      },
+      {
+        "id": "ball-volt-lime-charcoal",
+        "slug": "all-terrain-fetch-ball-volt-lime-charcoal",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus All-Terrain Fetch Ball — Volt Lime & Matte Charcoal",
+          "category": "Ultra Rubber",
+          "featured": true,
+          "sort_order": 3,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "High-Rebound Rubber, All-Weather Mud Grip, Launcher Ready (65mm), Non-Abrasive",
+          "short_description": "High-contrast volt lime and stealth charcoal fetch ball built for parks, trails, and multi-surface bounce. Engineered for rapid spotting in brush, gravel, and low light.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_0s",
+                  "text": "Built for High-Energy Park & Trail Fetch"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_1s",
+                  "text": "Featuring an electric volt lime outer shell contrasted against deep matte charcoal X-rib channels, this colorway delivers athletic shelf appeal and instant visibility across dirt trails, snow, and wooded parks."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_2s",
+                  "text": "Performance Specs"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_3s",
+                  "text": "• High-Bounce Core: Thick-walled hollow rubber core bounces 40% higher than standard tennis balls on concrete and turf. • All-Terrain Durability: Resists cracking from UV exposure, freezing temperatures, and heavy outdoor fetch sessions. • Standard Size: 65mm (2.5\" — universal ball launcher fit)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_4s",
+                  "text": "B2B Export Readiness"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-volt-lime-charcoal_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-volt-lime-charcoal_5s",
+                  "text": "Manufactured in our BSCI & ISO9001-certified Vietnam facility with full third-party lab testing support (CPSIA, REACH, EN71, ASTM F963)."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-lime-charcoal.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-lime-charcoal.webp?v=chopkii\n/assets/balls/ball-lime-charcoal-side.webp\n/assets/balls/ball-multipack-4color.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "ultra-rubber"
+          ]
+        }
+      },
+      {
+        "id": "ball-hydro-aqua-coral",
+        "slug": "hydro-float-water-fetch-ball-aqua-coral",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral",
+          "category": "Water & Floating",
+          "featured": true,
+          "sort_order": 4,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "100% High-Buoyancy Float, Ultralight E-TPU / Rubber, Saltwater Safe, Quick-Dry",
+          "short_description": "Ultra-buoyant lake, beach, and pool fetch ball that rides high on the waterline for effortless spotting. Engineered in lightweight closed-cell E-TPU & waterproof rubber.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_0s",
+                  "text": "High-Buoyancy Water Fetch for Lake, Beach & Pool"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_1s",
+                  "text": "Standard heavy balls sink or sit low under ripples. Our Hydro-Float Aqua Teal & Bright Coral ball uses a closed-cell buoyant formulation so it floats high above the surface — keeping it instantly visible to swimming retrievers in waves and currents."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_2s",
+                  "text": "Engineered for Aquatic Play"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_3s",
+                  "text": "• Zero Water Absorption: Sealed closed-cell structure never gets waterlogged or mildewed. • Featherlight Jaw Carry: Gentle on teeth while still delivering long-distance throw aerodynamics and launcher compatibility. • Salt & Chlorine Resistant: Holds vivid Pantone pigments after repeated ocean and pool use."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_4s",
+                  "text": "Available Sizes & OEM Options"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-hydro-aqua-coral_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-hydro-aqua-coral_5s",
+                  "text": "Offered in standard 65mm (2.5\" / 58g) with custom logo embossing and waterproof hang-tag retail packaging."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-aqua-coral.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-aqua-coral.webp?v=chopkii\n/assets/balls/ball-aqua-coral-side.webp\n/assets/balls/water-fetch-action.webp\n/assets/balls/ball-multipack-4color.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "water-floating"
+          ]
+        }
+      },
+      {
+        "id": "ball-whistler-yellow-cobalt",
+        "slug": "acoustic-whistler-fetch-ball-yellow-cobalt",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue",
+          "category": "Sound & Glow",
+          "featured": true,
+          "sort_order": 5,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Canine High-Contrast Colors, Precision Air-Whistle Option, High Bounce, BPA-Free",
+          "short_description": "Canine-optimized yellow & cobalt blue spectrum (the exact two hues dogs see sharpest!) paired with optional mid-air acoustic whistle vents that ignite chasing instinct.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_0s",
+                  "text": "Scientifically Tuned for Canine Vision & Chase Drive"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_1s",
+                  "text": "Dogs have dichromatic vision that perceives yellow and blue with maximum contrast. Our Sunburst Yellow & Cobalt Blue fetch ball pairs canine-optimized optics with optional precision-molded acoustic channels that create a soft mid-air whistling sound when launched."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_2s",
+                  "text": "Key Specifications"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_3s",
+                  "text": "• Acoustic Options: Solid quiet bounce or integrated whistle/airflow core (no loose internal squeaker parts to swallow). • High-Elasticity Natural Rubber: Crisp bounce across grass, sand, and indoor floors. • Standard Size: 65mm (2.5\" — universal ball launcher fit)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_4s",
+                  "text": "Private Label Ready"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-whistler-yellow-cobalt_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-whistler-yellow-cobalt_5s",
+                  "text": "Ideal hero SKU for specialty pet chains and Amazon private-label brands looking to differentiate on canine science and interactive play."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-yellow-cobalt.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-yellow-cobalt.webp?v=chopkii\n/assets/balls/ball-yellow-cobalt-side.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "sound-glow"
+          ]
+        }
+      },
+      {
+        "id": "ball-max-glow-mint",
+        "slug": "max-glow-night-fetch-ball-luminescent-mint",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Max-Glow Night Fetch Ball — Luminescent Mint & Slate",
+          "category": "Sound & Glow",
+          "featured": true,
+          "sort_order": 6,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Photoluminescent Glow Rubber, 5-Min Rapid Charge, Battery-Free Safe, Launcher Fit",
+          "short_description": "Battery-free photoluminescent dog ball that charges under sunlight or a flashlight in minutes for 30+ minutes of bright dusk and nighttime fetch.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_0s",
+                  "text": "Extend Fetch After Sunset — Zero Batteries, 100% Pet-Safe"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_1s",
+                  "text": "Engineered with high-grade non-toxic strontium aluminate photoluminescent pigment blended directly into the rubber compound (never surface-painted), the Max-Glow Night Fetch Ball charges rapidly under daylight or phone flashlights and glows vividly through evening park sessions."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_2s",
+                  "text": "Technical Specs"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_3s",
+                  "text": "• Safe Luminescence: Zero LED electronics or button batteries — completely safe for water and vigorous chewing. • Charge & Glow: 5 minutes of bright light delivers 25–35 minutes of glowing play. • Mold Spec: 65mm (2.5\" — universal ball launcher compatible)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_4s",
+                  "text": "High-Margin Retail Bestseller"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-max-glow-mint_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-max-glow-mint_5s",
+                  "text": "Consistently ranks among the highest-converting seasonal Q4/winter fetch SKUs across US, UK, Canadian, and Northern European markets."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-glow-mint.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-glow-mint.webp?v=chopkii\n/assets/balls/ball-glow-mint-side.webp\n/assets/balls/oem-factory-pack.webp\n/assets/balls/ball-multipack-4color.webp?v=chopkii"
+        },
+        "taxonomies": {
+          "product_category": [
+            "sound-glow"
+          ]
+        }
+      },
+      {
+        "id": "ball-tough-crimson-black",
+        "slug": "heavy-chewer-tough-ball-crimson-obsidian",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black",
+          "category": "Heavy Chewer",
+          "featured": true,
+          "sort_order": 7,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Extra-Thick Wall Shore 65A, Puncture-Resistant Rubber, Large Breed Ready, 65mm (2.5\") Standard",
+          "short_description": "Reinforced extra-thick natural rubber wall (Shore 65A) built specifically for power chewers and large breeds like German Shepherds, Pitbulls, and Huskies.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_0s",
+                  "text": "Reinforced Wall Compound for Aggressive Chewers"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_1s",
+                  "text": "Standard hollow balls collapse quickly under powerful jaws. Our Heavy-Chewer Crimson & Obsidian edition steps up to a higher-durometer Shore 65A vulcanized natural rubber formulation with thickened rib walls that resist punctures while still preserving lively bounce."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_2s",
+                  "text": "Heavy-Duty Engineering"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_3s",
+                  "text": "• Tear-Resistant Matrix: High-tensile natural rubber engineered to withstand repeated jaw compression without splitting. • Deep X-Rib Traction: Promotes gum massage and easier pickup during tug-and-fetch play. • Standard Size: 65mm (2.5\" / 105g heavy-wall mold)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_4s",
+                  "text": "Quality Assurance"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-tough-crimson-black_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-tough-crimson-black_5s",
+                  "text": "Every production batch undergoes durometer, tensile tear, and drop-rebound inspection at our Vietnam factory prior to shipment."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-crimson-black.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-crimson-black.webp?v=chopkii\n/assets/balls/ball-crimson-black-side.webp\n/assets/balls/hero-fetch-action.webp\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "heavy-chewer"
+          ]
+        }
+      },
+      {
+        "id": "ball-pastel-lavender-mint",
+        "slug": "soft-bounce-fetch-ball-lavender-sage-mint",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus Soft-Bounce Pastel Ball — Lilac Lavender & Sage Mint",
+          "category": "Ultra Rubber",
+          "featured": false,
+          "sort_order": 8,
+          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "specs": "Soft Shore 50A Rubber, Puppy & Small Breed Friendly, S/M Sizes (50–65mm), Non-Toxic",
+          "short_description": "Gentle-durometer Shore 50A pastel fetch ball crafted for puppies, seniors, and small-to-medium breeds. Pairs seamlessly with our Sky Blue & Pink boutique collection.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-pastel-lavender-mint_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-lavender-mint_0s",
+                  "text": "Gentle Bounce & Modern Aesthetic for Boutique Pet Brands"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-lavender-mint_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-lavender-mint_1s",
+                  "text": "Formulated with a slightly softer Shore 50A elastic natural rubber compound, the Lilac Lavender & Sage Mint ball cushions impact for teething puppies, small breeds, and indoor hardwood fetch while maintaining vibrant matte colorfastness."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-lavender-mint_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-lavender-mint_2s",
+                  "text": "Collection Pairing"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-pastel-lavender-mint_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-pastel-lavender-mint_3s",
+                  "text": "Bundle together with our Sky Blue & Blush Pink edition to create a cohesive 2-pack or 4-pack pastel gift collection for specialty pet boutiques and online lifestyle brands."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-lavender-mint.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-lavender-mint.webp?v=chopkii\n/assets/balls/ball-lavender-mint-side.webp\n/assets/balls/ball-sky-pink.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp"
+        },
+        "taxonomies": {
+          "product_category": [
+            "ultra-rubber"
+          ]
+        }
+      },
+      {
+        "id": "ball-multipack-4color-oem",
+        "slug": "4-color-retail-value-pack-custom-pantone-oem",
+        "status": "published",
+        "data": {
+          "title": "Petloxtus 4-Color Retail Value Pack & Custom Pantone OEM Kit",
+          "category": "Multipacks & OEM",
+          "featured": true,
+          "sort_order": 9,
+          "moq": "MOQ 500 Packs (2,000 Balls) • Full Retail Packaging",
+          "specs": "Mixed 4-Color Assortment, Custom Pantone Matching, FSC Kraft / Mesh Pack, FBA Ready",
+          "short_description": "Turnkey 2-pack and 4-pack retail assortment ready for Amazon FBA, pet supermarkets, and private-label launches. Mix any Pantone colorways, sizes, and branded packaging.",
+          "description": [
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_0s",
+                  "text": "Turnkey Retail Multipacks Built for Shelf Velocity & Amazon FBA"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_1s",
+                  "text": "Boost average order value with curated 2-pack, 3-pack, or 4-pack assortments combining our top-performing colorways — or specify your own exclusive Pantone palette across the body and contoured X-rib grip."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_2",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_2s",
+                  "text": "Complete OEM & Retail Packaging Options"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_3",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_3s",
+                  "text": "• Packaging Styles: Recyclable FSC kraft window sleeve, breathable mesh bag with custom header card, PDQ counter display trays, or FBA polybags with FNSKU stickers. • Mold Customization: Embossed/debossed brand logo in the X-rib center, custom durometer tuning (50A / 55A / 65A), and mixed size packs. • Lead Time: 7–10 days for custom color samples; 25–35 days for mass production."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_4s",
+                  "text": "Tariff-Smart Vietnam Export"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "ball-multipack-4color-oem_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "ball-multipack-4color-oem_5s",
+                  "text": "Shipped direct from Vietnam (FOB Hai Phong / Cat Lai or CIF worldwide) with Certificate of Origin, BSCI/ISO9001 audit reports, and signed NDA protection for every private-label mold."
+                }
+              ]
+            }
+          ],
+          "image_url": "/assets/balls/ball-multipack-4color.webp?v=chopkii",
+          "gallery_urls": "/assets/balls/ball-multipack-4color.webp?v=chopkii\n/assets/balls/oem-factory-pack.webp\n/assets/balls/ball-orange-navy.webp?v=chopkii\n/assets/balls/ball-sky-pink.webp?v=chopkii"
+        },
+        "taxonomies": {
+          "product_category": [
+            "multipacks-oem"
+          ]
+        }
+      }
+    ],
+    "posts": [
+      {
+        "id": "post-rubber-vs-etpu-dog-balls",
+        "slug": "natural-rubber-vs-etpu-dog-fetch-balls-b2b-guide",
+        "status": "published",
+        "data": {
+          "title": "Natural Rubber vs. E-TPU Dog Balls: Choosing the Right Compound for Your Pet Brand",
+          "excerpt": "A technical B2B sourcing breakdown of bounce height, buoyancy, Shore A hardness, chew durability, and landed unit cost for high-performance dog fetch balls.",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "post1_0",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_0s",
+                  "text": "When launching or expanding a Chuckit!-style dog fetch ball line, the single most important engineering decision is selecting the right polymer compound for your target customer segment."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_1",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_1s",
+                  "text": "1. High-Bounce Natural Rubber (Shore 50A–65A)"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_2",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_2s",
+                  "text": "Natural rubber delivers the classic athletic snap, superior abrasion resistance on concrete and gravel, and rich matte dual-color molding. Tuning durometer from Shore 50A (puppy/soft fetch) up to 65A (heavy chewer) lets brands serve multiple breed sizes from a unified mold family."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_3",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_3s",
+                  "text": "2. Ultralight E-TPU & Buoyant Compounds"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_4",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_4s",
+                  "text": "For aquatic fetch and featherlight long-distance throws, closed-cell E-TPU and buoyant rubber blends ride high on the water surface without absorbing moisture or developing odor — making them summer retail bestsellers."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_5",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_5s",
+                  "text": "3. Compliance & Pet-Safe Testing"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post1_6",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post1_6s",
+                  "text": "Every Petloxtus dog ball compound is formulated 100% free of BPA, phthalates, and abrasive tennis-ball fiberglass felt, with batch testing support for EN71, ASTM F963, REACH, and CPSIA standards."
+                }
+              ]
+            }
+          ]
+        },
+        "taxonomies": {
+          "category": [
+            "sourcing-guides"
+          ],
+          "tag": [
+            "oem-odm",
+            "pet-products"
+          ]
+        },
+        "bylines": [
+          "petloxtus-team"
+        ]
+      },
+      {
+        "id": "post-pantone-oem-ball-packaging",
+        "slug": "custom-pantone-colorways-and-retail-packaging-for-dog-balls",
+        "status": "published",
+        "data": {
+          "title": "How Dual-Color Pantone Molding & Multipack Packaging Double Retail Sell-Through",
+          "excerpt": "Why two-tone contoured fetch balls outperform plain single-color toys on Amazon and retail shelves — plus MOQ and mold embossing specs from our Vietnam factory.",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "post2_0",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post2_0s",
+                  "text": "Walk any major pet retail aisle or scroll top-selling Amazon dog ball listings and one pattern stands out immediately: two-tone high-contrast balls with sculpted grip channels consistently dominate click-through and repeat purchases."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post2_1",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post2_1s",
+                  "text": "High-Visibility Sports Palettes vs. Boutique Pastels"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post2_2",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post2_2s",
+                  "text": "Outdoor performance buyers gravitate toward Signature Orange/Navy, Volt Lime/Charcoal, and Canine-Vision Yellow/Cobalt. Meanwhile, modern DTC brands are seeing explosive growth with curated pastel pairings like Sky Blue/Blush Pink and Lavender/Sage Mint."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post2_3",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post2_3s",
+                  "text": "Turnkey Multipacks & Low 1,000 PCS MOQ"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post2_4",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post2_4s",
+                  "text": "At Petloxtus Vietnam, buyers can pair custom Pantone body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."
+                }
+              ]
+            }
+          ]
+        },
+        "taxonomies": {
+          "category": [
+            "oem-odm"
+          ],
+          "tag": [
+            "custom-packaging",
+            "oem-odm"
+          ]
+        },
+        "bylines": [
+          "petloxtus-team"
+        ]
+      },
+      {
+        "id": "post-vietnam-dog-ball-sourcing",
+        "slug": "why-global-pet-brands-source-dog-ball-toys-from-vietnam",
+        "status": "published",
+        "data": {
+          "title": "Why Global Pet Retailers Are Moving Dog Ball Toy Production to Vietnam",
+          "excerpt": "How Vietnam's rubber supply ecosystem, favorable US/EU export tariffs, and audited BSCI/ISO9001 factories protect retail margins for private-label fetch toys.",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "post3_0",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post3_0s",
+                  "text": "As one of the world's top natural rubber producers with strong bilateral trade agreements across the US, EU, UK, Japan, and Australia, Vietnam has become the premier manufacturing hub for high-margin rubber and E-TPU dog fetch toys."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post3_1",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post3_1s",
+                  "text": "Direct Factory Control & Tariff Advantage"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "post3_2",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "post3_2s",
+                  "text": "Sourcing direct from Petloxtus eliminates multi-layer trading commissions while giving importers transparent Certificate of Origin documentation, strict batch QC on wall thickness and rebound height, and signed NDAs safeguarding proprietary molds."
+                }
+              ]
+            }
+          ]
+        },
+        "taxonomies": {
+          "category": [
+            "sourcing-guides"
+          ],
+          "tag": [
+            "sustainability",
+            "pet-products"
+          ]
+        },
+        "bylines": [
+          "petloxtus-team"
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "id": "page-about",
+        "slug": "about",
+        "status": "published",
+        "data": {
+          "title": "About Petloxtus — Vietnam Dog Ball Toys Factory",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "about_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "about_0s",
+                  "text": "Dedicated Vietnam Manufacturer of High-Bounce Dog Ball Toys"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "about_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "about_1s",
+                  "text": "Petloxtus Co., Ltd is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and E-TPU dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "about_2",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "about_2s",
+                  "text": "From our 2,000 m² Ninh Binh facility with 50+ skilled manufacturing technicians and a 20-member OEM/sourcing team, we manage every stage from Pantone color compounding and precision dual-color molding to drop-bounce QC, custom retail packaging, and worldwide FOB/CIF export."
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "page-privacy-policy",
+        "slug": "privacy-policy",
+        "status": "published",
+        "data": {
+          "title": "Privacy Policy",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "pp_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_0s",
+                  "text": "Privacy Policy"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_1s",
+                  "text": "This Privacy Policy describes our policies and procedures on the collection, use, and disclosure of Your information when You use the Service and tells You about Your privacy rights and how the law protects You."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_2",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_2s",
+                  "text": "We use your data to provide and improve the Service. By using the Service, you agree to the collection and use of information by this Privacy Policy."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_3",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_3s",
+                  "text": "Interpretation and Definitions"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_4",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_4s",
+                  "text": "Interpretation"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_5",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_5s",
+                  "text": "The words whose initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in the singular or plural."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_6",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_6s",
+                  "text": "Definitions"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_7",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_7s",
+                  "text": "For this Privacy Policy:"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_8",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_8s",
+                  "text": "Account means a unique account created for you to access our Service or parts of our Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_9",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_9s",
+                  "text": "Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_10",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_10s",
+                  "text": "Cookies are small files that are placed on your computer, mobile device, or any other device by a website, containing the details of your browsing history on that website among its many uses."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_11",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_11s",
+                  "text": "Country refers to: Vietnam"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_12",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_12s",
+                  "text": "Device means any device that can access the Service, such as a computer, a cellphone, or a digital tablet."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_13",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_13s",
+                  "text": "Personal Data is any information that relates to an identified or identifiable individual."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_14",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_14s",
+                  "text": "Service refers to the Website."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_15",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_15s",
+                  "text": "Service Provider means any natural or legal person who processes the data on behalf of the Company. It refers to third-party companies or individuals employed by the Company to facilitate the Service, to provide the Service on behalf of the Company, to perform services related to the Service, or to assist the Company in analyzing how the Service is used."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_16",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_16s",
+                  "text": "Usage Data refers to data collected automatically, either generated by the use of the Service or from the Service infrastructure itself (for example, the duration of a page visit)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_17",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_17s",
+                  "text": "Website refers to Natural Wood Toys, accessible from https://petloxtus.com"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_18",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_18s",
+                  "text": "You mean the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_19",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_19s",
+                  "text": "Collecting and Using Your Data"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_20",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_20s",
+                  "text": "Types of Data Collected"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_21",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_21s",
+                  "text": "Personal Data"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_22",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_22s",
+                  "text": "While using Our Service, we may ask you to provide us with certain personally identifiable information that can be used to contact or identify you. Personally identifiable information may include, but is not limited to:"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_23",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_23s",
+                  "text": "Usage Data"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_24",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_24s",
+                  "text": "Usage Data is collected automatically when using the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_25",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_25s",
+                  "text": "Usage Data may include information such as Your Device’s Internet Protocol address (e.g., IP address), browser type, browser version, the pages of our Service that you visit, the time and date of your visit, the time spent on those pages, unique device identifiers, and other diagnostic data."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_26",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_26s",
+                  "text": "When You access the Service by or through a mobile device, We may collect certain information automatically, including, but not limited to, the type of mobile device You use, Your mobile device unique ID, the IP address of Your mobile device, Your mobile operating system, the type of mobile Internet browser You use, unique device identifiers and other diagnostic data."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_27",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_27s",
+                  "text": "We may also collect information that your browser sends whenever you visit our Service or when you access the Service by or through a mobile device."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_28",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_28s",
+                  "text": "Tracking Technologies and Cookies"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_29",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_29s",
+                  "text": "We use Cookies and similar tracking technologies to track the activity on Our Service and store certain information. Tracking technologies used are beacons, tags, and scripts to collect and track information and to improve and analyze Our Service. The technologies we use may include:"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_30",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_30s",
+                  "text": "Cookies or Browser Cookies. A cookie is a small file placed on Your Device. You can instruct your browser to refuse all Cookies or to indicate when a Cookie is being sent. However, if you do not accept Cookies, you may not be able to use some parts of our Service. Unless you have adjusted your browser settings so that it will refuse Cookies, our Service may use Cookies."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_31",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_31s",
+                  "text": "Flash Cookies. Certain features of our Service may use local stored objects (or Flash Cookies) to collect and store information about your preferences or your activity on our Service. Flash Cookies are not managed by the same browser settings as those used for Browser Cookies. For more information on how you can delete Flash Cookies, please read “Where can I change the settings for disabling, or deleting local shared objects?”"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_32",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_32s",
+                  "text": "Web Beacons. Certain sections of our Service and our emails may contain small electronic files known as web beacons (also referred to as clear gifs, pixel tags, and single-pixel gifs) that permit the Company, for example, to count users who have visited those pages or opened an email and for other related website statistics (for example, recording the popularity of a certain section and verifying system and server integrity)."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_33",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_33s",
+                  "text": "Cookies can be “Persistent” or “Session” Cookies. Persistent Cookies remain on your personal computer or mobile device when you go offline, while Session Cookies are deleted as soon as you close your web browser."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_34",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_34s",
+                  "text": "We use both Session and Persistent Cookies for the purposes set out below:"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_35",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_35s",
+                  "text": "Necessary / Essential Cookies Type: Session Cookies Administered by: UsPurpose: These Cookies are essential to provide you with services available through the Website and to enable you to use some of its features. They help to authenticate users and prevent fraudulent use of user accounts. Without these Cookies, the services that you have asked for cannot be provided, and we only use these Cookies to provide you with those services."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_36",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_36s",
+                  "text": "Cookies Policy / Notice Acceptance Cookies Type: Persistent Cookies Administered by: UsPurpose: These Cookies identify if users have accepted the use of cookies on the Website."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_37",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_37s",
+                  "text": "Functionality Cookies Type: Persistent Cookies Administered by: UsPurpose: These Cookies allow us to remember choices you make when you use the Website, such as remembering your login details or language preference. The purpose of these Cookies is to provide you with a more personal experience and to avoid you having to re-enter your preferences every time you use the Website."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_38",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_38s",
+                  "text": "For more information about the cookies we use and your choices regarding cookies, please visit our Cookies Policy or the Cookies section of our Privacy Policy."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "pp_39",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "pp_39s",
+                  "text": "Use of Your Data"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "page-terms-of-service",
+        "slug": "terms-of-service",
+        "status": "published",
+        "data": {
+          "title": "Terms Of Service",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "tos_0",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_0s",
+                  "text": "Terms and Conditions"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_1",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_1s",
+                  "text": "Please read these terms and conditions carefully before using Our Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_2",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_2s",
+                  "text": "Interpretation and Definitions"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_3",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_3s",
+                  "text": "Interpretation"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_4",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_4s",
+                  "text": "The words whose initial letter is capitalized have meanings defined under the following conditions. The following definitions shall have the same meaning regardless of whether they appear in singular or plural."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_5",
+              "style": "h3",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_5s",
+                  "text": "Definitions"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_6",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_6s",
+                  "text": "For these Terms and Conditions:"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_7",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_7s",
+                  "text": "Affiliate means an entity that controls, is controlled by, or is under common control with a party, where “control” means ownership of 50% or more of the shares, equity interest, or other securities entitled to vote for election of directors or other managing authority."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_8",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_8s",
+                  "text": "Country refers to: Vietnam"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_9",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_9s",
+                  "text": "Company (referred to as either “the Company”, “We”, “Us” or “Our” in this Agreement) refers to PETLOXTUS, No. 10, Quy Nhat Town, Nghia Hung District, Nam Dinh Province"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_10",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_10s",
+                  "text": "Device means any device that can access the Service, such as a computer, a cellphone, or a digital tablet."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_11",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_11s",
+                  "text": "Service refers to the Website."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_12",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_12s",
+                  "text": "Terms and Conditions (also referred to as “Terms”) mean these Terms and Conditions that form the entire agreement between You and the Company regarding the use of the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_13",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_13s",
+                  "text": "Third-party Social Media Service means any services or content (including data, information, products, or services) provided by a third party that may be displayed, included, or made available by the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_14",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_14s",
+                  "text": "Website refers to natural wood toys, accessible from https://petloxtus.com"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_15",
+              "style": "normal",
+              "listItem": "bullet",
+              "level": 1,
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_15s",
+                  "text": "You mean the individual accessing or using the Service, or the company, or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_16",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_16s",
+                  "text": "Acknowledgment"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_17",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_17s",
+                  "text": "These are the Terms and Conditions governing the use of this Service and the agreement that operates between You and the Company. These Terms and Conditions set out the rights and obligations of all users regarding the use of the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_18",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_18s",
+                  "text": "Your access to and use of the Service is conditioned on your acceptance of and compliance with these Terms and Conditions. These Terms and Conditions apply to all visitors, users and others who access or use the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_19",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_19s",
+                  "text": "By accessing or using the Service, you agree to be bound by these Terms and Conditions. If you disagree with any part of these Terms and Conditions, then you may not access the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_20",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_20s",
+                  "text": "You represent that you are over the age of 18. The Company does not permit those under 18 to use the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_21",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_21s",
+                  "text": "Your access to and use of the Service is also conditioned on your acceptance of and compliance with the Privacy Policy of the Company. Our Privacy Policy describes our policies and procedures on the collection, use, and disclosure of your personal information when you use the Application or the Website and tells you about your privacy rights and how the law protects you. Please read our Privacy Policy carefully before using our Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_22",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_22s",
+                  "text": "Links to Other Websites"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_23",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_23s",
+                  "text": "Our Service may contain links to third-party websites or services that are not owned or controlled by the Company."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_24",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_24s",
+                  "text": "The Company has no control over, and assumes no responsibility for, the content, privacy policies, or practices of any third-party websites or services. You further acknowledge and agree that the Company shall not be responsible or liable, directly or indirectly, for any damage or loss caused or alleged to be caused by or in connection with the use of or reliance on any such content, goods, or services available on or through any such websites or services."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_25",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_25s",
+                  "text": "We strongly advise you to read the terms and conditions and privacy policies of any third-party websites or services that you visit."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_26",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_26s",
+                  "text": "Termination"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_27",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_27s",
+                  "text": "We may terminate or suspend your access immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach these Terms and Conditions."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_28",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_28s",
+                  "text": "Upon termination, your right to use the Service will cease immediately."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_29",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_29s",
+                  "text": "Limitation of Liability"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_30",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_30s",
+                  "text": "Notwithstanding any damages that you might incur, the entire liability of the Company and any of its suppliers under any provision of these Terms and your exclusive remedy for all of the foregoing shall be limited to the amount paid by you through the Service if you haven’t purchased anything through the Service."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_31",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_31s",
+                  "text": "To the maximum extent permitted by applicable law, in no event shall the Company or its suppliers be liable for any special, incidental, indirect, or consequential damages whatsoever (including, but not limited to, damages for loss of profits, loss of data or other information, for business interruption, for personal injury, loss of privacy arising out of or in any way related to the use of or inability to use the Service, third-party software and/or third-party hardware used with the Service, or otherwise in connection with any provision of this Terms), even if the Company or any supplier has been advised of the possibility of such damages and even if the remedy fails of its essential purpose."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_32",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_32s",
+                  "text": "Some states do not allow the exclusion of implied warranties or limitation of liability for incidental or consequential damages, which means that some of the above limitations may not apply. In these states, each party’s liability will be limited to the greatest extent permitted by law."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_33",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_33s",
+                  "text": "“AS IS” and “AS AVAILABLE” Disclaimer"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_34",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_34s",
+                  "text": "The Service is provided to You “AS IS” and “AS AVAILABLE” and with all faults and defects without warranty of any kind. To the maximum extent permitted under applicable law, the Company, on its behalf and behalf of its Affiliates and its and their respective licensors and service providers, expressly disclaims all warranties, whether express, implied, statutory or otherwise, concerning the Service, including all implied warranties of merchantability, fitness for a particular purpose, title and non-infringement, and warranties that may arise out of course of dealing, course of performance, usage or trade practice. Without limitation to the foregoing, the Company provides no warranty or undertaking, and makes no representation of any kind that the Service will meet Your requirements, achieve any intended results, be compatible or work with any other software, applications, systems or services, operate without interruption, meet any performance or reliability standards or be error free or that any errors or defects can or will be corrected."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_35",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_35s",
+                  "text": "Without limiting the foregoing, neither the Company nor any of the company’s provider makes any representation or warranty of any kind, express or implied: (i) as to the operation or availability of the Service, or the information, content, and materials or products included thereon; (ii) that the Service will be uninterrupted or error-free; (iii) as to the accuracy, reliability, or currency of any information or content provided through the Service; or (iv) that the Service, its servers, the content, or e-mails sent from or on behalf of the Company are free of viruses, scripts, trojan horses, worms, malware, timebombs or other harmful components."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_36",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_36s",
+                  "text": "Some jurisdictions do not allow the exclusion of certain types of warranties or limitations on applicable statutory rights of a consumer, so some or all of the above exclusions and limitations may not apply to You. But in such a case, the exclusions and limitations outlined in this section shall be applied to the greatest extent enforceable under applicable law."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_37",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_37s",
+                  "text": "Governing Law"
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_38",
+              "style": "normal",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_38s",
+                  "text": "The laws of the Country, excluding its conflicts of law rules, shall govern these Terms and your use of the Service. Your use of the Application may also be subject to other local, state, national, or international laws."
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "tos_39",
+              "style": "h2",
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "tos_39s",
+                  "text": "Disputes Resolution"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -29,7 +29,7 @@ export default defineConfig({
 			database: d1({ binding: "DB", session: "auto", coalesce: true }),
 			storage: r2({ binding: "MEDIA" }),
 			admin: {
-				favicon: "/favicon-32x32.png?v=2",
+				favicon: "/favicon-32x32.png?v=3",
 			},
 		}),
 	],
