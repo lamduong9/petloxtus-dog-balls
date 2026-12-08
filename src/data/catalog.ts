@@ -73,7 +73,7 @@ function normalizeRawProduct(
       ? rawGallery
       : [primaryImage];
 
-  const specs = (data.specs || "Natural High-Bounce Rubber, S/M/L/XL (50–89mm), Launcher Compatible, Pet-Safe")
+  const specs = (data.specs || "Natural High-Bounce Rubber, 65mm (2.5\") Standard, Launcher Compatible, Pet-Safe")
     .split(",")
     .map((s) => s.trim())
     .filter(Boolean)
