@@ -570,7 +570,7 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  height: 86px;
+  height: 96px;
 }
 
 .brand-mark {
@@ -582,7 +582,7 @@ h1, h2, h3, h4 {
 }
 
 .brand-mark img {
-  height: 52px;
+  height: 66px;
   width: auto;
   object-fit: contain;
   flex-shrink: 0;
@@ -596,14 +596,14 @@ h1, h2, h3, h4 {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: clamp(16px, 1.9vw, 30px);
+  gap: clamp(16px, 2vw, 30px);
   list-style: none;
   flex-wrap: nowrap;
 }
 
 .nav-links a {
-  font-size: 0.96rem;
-  font-weight: 600;
+  font-size: 1.06rem;
+  font-weight: 700;
   color: var(--ink-800);
   position: relative;
   padding: 8px 0;
@@ -1761,7 +1761,7 @@ h1, h2, h3, h4 {
 }
 
 .footer-logo-pill img {
-  height: 48px;
+  height: 58px;
   width: auto;
   object-fit: contain;
   display: block;
@@ -2398,20 +2398,20 @@ body.modal-open .mobile-sticky-bar {
    ========================================================================== */
 @media (max-width: 1220px) {
   .header-inner {
-    height: 80px;
+    height: 86px;
     gap: 16px;
   }
 
   .brand-mark img {
-    height: 40px;
+    height: 56px;
   }
 
   .nav-links {
-    gap: 16px;
+    gap: 18px;
   }
 
   .nav-links a {
-    font-size: 0.9rem;
+    font-size: 0.98rem;
   }
 
   .site-header .btn--sm {
@@ -2578,12 +2578,12 @@ body.modal-open .mobile-sticky-bar {
   }
 
   .header-inner {
-    height: 74px;
+    height: 78px;
     gap: 10px;
   }
 
   .brand-mark img {
-    height: 36px;
+    height: 48px;
   }
 
   .lang-select {
