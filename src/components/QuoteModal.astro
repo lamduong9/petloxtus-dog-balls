@@ -1,10 +1,14 @@
 ---
+import LeadGate from "./LeadGate.astro";
+
 interface Props {
   defaultProduct?: string;
 }
 
 const { defaultProduct = "Chopkii Dog Ball Toys — Full OEM Catalog & Sample Kit" } = Astro.props;
 ---
+
+<LeadGate />
 
 <div id="quote-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal-dialog">

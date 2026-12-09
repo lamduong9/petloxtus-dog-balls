@@ -71,18 +71,29 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Lock scroll while Lead Gate or Quote Modal is open */
+/* Lock scroll & blur content on all pages while mandatory Lead Gate or Quote Modal is open */
+html.gate-pending,
+html.gate-pending body,
 body.gate-locked,
 body.modal-open {
   overflow: hidden;
 }
 
-body.gate-locked #site-wrapper {
-  filter: blur(10px) brightness(0.78);
+html.gate-pending body > *:not(#lead-gate):not(script):not(style),
+body.gate-locked > *:not(#lead-gate):not(script):not(style) {
+  filter: blur(12px) brightness(0.72);
   pointer-events: none;
   user-select: none;
-  transform: scale(1.01);
-  transition: filter 0.55s ease, transform 0.55s ease;
+  transition: filter 0.45s ease;
+}
+
+html:not(.gate-pending) body:not(.gate-locked) #lead-gate {
+  display: none;
+}
+
+html.gate-pending #lead-gate,
+body.gate-locked #lead-gate {
+  display: flex;
 }
 
 #site-wrapper {
@@ -389,7 +400,8 @@ h1, h2, h3, h4 {
   gap: 8px;
 }
 
-.cert-pill {
+.cert-pill,
+.lead-gate__certs span {
   padding: 5px 12px;
   border-radius: var(--radius-pill);
   font-size: 0.71rem;
@@ -416,18 +428,30 @@ h1, h2, h3, h4 {
   margin-bottom: 16px;
 }
 
-.gate-badge {
+.gate-badge,
+.lead-gate__tag {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   font-size: 0.73rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--brand-600);
   background: var(--cream-200);
   padding: 6px 12px;
   border-radius: var(--radius-pill);
+}
+
+.lang-select--compact {
+  padding: 5px 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(22, 20, 18, 0.16);
+  background: #ffffff;
+  color: var(--ink-900);
+  cursor: pointer;
 }
 
 .lang-select {

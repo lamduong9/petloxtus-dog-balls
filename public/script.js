@@ -98,6 +98,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function unlockSite(profile) {
+    document.documentElement.classList.remove("gate-pending");
     document.body.classList.remove("gate-locked");
     if (leadGate) leadGate.classList.add("is-hidden");
     localStorage.setItem(STORAGE_KEYS.UNLOCKED, "true");
@@ -109,6 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function lockSite() {
     localStorage.removeItem(STORAGE_KEYS.UNLOCKED);
+    document.documentElement.classList.add("gate-pending");
     document.body.classList.add("gate-locked");
     if (leadGate) leadGate.classList.remove("is-hidden");
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -123,11 +125,18 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   if (leadGate) {
-    // Homepage opens immediately without blocking modal; Lead Gate can still be previewed from the footer button.
-    document.body.classList.remove("gate-locked");
-    leadGate.classList.add("is-hidden");
-    const saved = loadSavedProfile();
-    if (saved) prefillQuoteForm(saved);
+    const isUnlocked = localStorage.getItem(STORAGE_KEYS.UNLOCKED) === "true";
+    if (isUnlocked) {
+      document.documentElement.classList.remove("gate-pending");
+      document.body.classList.remove("gate-locked");
+      leadGate.classList.add("is-hidden");
+      const saved = loadSavedProfile();
+      if (saved) prefillQuoteForm(saved);
+    } else {
+      document.documentElement.classList.add("gate-pending");
+      document.body.classList.add("gate-locked");
+      leadGate.classList.remove("is-hidden");
+    }
   }
 
   if (window.location.hash && window.location.hash.length > 1) {
@@ -138,13 +147,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
   window.addEventListener("hashchange", scrollToHashTarget);
-
-  const skipGateBtn = document.getElementById("skip-gate-btn");
-  if (skipGateBtn) {
-    skipGateBtn.addEventListener("click", () => {
-      unlockSite(null);
-    });
-  }
 
   if (leadGateForm) {
     leadGateForm.addEventListener("submit", async (e) => {

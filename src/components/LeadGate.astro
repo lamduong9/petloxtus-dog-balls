@@ -1,0 +1,113 @@
+---
+// Mandatory B2B Registration Gate — protects all public Chopkii storefront pages
+// until a visitor submits valid business contact details (no skip / no guest bypass).
+---
+
+<div id="lead-gate" class="lead-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="lead-gate__card">
+    <div class="lead-gate__visual">
+      <img
+        src="/assets/balls/hero-fetch-action.webp"
+        alt="Golden retriever catching Chopkii high-bounce orange and navy dog fetch ball"
+        class="lead-gate__bg-img"
+      />
+      <div class="lead-gate__visual-inner">
+        <div class="lead-gate__brand">
+          <div class="lead-gate__logo-pill">
+            <img src="/assets/logo.png?v=5" alt="Chopkii® Official Logo" class="lead-gate__logo" />
+          </div>
+        </div>
+        <div class="lead-gate__pitch">
+          <h2 id="gate-title" data-i18n="gate_title">Vietnam High-Bounce Dog Ball Toys Factory.</h2>
+          <p data-i18n="gate_pitch">
+            Access factory-direct FOB pricing, custom Pantone dual-color matching, 65mm (2.5") launcher-fit molds, and 7–10 day OEM sample kits.
+          </p>
+          <ul class="lead-gate__perks">
+            <li data-i18n="gate_perk_1">9 High-Performance 65mm Dog Ball Models &amp; Custom Pantone Colorways</li>
+            <li data-i18n="gate_perk_2">Natural Rubber (50A–65A), Hydro-Float E-TPU &amp; Max-Glow Compounds</li>
+            <li data-i18n="gate_perk_3">Low MOQ (1,000 PCS) • EN71, ASTM F963, BSCI &amp; ISO9001</li>
+          </ul>
+        </div>
+        <div class="lead-gate__certs">
+          <span>EN71</span>
+          <span>ASTM F963</span>
+          <span>BSCI</span>
+          <span>ISO 9001</span>
+          <span>REACH</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lead-gate__form-wrap">
+      <div class="lead-gate__top-bar">
+        <span class="lead-gate__tag" data-i18n="gate_tag">🔒 Mandatory B2B Access</span>
+        <select class="lang-select lang-select--compact js-lang-switcher" aria-label="Select language">
+          <option value="en">🇬🇧 EN</option>
+          <option value="vi">🇻🇳 VI</option>
+          <option value="de">🇩🇪 DE</option>
+          <option value="fr">🇫🇷 FR</option>
+          <option value="es">🇪🇸 ES</option>
+          <option value="ja">🇯🇵 JA</option>
+          <option value="ko">🇰🇷 KO</option>
+          <option value="zh">🇨🇳 ZH</option>
+        </select>
+      </div>
+      <h3 data-i18n="gate_heading">Register to Enter Chopkii</h3>
+      <p class="lead-gate__hint" data-i18n="gate_hint">
+        Registration is required to view our full 65mm OEM dog ball catalog, FOB price sheet, and custom color sample program.
+      </p>
+      <form id="lead-gate-form" class="form-grid" novalidate>
+        <div class="form-group">
+          <label for="gate-company"><span data-i18n="lbl_company">Company Name</span> <span>*</span></label>
+          <input
+            type="text"
+            id="gate-company"
+            class="form-control"
+            placeholder="e.g. Summit Pet Gear / Retail Group"
+            autocomplete="organization"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="gate-email"><span data-i18n="lbl_email">Business Email</span> <span>*</span></label>
+          <input
+            type="email"
+            id="gate-email"
+            class="form-control"
+            placeholder="sourcing@yourbrand.com"
+            autocomplete="email"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="gate-phone"><span data-i18n="lbl_phone">Phone / WhatsApp</span> <span>*</span></label>
+          <input
+            type="tel"
+            id="gate-phone"
+            class="form-control"
+            placeholder="+1 / +44 / +84 ..."
+            autocomplete="tel"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="gate-country" data-i18n="lbl_market_opt">Destination Market (Optional)</label>
+          <input
+            type="text"
+            id="gate-country"
+            class="form-control"
+            placeholder="e.g. USA, Germany, UK, Australia, Vietnam"
+            autocomplete="country-name"
+          />
+        </div>
+        <button type="submit" class="btn btn--brand btn--full" data-i18n="gate_submit">
+          Register &amp; Enter Chopkii →
+        </button>
+        <div id="lead-gate-status" class="form-status" aria-live="polite"></div>
+      </form>
+      <p class="lead-gate__privacy" data-i18n="gate_privacy">
+        100% confidential B2B factory access. Strict NDA available for all custom molds &amp; private-label brands.
+      </p>
+    </div>
+  </div>
+</div>
