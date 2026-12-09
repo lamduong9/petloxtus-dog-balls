@@ -23,7 +23,6 @@ const STORAGE_KEYS = {
 };
 
 async function sendLeadToWebhook(payload) {
-  const webhookUrl = getWebhookUrl();
   const enrichedPayload = {
     brand: "Chopkii Co., Ltd",
     domain: "chopkii.com",
@@ -35,13 +34,8 @@ async function sendLeadToWebhook(payload) {
     ...payload
   };
 
-  if (!webhookUrl) {
-    console.info("[Chopkii Lead Webhook] Ready (set PUBLIC_LEAD_WEBHOOK_URL to enable POST):", enrichedPayload);
-    return { ok: true, demo: true };
-  }
-
   try {
-    const response = await fetch(webhookUrl, {
+    const response = await fetch("/api/lead", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -50,21 +44,11 @@ async function sendLeadToWebhook(payload) {
       body: JSON.stringify(enrichedPayload),
       keepalive: true
     });
-    return { ok: response.ok, status: response.status };
+    const data = await response.json().catch(() => ({}));
+    return { ok: response.ok, status: response.status, ...data };
   } catch (err) {
-    try {
-      await fetch(webhookUrl, {
-        method: "POST",
-        mode: "no-cors",
-        headers: { "Content-Type": "text/plain;charset=utf-8" },
-        body: JSON.stringify(enrichedPayload),
-        keepalive: true
-      });
-      return { ok: true, opaque: true };
-    } catch (fallbackErr) {
-      console.warn("[Chopkii Webhook] Network error (non-blocking):", fallbackErr);
-      return { ok: false, error: fallbackErr };
-    }
+    console.warn("[Chopkii /api/lead] Network error (non-blocking):", err);
+    return { ok: false, error: err };
   }
 }
 

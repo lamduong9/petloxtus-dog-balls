@@ -5,7 +5,9 @@
 	"compatibility_date": "2026-02-24",
 	"compatibility_flags": ["nodejs_compat"],
 	"vars": {
-		"PUBLIC_LEAD_WEBHOOK_URL": ""
+		"PUBLIC_LEAD_WEBHOOK_URL": "",
+		"LARK_APP_TOKEN": "MuzqbMSB3a3nt0sZR6bllTNcgxd",
+		"LARK_API_BASE": "https://open.larksuite.com/open-apis"
 	},
 	"d1_databases": [
 		{
