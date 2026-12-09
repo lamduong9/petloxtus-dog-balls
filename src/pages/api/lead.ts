@@ -54,6 +54,146 @@ function normalizeKey(name: string): string {
     .replace(/[^a-z0-9]/g, "");
 }
 
+const REQUIRED_LARK_COLUMNS: Array<{
+  name: string;
+  type: number;
+  aliases: string[];
+}> = [
+  {
+    name: "Tên công ty / Khách hàng",
+    type: 1,
+    aliases: ["company", "congty", "tencongty", "khachhang", "tenkhachhang", "thuonghieu", "brand", "name"],
+  },
+  {
+    name: "Email",
+    type: 1,
+    aliases: ["email", "mail", "businessemail", "emaildoanhnghiep"],
+  },
+  {
+    name: "Số điện thoại / WhatsApp",
+    type: 1,
+    aliases: ["phone", "tel", "whatsapp", "sdt", "sodienthoai", "dienthoai", "mobile", "zalo"],
+  },
+  {
+    name: "Địa chỉ / Quốc gia",
+    type: 1,
+    aliases: ["diachi", "address", "country", "quocgia", "thitruong", "market", "port", "location"],
+  },
+  {
+    name: "Loại đăng ký",
+    type: 1,
+    aliases: ["loaidangky", "event", "source", "nguon", "type", "form"],
+  },
+  {
+    name: "Sản phẩm quan tâm",
+    type: 1,
+    aliases: ["sanpham", "product", "maubong", "model", "collection"],
+  },
+  {
+    name: "Số lượng dự kiến",
+    type: 1,
+    aliases: ["soluong", "volume", "quantity", "qty", "moq"],
+  },
+  {
+    name: "Ghi chú / Yêu cầu",
+    type: 1,
+    aliases: ["ghichu", "yeucau", "notes", "note", "message", "noidung", "specs"],
+  },
+  {
+    name: "Trang truy cập",
+    type: 1,
+    aliases: ["trangtruycap", "pageurl", "url", "link", "website"],
+  },
+  {
+    name: "Thời gian đăng ký",
+    type: 5,
+    aliases: ["thoigiandangky", "thoigian", "timestamp", "ngaydangky", "createdat", "date", "time"],
+  },
+];
+
+function findMatchingField(fields: LarkField[], aliases: string[], exactName: string): LarkField | undefined {
+  const exactNorm = normalizeKey(exactName);
+  const byExact = fields.find((f) => normalizeKey(f.field_name) === exactNorm);
+  if (byExact) return byExact;
+  return fields.find((f) => {
+    const n = normalizeKey(f.field_name);
+    return aliases.some((a) => n === a || n.includes(a));
+  });
+}
+
+async function ensureLarkBaseColumns(
+  apiBase: string,
+  appToken: string,
+  tableId: string,
+  authHeaders: Record<string, string>,
+  existingFields: LarkField[]
+): Promise<{ fields: LarkField[]; provisioned: string[] }> {
+  const fields = [...existingFields];
+  const provisioned: string[] = [];
+
+  // 1. Rename default unnamed primary column ("Text" / "Đoạn văn bản" / "多行文本") to "Tên công ty / Khách hàng"
+  const primaryCol = fields[0];
+  const primaryNorm = primaryCol ? normalizeKey(primaryCol.field_name) : "";
+  if (
+    primaryCol &&
+    primaryCol.type === 1 &&
+    ["text", "oanvanban", "doanvanban", "vanban", "multiline", "untitled", ""].includes(primaryNorm)
+  ) {
+    try {
+      const renameRes = await fetch(
+        `${apiBase}/bitable/v1/apps/${appToken}/tables/${tableId}/fields/${primaryCol.field_id}`,
+        {
+          method: "PUT",
+          headers: authHeaders,
+          body: JSON.stringify({
+            field_name: REQUIRED_LARK_COLUMNS[0].name,
+            type: 1,
+          }),
+        }
+      );
+      const renameJson = (await renameRes.json()) as { code?: number };
+      if (renameRes.ok && renameJson.code === 0) {
+        primaryCol.field_name = REQUIRED_LARK_COLUMNS[0].name;
+        provisioned.push(`renamed:${REQUIRED_LARK_COLUMNS[0].name}`);
+      }
+    } catch (_) {
+      // Non-blocking
+    }
+  }
+
+  // 2. Create any missing separate columns cleanly
+  for (const col of REQUIRED_LARK_COLUMNS) {
+    const existing = findMatchingField(fields, col.aliases, col.name);
+    if (existing) continue;
+
+    try {
+      const addRes = await fetch(
+        `${apiBase}/bitable/v1/apps/${appToken}/tables/${tableId}/fields`,
+        {
+          method: "POST",
+          headers: authHeaders,
+          body: JSON.stringify({
+            field_name: col.name,
+            type: col.type,
+          }),
+        }
+      );
+      const addJson = (await addRes.json()) as {
+        code?: number;
+        data?: { field?: LarkField };
+      };
+      if (addRes.ok && addJson.code === 0 && addJson.data?.field) {
+        fields.push(addJson.data.field);
+        provisioned.push(`created:${col.name}`);
+      }
+    } catch (_) {
+      // Non-blocking
+    }
+  }
+
+  return { fields, provisioned };
+}
+
 function buildSmartLarkFields(
   schemaFields: LarkField[],
   lead: Required<
@@ -76,87 +216,37 @@ function buildSmartLarkFields(
   const result: Record<string, unknown> = {};
   const tsMs = Date.parse(lead.timestamp) || Date.now();
   const eventLabel =
-    lead.event === "quote_request" ? "Quote Request" : "Website Registration";
+    lead.event === "quote_request" ? "Yêu cầu báo giá (Quote)" : "Đăng ký vào Web (Lead Gate)";
 
-  const matchers: Array<{
-    keys: string[];
-    value: string;
-    isDate?: boolean;
-    isUrl?: boolean;
-  }> = [
-    {
-      keys: ["company", "congty", "tencongty", "thuonghieu", "brand", "khachhang", "ten", "name", "organization"],
-      value: lead.company,
-    },
-    {
-      keys: ["email", "mail", "thu", "businessemail", "emaildoanhnghiep"],
-      value: lead.email,
-    },
-    {
-      keys: ["phone", "tel", "whatsapp", "sdt", "sodienthoai", "dienthoai", "mobile", "zalo", "contact"],
-      value: lead.phone,
-    },
-    {
-      keys: ["country", "market", "quocgia", "thitruong", "port", "cang", "diachi", "location", "destination"],
-      value: lead.country,
-    },
-    {
-      keys: ["product", "sanpham", "maubong", "model", "item", "collection"],
-      value: lead.product,
-    },
-    {
-      keys: ["volume", "quantity", "qty", "soluong", "moq", "order"],
-      value: lead.volume,
-    },
-    {
-      keys: ["notes", "note", "ghichu", "yeucau", "message", "noidung", "specs", "detail", "mota"],
-      value: lead.notes,
-    },
-    {
-      keys: ["event", "source", "nguon", "type", "loai", "form", "trangthai"],
-      value: eventLabel,
-    },
-    {
-      keys: ["pageurl", "url", "link", "trang", "website"],
-      value: lead.pageUrl,
-      isUrl: true,
-    },
-    {
-      keys: ["language", "lang", "ngonngu"],
-      value: lead.language,
-    },
-    {
-      keys: ["timestamp", "time", "date", "ngay", "thoigian", "createdat", "ngaydangky"],
-      value: lead.timestamp,
-      isDate: true,
-    },
-  ];
+  const valueByCol: Record<string, { value: string; isDate?: boolean; isUrl?: boolean }> = {
+    "Tên công ty / Khách hàng": { value: lead.company },
+    "Email": { value: lead.email },
+    "Số điện thoại / WhatsApp": { value: lead.phone },
+    "Địa chỉ / Quốc gia": { value: lead.country },
+    "Loại đăng ký": { value: eventLabel },
+    "Sản phẩm quan tâm": { value: lead.product },
+    "Số lượng dự kiến": { value: lead.volume },
+    "Ghi chú / Yêu cầu": { value: lead.notes },
+    "Trang truy cập": { value: lead.pageUrl, isUrl: true },
+    "Thời gian đăng ký": { value: lead.timestamp, isDate: true },
+  };
 
-  const used = new Set<string>();
-  for (const field of schemaFields) {
-    // Skip auto-computed Lark field types (formula=20, createdTime=1001, modifiedTime=1002, etc.)
-    if (field.type >= 19) continue;
+  for (const col of REQUIRED_LARK_COLUMNS) {
+    const spec = valueByCol[col.name];
+    if (!spec || !spec.value) continue;
+    const matched = findMatchingField(schemaFields, col.aliases, col.name);
+    if (!matched || matched.type >= 19) continue;
 
-    const norm = normalizeKey(field.field_name);
-    for (const m of matchers) {
-      if (!m.value) continue;
-      if (m.keys.some((k) => norm === k || norm.includes(k))) {
-        if (field.type === 5 && m.isDate) {
-          // Lark DateTime field expects Unix ms
-          result[field.field_name] = tsMs;
-        } else if (field.type === 15 && m.isUrl) {
-          // Lark URL field expects { text, link }
-          result[field.field_name] = { text: m.value, link: m.value };
-        } else {
-          result[field.field_name] = m.value;
-        }
-        used.add(field.field_name);
-        break;
-      }
+    if (matched.type === 5 && spec.isDate) {
+      result[matched.field_name] = tsMs;
+    } else if (matched.type === 15 && spec.isUrl) {
+      result[matched.field_name] = { text: spec.value, link: spec.value };
+    } else {
+      result[matched.field_name] = spec.value;
     }
   }
 
-  // Fallback: if table has completely custom column names, put a clean summary in the first text column
+  // Fallback if somehow no column matched
   if (Object.keys(result).length === 0) {
     const firstText = schemaFields.find((f) => f.type === 1);
     if (firstText) {
@@ -164,10 +254,7 @@ function buildSmartLarkFields(
         `[${eventLabel}] ${lead.company}`,
         `Email: ${lead.email}`,
         `Phone: ${lead.phone}`,
-        lead.country ? `Market: ${lead.country}` : "",
-        lead.product ? `Product: ${lead.product}` : "",
-        lead.volume ? `Qty: ${lead.volume}` : "",
-        lead.notes ? `Notes: ${lead.notes}` : "",
+        lead.country ? `Địa chỉ: ${lead.country}` : "",
       ]
         .filter(Boolean)
         .join(" | ");
@@ -248,7 +335,7 @@ async function syncToLarkBitableApi(
     tableId = firstTable.table_id;
   }
 
-  // 3. Read table fields for automatic column matching
+  // 3. Read table fields & auto-provision separate clean columns if missing
   const fieldsRes = await fetch(
     `${apiBase}/bitable/v1/apps/${appToken}/tables/${tableId}/fields?page_size=100`,
     { headers: authHeaders }
@@ -257,22 +344,16 @@ async function syncToLarkBitableApi(
     code?: number;
     data?: { items?: LarkField[] };
   };
-  const schemaFields = fieldsJson.data?.items ?? [];
+  const rawFields = fieldsJson.data?.items ?? [];
+  const { fields: schemaFields, provisioned } = await ensureLarkBaseColumns(
+    apiBase,
+    appToken,
+    tableId,
+    authHeaders,
+    rawFields
+  );
 
-  const mappedFields =
-    schemaFields.length > 0
-      ? buildSmartLarkFields(schemaFields, lead)
-      : {
-          "Company Name": lead.company,
-          "Business Email": lead.email,
-          "Phone / WhatsApp": lead.phone,
-          "Destination Market": lead.country,
-          Event: lead.event,
-          Product: lead.product,
-          Quantity: lead.volume,
-          Notes: lead.notes,
-          Timestamp: lead.timestamp,
-        };
+  const mappedFields = buildSmartLarkFields(schemaFields, lead);
 
   // 4. Create record in Lark Base
   const createRes = await fetch(
@@ -295,9 +376,10 @@ async function syncToLarkBitableApi(
     };
   }
 
+  const provNote = provisioned.length > 0 ? `:cols[${provisioned.join(",")}]` : "";
   return {
     synced: true,
-    detail: `lark_bitable:${tableId}:${createJson.data?.record?.record_id ?? "ok"}`,
+    detail: `lark_bitable:${tableId}:${createJson.data?.record?.record_id ?? "ok"}${provNote}`,
   };
 }
 
