@@ -28,6 +28,8 @@ interface EnvBindings {
   PUBLIC_LEAD_WEBHOOK_URL?: string;
   LARK_APP_ID?: string;
   LARK_APP_SECRET?: string;
+  App_ID?: string;
+  App_Secret?: string;
   LARK_APP_TOKEN?: string;
   LARK_TABLE_ID?: string;
   LARK_API_BASE?: string;
@@ -194,10 +196,10 @@ async function syncToLarkBitableApi(
     >
   >
 ): Promise<{ synced: boolean; detail: string }> {
-  const appId = cfEnv.LARK_APP_ID?.trim();
-  const appSecret = cfEnv.LARK_APP_SECRET?.trim();
+  const appId = (cfEnv.LARK_APP_ID || cfEnv.App_ID || "").trim();
+  const appSecret = (cfEnv.LARK_APP_SECRET || cfEnv.App_Secret || "").trim();
   if (!appId || !appSecret) {
-    return { synced: false, detail: "LARK_APP_ID/LARK_APP_SECRET not configured" };
+    return { synced: false, detail: "LARK_APP_ID/LARK_APP_SECRET (or App_ID/App_Secret) not configured" };
   }
 
   const apiBase = (cfEnv.LARK_API_BASE?.trim() || DEFAULT_LARK_API_BASE).replace(/\/$/, "");
@@ -456,6 +458,7 @@ export const POST: APIRoute = async ({ request }) => {
         storedInD1: leadRowId !== null,
         larkSynced: anySynced,
         larkBase: cfEnv.LARK_APP_TOKEN || DEFAULT_LARK_APP_TOKEN,
+        larkDetail: detailSummary,
       }),
       { status: 200, headers: { "Content-Type": "application/json" } }
     );
