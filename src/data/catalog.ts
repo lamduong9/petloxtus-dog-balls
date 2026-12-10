@@ -151,11 +151,12 @@ function normalizeRawProduct(
     }
   }
 
-  const specs = (data.specs || "Natural High-Bounce Rubber, 65mm (2.5\") Standard, Launcher Compatible, Pet-Safe")
-    .split(",")
-    .map((s) => s.trim())
-    .filter(Boolean)
-    .slice(0, 4);
+  const specs = [
+    "High-Bounce Natural Rubber",
+    '65mm (2.5") • 85g',
+    "Floats on Water",
+    "Launcher Compatible",
+  ];
 
   const rawCategory = data.category || "Ultra Rubber";
   const category = CONSOLIDATED_TO_ULTRA.has(rawCategory) ? "Ultra Rubber" : rawCategory;
