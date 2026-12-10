@@ -161,16 +161,25 @@ function normalizeRawProduct(
   const rawCategory = data.category || "Ultra Rubber";
   const category = CONSOLIDATED_TO_ULTRA.has(rawCategory) ? "Ultra Rubber" : rawCategory;
 
+  const cleanTitle = (data.title || "")
+    .replace(/\bHydro-Float E-TPU\b/gi, "Hydro-Float")
+    .replace(/\bE-TPU\b/gi, "Natural Rubber");
+
+  const cleanShortDesc = (data.short_description || "")
+    .replace(/lightweight closed-cell E-TPU\s*&\s*waterproof rubber/gi, "65mm (85g) high-buoyancy waterproof natural rubber")
+    .replace(/\bclosed-cell E-TPU\b/gi, "high-buoyancy natural rubber")
+    .replace(/\bE-TPU\b/gi, "natural rubber");
+
   return {
     id: data.id || slug,
     slug,
-    title: data.title,
+    title: cleanTitle,
     category,
     featured: Boolean(data.featured),
     sortOrder: typeof data.sort_order === "number" ? data.sort_order : 999,
     moq: data.moq || "MOQ 1,000 PCS • Custom Colors & Logo",
     specs,
-    shortDescription: data.short_description || "",
+    shortDescription: cleanShortDesc,
     description: Array.isArray(data.description) ? (data.description as PortableTextBlock[]) : [],
     primaryImage,
     ballImage,

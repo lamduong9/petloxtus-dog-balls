@@ -3,7 +3,7 @@
   "version": "1",
   "meta": {
     "name": "Chopkii Dog Ball Toys — B2B Export & OEM CMS",
-    "description": "Vietnam B2B & OEM/ODM Manufacturer Specializing Exclusively in High-Bounce Performance Dog Fetch Balls (Natural Rubber, E-TPU, Water-Floating, Glow & Heavy Chewer).",
+    "description": "Vietnam B2B & OEM/ODM Manufacturer Specializing Exclusively in High-Bounce Performance Dog Fetch Balls (Natural Rubber, natural rubber, Water-Floating, Glow & Heavy Chewer).",
     "author": "DeLam International Co., Ltd."
   },
   "settings": {
@@ -408,13 +408,13 @@
         "slug": "hydro-float-water-fetch-ball-aqua-coral",
         "status": "published",
         "data": {
-          "title": "Chopkii Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral",
+          "title": "Chopkii Hydro-Float Dog Ball — Aqua Teal & Bright Coral",
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 4,
           "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "High-Bounce Natural Rubber, 65mm (2.5\") • 85g, Floats on Water, Launcher Compatible",
-          "short_description": "Ultra-buoyant lake, beach, and pool fetch ball that rides high on the waterline for effortless spotting. Engineered in lightweight closed-cell E-TPU & waterproof rubber.",
+          "short_description": "Ultra-buoyant lake, beach, and pool fetch ball that rides high on the waterline for effortless spotting. Engineered in 65mm (85g) high-buoyancy waterproof natural rubber.",
           "description": [],
           "image_url": "/assets/balls/pkg-aqua-coral.webp?v=pkg4",
           "gallery_urls": "/assets/balls/pkg-aqua-coral.webp?v=pkg4\n/assets/balls/pkg-3pack-aqua-coral.webp?v=pkg4\n/assets/balls/ball-aqua-coral.webp?v=crinkle4\n/assets/balls/ball-aqua-coral-side.webp\n/assets/balls/pkg-lineup-flat.webp?v=pkg4"
@@ -542,7 +542,7 @@
         "slug": "natural-rubber-vs-etpu-dog-fetch-balls-b2b-guide",
         "status": "published",
         "data": {
-          "title": "Natural Rubber vs. E-TPU Dog Balls: Choosing the Right Compound for Your Pet Brand",
+          "title": "Natural Rubber vs. natural rubber Dog Balls: Choosing the Right Compound for Your Pet Brand",
           "excerpt": "A technical B2B sourcing breakdown of bounce height, buoyancy, rubber compound, chew durability, and landed unit cost for high-performance dog fetch balls.",
           "content": [
             {
@@ -589,7 +589,7 @@
                 {
                   "_type": "span",
                   "_key": "post1_3s",
-                  "text": "2. Ultralight E-TPU & Buoyant Compounds"
+                  "text": "2. Ultralight natural rubber & Buoyant Compounds"
                 }
               ]
             },
@@ -601,7 +601,7 @@
                 {
                   "_type": "span",
                   "_key": "post1_4s",
-                  "text": "For aquatic fetch and featherlight long-distance throws, closed-cell E-TPU and buoyant rubber blends ride high on the water surface without absorbing moisture or developing odor — making them summer retail bestsellers."
+                  "text": "For aquatic fetch and featherlight long-distance throws, high-buoyancy natural rubber and buoyant rubber blends ride high on the water surface without absorbing moisture or developing odor — making them summer retail bestsellers."
                 }
               ]
             },
@@ -743,7 +743,7 @@
                 {
                   "_type": "span",
                   "_key": "post3_0s",
-                  "text": "As one of the world's top natural rubber producers with strong bilateral trade agreements across the US, EU, UK, Japan, and Australia, Vietnam has become the premier manufacturing hub for high-margin rubber and E-TPU dog fetch toys."
+                  "text": "As one of the world's top natural rubber producers with strong bilateral trade agreements across the US, EU, UK, Japan, and Australia, Vietnam has become the premier manufacturing hub for high-margin rubber and natural rubber dog fetch toys."
                 }
               ]
             },
@@ -815,7 +815,7 @@
                 {
                   "_type": "span",
                   "_key": "about_1s",
-                  "text": "DeLam International Co., Ltd. is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and E-TPU dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."
+                  "text": "DeLam International Co., Ltd. is a specialized Vietnam pet toy manufacturer focused on high-performance natural rubber and natural rubber dog fetch balls engineered for global pet brands, retail chains, and wholesale distributors."
                 }
               ]
             },
