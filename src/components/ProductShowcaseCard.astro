@@ -11,7 +11,7 @@ const isDetail = mode === "detail";
 ---
 
 <article
-  class={`showcase-row ${isDetail ? "showcase-row--detail" : "js-product-card js-home-ball-card"}`}
+  class={`showcase-row ${isDetail ? "showcase-row--detail" : "showcase-row--listing js-product-card js-home-ball-card"}`}
   data-category={product.category}
   data-search={`${product.title} ${product.category} ${product.specs.join(" ")} ${product.shortDescription}`.toLowerCase()}
 >
@@ -27,6 +27,7 @@ const isDetail = mode === "detail";
       </div>
     ) : (
       <a href={`/products/${product.slug}`} class="showcase-media-card showcase-media-card--link" aria-label={product.title}>
+        <span class="showcase-media-badge" data-i18n-cat={product.category}>{product.category}</span>
         <img
           src={product.primaryImage}
           alt={product.title}
