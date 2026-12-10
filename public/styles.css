@@ -3098,13 +3098,14 @@ body.modal-open .mobile-sticky-bar {
   justify-content: center;
   min-width: 36px;
   height: 36px;
-  padding: 0 10px;
+  padding: 0 14px;
   border-radius: 10px;
   background: var(--ink-950);
   color: #FFFFFF;
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 0.95rem;
   font-weight: 800;
+  white-space: nowrap;
 }
 
 .size-badge--hot {
