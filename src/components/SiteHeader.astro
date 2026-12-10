@@ -48,11 +48,6 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
         <li>
           <a href={anchor("#faq")} data-i18n="nav_faq">FAQs</a>
         </li>
-        <li>
-          <a href="/posts" class={active === "journal" ? "is-active" : undefined} data-i18n="nav_journal">
-            Journal
-          </a>
-        </li>
       </ul>
     </nav>
 
@@ -100,7 +95,6 @@ const anchor = (hash: string) => (isHome ? hash : `/${hash}`);
       <li><a href={anchor("#sizes")} data-i18n="nav_sizes">Sizes &amp; Specs</a></li>
       <li><a href={anchor("#quality")} data-i18n="nav_quality">Certifications</a></li>
       <li><a href={anchor("#faq")} data-i18n="nav_faq">FAQs</a></li>
-      <li><a href="/posts" data-i18n="nav_journal">Journal</a></li>
     </ul>
     <button
       type="button"
