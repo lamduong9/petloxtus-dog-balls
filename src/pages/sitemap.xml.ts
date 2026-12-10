@@ -51,6 +51,24 @@ export const GET: APIRoute = async () => {
       },
     },
     {
+      loc: `${SITE_URL}/us-wholesale-dog-balls`,
+      changefreq: "weekly",
+      priority: "0.9",
+      image: {
+        loc: toAbsoluteUrl(DEFAULT_OG_IMAGE),
+        title: 'US Wholesale 2.5-Inch (65mm) Natural Rubber Dog Fetch Balls — Vietnam Factory Direct',
+      },
+    },
+    {
+      loc: `${SITE_URL}/eu-oem-dog-balls`,
+      changefreq: "weekly",
+      priority: "0.9",
+      image: {
+        loc: toAbsoluteUrl("/assets/balls/oem-factory-pack.webp?v=pkg4"),
+        title: "EU & UK OEM 65mm Natural Rubber Dog Fetch Balls — EVFTA & REACH Ready",
+      },
+    },
+    {
       loc: `${SITE_URL}/privacy-policy`,
       changefreq: "yearly",
       priority: "0.3",

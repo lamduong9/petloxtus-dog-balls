@@ -7,6 +7,22 @@ export const DEFAULT_OG_IMAGE = "/assets/brand/chopkii-og-default.jpg";
 export const DEFAULT_OG_IMAGE_ALT =
   'Chopkii 65mm (2.5") 85g Natural Rubber Dog Fetch Balls — Matte Black & Orange 1-Pack & 2-Pack Retail Packaging from Vietnam OEM Factory';
 
+export interface HreflangLink {
+  lang: string;
+  href: string;
+}
+
+export const REGIONAL_HREFLANGS: HreflangLink[] = [
+  { lang: "en-US", href: `${SITE_URL}/us-wholesale-dog-balls` },
+  { lang: "en-GB", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "en-DE", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "en-FR", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "en-NL", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "en-ES", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "en-IT", href: `${SITE_URL}/eu-oem-dog-balls` },
+  { lang: "x-default", href: `${SITE_URL}/services` },
+];
+
 export function toAbsoluteUrl(pathOrUrl: string): string {
   if (!pathOrUrl) return `${SITE_URL}${DEFAULT_OG_IMAGE}`;
   if (/^https?:\/\//i.test(pathOrUrl)) return pathOrUrl;
@@ -37,7 +53,7 @@ export function buildOrganizationJsonLd(): Record<string, unknown> {
     },
     image: toAbsoluteUrl(DEFAULT_OG_IMAGE),
     description:
-      'Direct Vietnam B2B & OEM/ODM manufacturer of 65mm (2.5") 85g high-bounce natural rubber dog fetch balls. 100% squeaker-free, floats on water, 1/2/3/4-Pack retail packaging, 48h samples, FOB Hai Phong.',
+      'Direct Vietnam B2B & OEM/ODM manufacturer of 65mm (2.5") 85g high-bounce natural rubber dog fetch balls for US and European pet brands, retail chains, and Amazon FBA sellers. 100% squeaker-free, floats on water, 1/2/3/4-Pack retail packaging, 48h samples, FOB Hai Phong.',
     email: "info@chopkii.com",
     telephone: "+84-977-654-455",
     address: {
@@ -46,13 +62,31 @@ export function buildOrganizationJsonLd(): Record<string, unknown> {
       addressRegion: "Ninh Binh",
       addressCountry: "VN",
     },
+    areaServed: [
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Germany" },
+      { "@type": "Country", name: "France" },
+      { "@type": "Country", name: "Netherlands" },
+      { "@type": "Country", name: "United Kingdom" },
+      { "@type": "Country", name: "Canada" },
+      { "@type": "Country", name: "Australia" },
+      { "@type": "Place", name: "European Union" },
+    ],
+    knowsAbout: [
+      "Natural Rubber Dog Fetch Balls Manufacturing",
+      "Vietnam OEM Pet Toy Factory",
+      "US China+1 Pet Toy Sourcing",
+      "EVFTA EU Pet Toy Export",
+      "CA Prop 65 and ASTM F963 Compliance Testing",
+      "EU REACH and EN71-3 Compliance Testing",
+    ],
     contactPoint: [
       {
         "@type": "ContactPoint",
         contactType: "sales",
         telephone: "+84-977-654-455",
         email: "info@chopkii.com",
-        areaServed: "Worldwide",
+        areaServed: ["US", "GB", "DE", "FR", "NL", "ES", "IT", "CA", "AU"],
         availableLanguage: [
           "English",
           "Vietnamese",
@@ -77,7 +111,7 @@ export function buildWebSiteJsonLd(): Record<string, unknown> {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     url: `${SITE_URL}/`,
-    name: "Chopkii® — Vietnam Natural Rubber Dog Fetch Balls Manufacturer",
+    name: "Chopkii® — Vietnam Natural Rubber Dog Fetch Balls Manufacturer (US & EU Export)",
     publisher: { "@id": `${SITE_URL}/#organization` },
     inLanguage: ["en", "vi", "zh", "de", "fr", "ja", "ko"],
   };
@@ -139,7 +173,7 @@ export function buildProductJsonLd(product: CatalogProduct): Record<string, unkn
     category: "Pet Supplies > Dog Toys > Fetch Balls",
     description:
       product.shortDescription ||
-      `${product.title} — 65mm (2.5") 85g high-bounce natural rubber dog fetch ball manufactured in Vietnam by ${LEGAL_NAME}.`,
+      `${product.title} — 65mm (2.5") 85g high-bounce natural rubber dog fetch ball manufactured in Vietnam by ${LEGAL_NAME} for US & EU export.`,
     image: images,
     brand: {
       "@type": "Brand",
@@ -147,6 +181,10 @@ export function buildProductJsonLd(product: CatalogProduct): Record<string, unkn
     },
     manufacturer: {
       "@id": `${SITE_URL}/#organization`,
+    },
+    countryOfOrigin: {
+      "@type": "Country",
+      name: "Vietnam",
     },
     material: "100% Non-Toxic Natural Rubber",
     weight: {
@@ -160,6 +198,7 @@ export function buildProductJsonLd(product: CatalogProduct): Record<string, unkn
       { "@type": "PropertyValue", name: "Acoustic Design", value: "100% Squeaker-Free & Whistle-Free" },
       { "@type": "PropertyValue", name: "Buoyancy", value: "Floats on Water" },
       { "@type": "PropertyValue", name: "Retail Packaging", value: "1-Pack, 2-Pack, 3-Pack, 4-Pack Flat-Sealed Cards" },
+      { "@type": "PropertyValue", name: "US & EU Compliance Testing", value: "REACH, CA Prop 65, EN71-3 & ASTM F963 lab testing supported via SGS/Intertek/TÜV" },
       { "@type": "PropertyValue", name: "MOQ", value: product.moq || "MOQ: 1,000 PCS" },
       { "@type": "PropertyValue", name: "Sample Dispatch", value: "Ready to dispatch within 48h" },
       { "@type": "PropertyValue", name: "Export Port", value: "FOB Hai Phong, Viet Nam" },
@@ -207,9 +246,30 @@ export function buildServiceJsonLd(): Record<string, unknown> {
     provider: {
       "@id": `${SITE_URL}/#organization`,
     },
-    areaServed: ["United States", "European Union", "United Kingdom", "Japan", "South Korea", "Australia", "Worldwide"],
+    areaServed: ["United States", "European Union", "United Kingdom", "Germany", "France", "Netherlands", "Canada", "Australia"],
     description:
       'Direct Vietnam OEM/ODM manufacturing of 65mm (2.5") 85g high-bounce natural rubber dog fetch balls: custom dual-color molding, private-label 1/2/3/4-Pack flat-sealed retail cards, 48h ready-stock sample dispatch, Vietnam C/O (19 FTAs), and FOB Hai Phong shipping.',
     url: `${SITE_URL}/services`,
+  };
+}
+
+export function buildRegionalServiceJsonLd(opts: {
+  path: string;
+  name: string;
+  description: string;
+  areaServed: string[];
+}): Record<string, unknown> {
+  const url = buildCanonicalUrl(opts.path);
+  return {
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: opts.name,
+    serviceType: "Vietnam Direct B2B & OEM Dog Fetch Ball Manufacturing",
+    provider: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    areaServed: opts.areaServed,
+    description: opts.description,
+    url,
   };
 }

@@ -3,6 +3,7 @@ import {
   DEFAULT_OG_IMAGE,
   DEFAULT_OG_IMAGE_ALT,
   LEGAL_NAME,
+  type HreflangLink,
   buildCanonicalUrl,
   buildOrganizationJsonLd,
   buildWebSiteJsonLd,
@@ -15,7 +16,9 @@ interface Props {
   ogImage?: string;
   ogImageAlt?: string;
   ogType?: "website" | "product" | "article";
+  ogLocale?: string;
   canonicalPath?: string;
+  hreflangs?: HreflangLink[];
   noindex?: boolean;
   jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
@@ -26,7 +29,9 @@ const {
   ogImage = DEFAULT_OG_IMAGE,
   ogImageAlt = DEFAULT_OG_IMAGE_ALT,
   ogType = "website",
+  ogLocale = "en_US",
   canonicalPath,
+  hreflangs,
   noindex = false,
   jsonLd,
 } = Astro.props;
@@ -37,6 +42,19 @@ const isDefaultOg = ogImage === DEFAULT_OG_IMAGE;
 const robotsContent = noindex
   ? "noindex, nofollow"
   : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
+const resolvedHreflangs: HreflangLink[] = noindex
+  ? []
+  : hreflangs && hreflangs.length > 0
+    ? hreflangs
+    : [
+        { lang: "en", href: canonicalUrl },
+        { lang: "x-default", href: canonicalUrl },
+      ];
+
+const alternateLocales = ["en_US", "en_GB", "de_DE", "fr_FR"].filter(
+  (loc) => loc !== ogLocale
+);
 
 const extraSchemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
 const jsonLdGraph = !noindex
@@ -62,11 +80,17 @@ const jsonLdScript = jsonLdGraph
 <meta name="author" content={LEGAL_NAME} />
 <meta name="theme-color" content="#F26522" />
 {!noindex && <link rel="canonical" href={canonicalUrl} />}
+{resolvedHreflangs.map((item) => (
+  <link rel="alternate" hreflang={item.lang} href={item.href} />
+))}
 
 <!-- Open Graph -->
 <meta property="og:type" content={ogType} />
 <meta property="og:site_name" content="Chopkii®" />
-<meta property="og:locale" content="en_US" />
+<meta property="og:locale" content={ogLocale} />
+{alternateLocales.map((loc) => (
+  <meta property="og:locale:alternate" content={loc} />
+))}
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />

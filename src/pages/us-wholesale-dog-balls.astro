@@ -1,0 +1,246 @@
+---
+import HeadMeta from "../components/HeadMeta.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import QuoteModal from "../components/QuoteModal.astro";
+import { loadAllProducts, resolveWebhookUrl } from "../data/catalog";
+import {
+  REGIONAL_HREFLANGS,
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildItemListJsonLd,
+  buildRegionalServiceJsonLd,
+} from "../data/seo";
+
+const { products, cacheHint } = await loadAllProducts();
+if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
+
+const featuredProducts = products.slice(0, 4);
+const webhookUrl = resolveWebhookUrl(Astro.locals);
+
+const US_FAQS = [
+  {
+    q: "Why are US pet brands switching to a Vietnam dog fetch ball manufacturer?",
+    a: "Sourcing directly from DeLam International Co., Ltd. in Vietnam provides a reliable China+1 supply chain with full Vietnamese Certificate of Origin (C/O Form B), abundant local natural rubber supply, consistent 65mm (2.5-inch) 85g molding tolerances, and direct FOB Hai Phong ocean freight to Los Angeles, Long Beach, Savannah, and New York/New Jersey.",
+  },
+  {
+    q: 'Do Chopkii 2.5-inch (65mm) balls fit standard US hands-free ball launchers?',
+    a: "Yes. Every ball is precision-molded to 65mm (2.5 inches) ±0.5mm and 85g weight so it loads, grips, and launches smoothly with universal 2.5-inch hands-free ball launchers used across the United States — with 100% squeaker-free, felt-free solid natural rubber.",
+  },
+  {
+    q: "Can Chopkii support CA Prop 65, ASTM F963, and CPSIA lab testing for US retail?",
+    a: "Yes. Our natural rubber compounds are formulated BPA-free, phthalate-free, and heavy-metal-free. We arrange third-party lab testing through SGS, Intertek, or TÜV for California Proposition 65, ASTM F963, and CPSIA per customer requirements, along with SDS/MSDS and TSCA buyer documentation.",
+  },
+  {
+    q: "Are your 1/2/3/4-Pack retail cards ready for Amazon FBA and US brick-and-mortar stores?",
+    a: "Yes. We manufacture flat-sealed matte black & orange hanging retail cards in 1-Pack, 2-Pack, 3-Pack, and 4-Pack configurations, as well as private-label packaging with UPC/FNSKU barcodes and Amazon FBA-compliant master export cartons starting at 1,000 PCS MOQ.",
+  },
+  {
+    q: "How quickly can US buyers receive evaluation samples?",
+    a: "Ready-stock 65mm (2.5-inch) 85g sample kits are ready to dispatch within 48 hours via DHL/FedEx/UPS express courier directly from our Ninh Binh, Vietnam factory.",
+  },
+];
+
+const usJsonLd = [
+  buildRegionalServiceJsonLd({
+    path: "/us-wholesale-dog-balls",
+    name: 'US Wholesale & Private-Label 2.5-Inch (65mm) Natural Rubber Dog Fetch Balls — Vietnam Factory Direct',
+    description:
+      'Direct Vietnam China+1 OEM/ODM manufacturer of 2.5-inch (65mm) 85g high-bounce natural rubber dog fetch balls for US pet brands, retail chains, and Amazon FBA sellers. CA Prop 65 & ASTM F963 lab testing supported, 1/2/3/4-Pack retail cards, 48h samples, MOQ 1,000 PCS, FOB Hai Phong.',
+    areaServed: ["United States", "Canada"],
+  }),
+  buildItemListJsonLd(featuredProducts, 'US Bestselling 2.5" (65mm) Natural Rubber Dog Fetch Balls'),
+  buildFaqJsonLd(US_FAQS),
+  buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "OEM & Packaging", path: "/services" },
+    { name: "US Wholesale Dog Balls", path: "/us-wholesale-dog-balls" },
+  ]),
+];
+---
+
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <HeadMeta
+      title='US Wholesale 2.5" Natural Rubber Dog Balls — Vietnam OEM | Chopkii®'
+      description='Vietnam China+1 factory for US pet brands & Amazon FBA: 2.5" (65mm) 85g natural rubber dog fetch balls. CA Prop 65/ASTM F963 support, 1/2/3/4-Pack, 48h samples.'
+      ogLocale="en_US"
+      canonicalPath="/us-wholesale-dog-balls"
+      hreflangs={REGIONAL_HREFLANGS}
+      jsonLd={usJsonLd}
+    />
+  </head>
+  <body data-webhook-url={webhookUrl}>
+    <div id="site-wrapper">
+      <SiteHeader active="services" quoteProduct='US Wholesale 2.5" Dog Fetch Balls — Sample Kit & FOB Quote' />
+
+      <main>
+        <section class="products-hero">
+          <div class="container products-hero__inner">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom: 16px; color: rgba(255,255,255,0.72);">
+                <a href="/" style="color: rgba(255,255,255,0.8);">Home</a>
+                <span>/</span>
+                <a href="/services" style="color: rgba(255,255,255,0.8);">OEM &amp; Packaging</a>
+                <span>/</span>
+                <span style="color: #fff;">US Wholesale Market</span>
+              </nav>
+              <span class="eyebrow">US Market • Vietnam China+1 Direct Factory</span>
+              <h1>Wholesale 2.5&quot; (65mm) Natural Rubber Dog Fetch Balls for US Brands</h1>
+              <p>
+                Direct from DeLam International Co., Ltd. in Vietnam — export-grade 2.5-inch (65mm) • 85g high-bounce natural rubber dog fetch balls engineered for US pet chains, distributors, and Amazon FBA private-label brands. 100% squeaker-free, floats on water, 48h sample dispatch, and FOB Hai Phong ocean freight.
+              </p>
+              <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+                <button
+                  type="button"
+                  class="btn btn--brand js-open-quote"
+                  data-product='US Wholesale 2.5" Dog Fetch Balls — Sample Kit & FOB Quote'
+                >
+                  Request US FOB Quote &amp; 48h Samples
+                </button>
+                <a href="/products" class="btn btn--outline-light">
+                  Browse All {products.length} Ball Colorways
+                </a>
+                <a href="/eu-oem-dog-balls" class="btn btn--outline-light">
+                  Sourcing for EU / UK (EVFTA)? →
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cream">
+          <div class="container">
+            <div class="text-center" style="max-width: 780px; margin: 0 auto 44px;">
+              <span class="eyebrow">Built for US Importers &amp; Amazon FBA</span>
+              <h2 class="section-title">Why US Pet Buyers Source Direct from Chopkii® Vietnam</h2>
+              <p class="section-subtitle">
+                Combine Vietnam&apos;s China+1 tariff stability with factory-direct pricing, universal 2.5&quot; launcher compatibility, and shelf-ready US retail packaging.
+              </p>
+            </div>
+
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-card__icon">US</div>
+                <h3>Vietnam China+1 Tariff Advantage</h3>
+                <p>Manufactured and exported directly from Ninh Binh, Vietnam with full Vietnamese Certificate of Origin (C/O Form B), Commercial Invoice, and Packing List for US Customs clearance.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">2.5&quot;</div>
+                <h3>Universal 2.5&quot; (65mm) • 85g Spec</h3>
+                <p>Precision ±0.5mm tolerances fit standard US 2.5-inch hands-free dog ball launchers. Zero abrasive tennis felt, 100% squeaker-free solid natural rubber, floats high on water.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">LAB</div>
+                <h3>CA Prop 65, ASTM F963 &amp; CPSIA Support</h3>
+                <p>BPA-free, phthalate-free, heavy-metal-free rubber formulation. Third-party SGS, Intertek, or TÜV testing and TSCA/SDS documentation arranged per buyer requirements.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">FBA</div>
+                <h3>1/2/3/4-Pack Retail &amp; Amazon FBA Prep</h3>
+                <p>Flat-sealed Matte Black &amp; Orange pegboard hanging cards in 1, 2, 3, or 4-Pack formats with custom UPC/FNSKU labels and FBA-compliant master export cartons.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">48H</div>
+                <h3>48h Samples &amp; 1,000 PCS Low MOQ</h3>
+                <p>Evaluate bounce, crinkle grip texture, and retail card quality immediately with ready-stock samples dispatched in 48 hours. Private-label OEM starts at just 1,000 PCS.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">FOB</div>
+                <h3>FOB Hai Phong to Major US Ports</h3>
+                <p>Weekly LCL &amp; 20ft/40ft FCL sailings from Hai Phong Port to Los Angeles, Long Beach, Seattle, Savannah, Houston, and New York/New Jersey.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--dark">
+          <div class="container">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:28px;">
+              <div>
+                <span class="eyebrow">Top US Retail Colorways</span>
+                <h2 class="section-title" style="margin:0;">Bestselling 2.5&quot; (65mm) Natural Rubber Models</h2>
+              </div>
+              <a href="/products" class="btn btn--outline-light btn--sm">View All {products.length} Models →</a>
+            </div>
+
+            <div class="catalog-grid">
+              {featuredProducts.map((item) => (
+                <article class="product-card">
+                  <a href={`/products/${item.slug}`} class="product-card__media">
+                    <img src={item.primaryImage} alt={`${item.title} — 2.5-inch 85g natural rubber dog fetch ball`} loading="lazy" decoding="async" />
+                    <span class="product-card__badge">{item.category}</span>
+                  </a>
+                  <div class="product-card__body">
+                    <div class="ball-swatch-row">
+                      <span class="ball-swatch-pair">
+                        <span class="ball-swatch-dot" style={`background:${item.swatches[0]};`}></span>
+                        <span class="ball-swatch-dot" style={`background:${item.swatches[1]};`}></span>
+                        <span>Dual-Tone Mold</span>
+                      </span>
+                    </div>
+                    <h3><a href={`/products/${item.slug}`}>{item.title}</a></h3>
+                    <p class="product-card__desc">{item.shortDescription}</p>
+                    <div class="product-card__footer">
+                      <span class="moq-label">{item.moq}</span>
+                      <div class="product-card__actions">
+                        <a href={`/products/${item.slug}`} class="btn btn--outline btn--xs">Specs</a>
+                        <button type="button" class="btn btn--brand btn--xs js-open-quote" data-product={item.title}>
+                          Quote
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cream">
+          <div class="container" style="max-width: 880px;">
+            <div class="text-center" style="margin-bottom: 36px;">
+              <span class="eyebrow">US Importer Questions</span>
+              <h2 class="section-title">Frequently Asked Questions for US Wholesale Buyers</h2>
+            </div>
+
+            <div class="faq-list">
+              {US_FAQS.map((faq) => (
+                <details class="faq-item">
+                  <summary>{faq.q}</summary>
+                  <p>{faq.a}</p>
+                </details>
+              ))}
+            </div>
+
+            <div class="cta-banner" style="margin-top: 44px;">
+              <div>
+                <h3>Ready to Source 2.5&quot; Dog Fetch Balls Direct from Vietnam?</h3>
+                <p>Get tiered FOB Hai Phong wholesale pricing (1,000 / 5,000 / 20,000+ PCS) and a 48h express sample kit for your US pet brand.</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn--brand js-open-quote"
+                data-product='US Wholesale 2.5" Dog Fetch Balls — Sample Kit & FOB Quote'
+              >
+                Get US Factory Quote
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <SiteFooter
+        mobileLeftHref="/products"
+        mobileLeftLabelKey="nav_products"
+        mobileLeftLabel="Dog Balls"
+        quoteProduct='US Wholesale 2.5" Dog Fetch Balls — Sample Kit & FOB Quote'
+      />
+      <QuoteModal defaultProduct='US Wholesale 2.5" Dog Fetch Balls — Sample Kit & FOB Quote' />
+    </div>
+
+    <script src="/i18n.js?v=20261210m" defer></script>
+    <script src="/script.js?v=20261210a" defer></script>
+  </body>
+</html>

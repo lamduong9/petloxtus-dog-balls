@@ -1,0 +1,248 @@
+---
+import HeadMeta from "../components/HeadMeta.astro";
+import SiteHeader from "../components/SiteHeader.astro";
+import SiteFooter from "../components/SiteFooter.astro";
+import QuoteModal from "../components/QuoteModal.astro";
+import { loadAllProducts, resolveWebhookUrl } from "../data/catalog";
+import {
+  REGIONAL_HREFLANGS,
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildItemListJsonLd,
+  buildRegionalServiceJsonLd,
+} from "../data/seo";
+
+const { products, cacheHint } = await loadAllProducts();
+if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
+
+const featuredProducts = products.slice(0, 4);
+const webhookUrl = resolveWebhookUrl(Astro.locals);
+
+const EU_FAQS = [
+  {
+    q: "How does the EVFTA benefit European Union & UK dog toy importers?",
+    a: "Vietnam is a party to 19 Free Trade Agreements including the EU–Vietnam Free Trade Agreement (EVFTA) and UKVFTA. Qualifying shipments exported from DeLam International Co., Ltd. with Vietnamese Certificate of Origin (C/O EUR.1) can unlock preferential or 0% import tariffs across Germany, France, the Netherlands, Spain, Italy, and the UK.",
+  },
+  {
+    q: "Can Chopkii natural rubber dog balls pass EU REACH and EN71-3 testing?",
+    a: "Yes. Our 65mm (85g) natural rubber formula is BPA-free, phthalate-free, and heavy-metal-free. We support third-party lab testing via SGS, Intertek, or TÜV for EU REACH (SVHC / Annex XVII) and EN71-3 chemical migration per buyer requirements, plus full SDS and EU GPSR compliance documentation.",
+  },
+  {
+    q: "Do you offer multilingual European retail packaging and EAN-13 barcodes?",
+    a: "Yes. Our flat-sealed 1-Pack, 2-Pack, 3-Pack, and 4-Pack hanging retail cards can be customized with multilingual European copy (English, German, French, Dutch, Spanish, Italian), recycling/Triman symbols, importer details, and scannable EAN-13 barcodes starting from 1,000 PCS MOQ.",
+  },
+  {
+    q: "What are the exact specifications of Chopkii European export fetch balls?",
+    a: "Every model is standardized at 65mm (2.5-inch) diameter and 85g weight in high-bounce natural rubber — 100% squeaker-free & whistle-free, floats high on water, non-abrasive to canine teeth, and compatible with standard 65mm ball launchers across Europe.",
+  },
+  {
+    q: "Which European ports do you ship to and how fast are evaluation samples?",
+    a: "Ready-stock evaluation samples dispatch within 48 hours via DHL/FedEx/UPS air courier. Bulk orders ship FOB Hai Phong Port directly to Rotterdam, Hamburg, Antwerp, Le Havre, Valencia, and Felixstowe.",
+  },
+];
+
+const euJsonLd = [
+  buildRegionalServiceJsonLd({
+    path: "/eu-oem-dog-balls",
+    name: "EU & UK OEM 65mm Natural Rubber Dog Fetch Balls — EVFTA 0% Tariff & REACH Support",
+    description:
+      "Direct Vietnam OEM/ODM manufacturer of 65mm (85g) natural rubber dog fetch balls for European & UK pet retailers and distributors. EVFTA C/O EUR.1 tariff advantage, EU REACH & EN71-3 lab testing support, multilingual 1/2/3/4-Pack cards, 48h samples, FOB Hai Phong.",
+    areaServed: ["European Union", "Germany", "France", "Netherlands", "United Kingdom", "Spain", "Italy"],
+  }),
+  buildItemListJsonLd(featuredProducts, "European Bestselling 65mm Natural Rubber Dog Fetch Balls"),
+  buildFaqJsonLd(EU_FAQS),
+  buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "OEM & Packaging", path: "/services" },
+    { name: "EU & UK OEM Dog Balls", path: "/eu-oem-dog-balls" },
+  ]),
+];
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <HeadMeta
+      title="EU & UK OEM 65mm Natural Rubber Dog Balls (EVFTA) | Chopkii®"
+      description="Vietnam OEM factory for EU & UK pet brands: 65mm 85g natural rubber dog fetch balls. EVFTA C/O EUR.1, REACH/EN71-3 testing support, 1/2/3/4-Pack, 48h samples."
+      ogImage="/assets/balls/oem-factory-pack.webp?v=pkg4"
+      ogImageAlt="Chopkii 65mm Natural Rubber Dog Fetch Balls — 1-Pack & 2-Pack Flat-Sealed Retail Packaging for European Pet Chains"
+      ogLocale="en_GB"
+      canonicalPath="/eu-oem-dog-balls"
+      hreflangs={REGIONAL_HREFLANGS}
+      jsonLd={euJsonLd}
+    />
+  </head>
+  <body data-webhook-url={webhookUrl}>
+    <div id="site-wrapper">
+      <SiteHeader active="services" quoteProduct="EU / UK OEM 65mm Dog Fetch Balls — EVFTA Quote & 48h Samples" />
+
+      <main>
+        <section class="products-hero">
+          <div class="container products-hero__inner">
+            <div>
+              <nav class="breadcrumb" aria-label="Breadcrumb" style="margin-bottom: 16px; color: rgba(255,255,255,0.72);">
+                <a href="/" style="color: rgba(255,255,255,0.8);">Home</a>
+                <span>/</span>
+                <a href="/services" style="color: rgba(255,255,255,0.8);">OEM &amp; Packaging</a>
+                <span>/</span>
+                <span style="color: #fff;">EU &amp; UK OEM Market</span>
+              </nav>
+              <span class="eyebrow">European Union &amp; UK • EVFTA / UKVFTA Direct Factory</span>
+              <h1>EU &amp; UK OEM 65mm Natural Rubber Dog Fetch Balls Manufacturer</h1>
+              <p>
+                Direct from DeLam International Co., Ltd. in Vietnam — export-grade 65mm • 85g high-bounce natural rubber dog fetch balls built for European pet retail chains, wholesalers, and private-label brands across Germany, France, the Netherlands, and the UK. Preferential EVFTA C/O EUR.1 tariffs, REACH &amp; EN71-3 testing support, and 48h sample dispatch.
+              </p>
+              <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+                <button
+                  type="button"
+                  class="btn btn--brand js-open-quote"
+                  data-product="EU / UK OEM 65mm Dog Fetch Balls — EVFTA Quote & 48h Samples"
+                >
+                  Request EU FOB Quote &amp; 48h Samples
+                </button>
+                <a href="/products" class="btn btn--outline-light">
+                  Browse All {products.length} Ball Colorways
+                </a>
+                <a href="/us-wholesale-dog-balls" class="btn btn--outline-light">
+                  Sourcing for the US Market? →
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cream">
+          <div class="container">
+            <div class="text-center" style="max-width: 780px; margin: 0 auto 44px;">
+              <span class="eyebrow">Built for European Importers &amp; Pet Chains</span>
+              <h2 class="section-title">Why EU &amp; UK Buyers Partner with Chopkii® Vietnam</h2>
+              <p class="section-subtitle">
+                Lower your landed European import costs through EVFTA preferential origin while delivering safe, squeaker-free, floating natural rubber fetch balls.
+              </p>
+            </div>
+
+            <div class="services-grid">
+              <article class="service-card">
+                <div class="service-card__icon">EU</div>
+                <h3>EVFTA &amp; UKVFTA Tariff Advantage</h3>
+                <p>Exported directly from Ninh Binh, Vietnam with official Vietnamese Certificate of Origin (C/O EUR.1) to unlock preferential or 0% import duties for qualifying EU &amp; UK shipments.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">REACH</div>
+                <h3>EU REACH, EN71-3 &amp; GPSR Support</h3>
+                <p>BPA-free, phthalate-free, heavy-metal-free natural rubber compound. Third-party SGS, Intertek, or TÜV chemical compliance testing and SDS/GPSR documentation arranged on request.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">65MM</div>
+                <h3>65mm • 85g Natural Rubber Standard</h3>
+                <p>High-bounce, floats on water, 100% squeaker-free and whistle-free, tooth-safe without abrasive tennis fuzz, and engineered to ±0.5mm tolerances for universal 65mm launchers.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">PACK</div>
+                <h3>Multilingual 1/2/3/4-Pack &amp; EAN-13</h3>
+                <p>Flat-sealed hanging cards in 1, 2, 3, or 4-Pack formats supporting EN/DE/FR/NL/ES/IT retail copy, EU importer labeling, recycling icons, and scannable EAN-13 barcodes.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">48H</div>
+                <h3>48h Air Samples &amp; 1,000 PCS MOQ</h3>
+                <p>Ready-stock sample kits dispatch within 48 hours to Europe via DHL/FedEx/UPS. Low 1,000 PCS MOQ lets European pet brands test new dual-tone colorways quickly.</p>
+              </article>
+              <article class="service-card">
+                <div class="service-card__icon">FOB</div>
+                <h3>FOB Hai Phong to Rotterdam &amp; Hamburg</h3>
+                <p>Direct weekly container and LCL ocean sailings from Hai Phong Port to Rotterdam, Hamburg, Antwerp, Le Havre, Valencia, Genoa, and Felixstowe.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--dark">
+          <div class="container">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:28px;">
+              <div>
+                <span class="eyebrow">European Retail Colorways</span>
+                <h2 class="section-title" style="margin:0;">Bestselling 65mm (85g) Natural Rubber Models</h2>
+              </div>
+              <a href="/products" class="btn btn--outline-light btn--sm">View All {products.length} Models →</a>
+            </div>
+
+            <div class="catalog-grid">
+              {featuredProducts.map((item) => (
+                <article class="product-card">
+                  <a href={`/products/${item.slug}`} class="product-card__media">
+                    <img src={item.primaryImage} alt={`${item.title} — 65mm 85g natural rubber dog fetch ball for EU export`} loading="lazy" decoding="async" />
+                    <span class="product-card__badge">{item.category}</span>
+                  </a>
+                  <div class="product-card__body">
+                    <div class="ball-swatch-row">
+                      <span class="ball-swatch-pair">
+                        <span class="ball-swatch-dot" style={`background:${item.swatches[0]};`}></span>
+                        <span class="ball-swatch-dot" style={`background:${item.swatches[1]};`}></span>
+                        <span>Dual-Tone Mold</span>
+                      </span>
+                    </div>
+                    <h3><a href={`/products/${item.slug}`}>{item.title}</a></h3>
+                    <p class="product-card__desc">{item.shortDescription}</p>
+                    <div class="product-card__footer">
+                      <span class="moq-label">{item.moq}</span>
+                      <div class="product-card__actions">
+                        <a href={`/products/${item.slug}`} class="btn btn--outline btn--xs">Specs</a>
+                        <button type="button" class="btn btn--brand btn--xs js-open-quote" data-product={item.title}>
+                          Quote
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--cream">
+          <div class="container" style="max-width: 880px;">
+            <div class="text-center" style="margin-bottom: 36px;">
+              <span class="eyebrow">EU &amp; UK Importer Questions</span>
+              <h2 class="section-title">Frequently Asked Questions for European Buyers</h2>
+            </div>
+
+            <div class="faq-list">
+              {EU_FAQS.map((faq) => (
+                <details class="faq-item">
+                  <summary>{faq.q}</summary>
+                  <p>{faq.a}</p>
+                </details>
+              ))}
+            </div>
+
+            <div class="cta-banner" style="margin-top: 44px;">
+              <div>
+                <h3>Ready to Import 65mm Natural Rubber Dog Balls under EVFTA?</h3>
+                <p>Request tiered FOB Hai Phong pricing, EVFTA C/O EUR.1 details, and a 48h sample kit delivered to your European office.</p>
+              </div>
+              <button
+                type="button"
+                class="btn btn--brand js-open-quote"
+                data-product="EU / UK OEM 65mm Dog Fetch Balls — EVFTA Quote & 48h Samples"
+              >
+                Get EU Factory Quote
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <SiteFooter
+        mobileLeftHref="/products"
+        mobileLeftLabelKey="nav_products"
+        mobileLeftLabel="Dog Balls"
+        quoteProduct="EU / UK OEM 65mm Dog Fetch Balls — EVFTA Quote & 48h Samples"
+      />
+      <QuoteModal defaultProduct="EU / UK OEM 65mm Dog Fetch Balls — EVFTA Quote & 48h Samples" />
+    </div>
+
+    <script src="/i18n.js?v=20261210m" defer></script>
+    <script src="/script.js?v=20261210a" defer></script>
+  </body>
+</html>
