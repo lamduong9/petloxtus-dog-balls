@@ -5,6 +5,7 @@ import HeadMeta from "../../components/HeadMeta.astro";
 import SiteHeader from "../../components/SiteHeader.astro";
 import SiteFooter from "../../components/SiteFooter.astro";
 import QuoteModal from "../../components/QuoteModal.astro";
+import ProductShowcaseCard from "../../components/ProductShowcaseCard.astro";
 import { loadProductBySlug, loadAllProducts, resolveWebhookUrl } from "../../data/catalog";
 
 const slug = decodeSlug(Astro.params.slug);
@@ -54,106 +55,13 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           <span>{product.title}</span>
         </nav>
 
-        <div class="detail-grid">
-          <div>
-            <div class="detail-media" style="background:#FFFFFF; padding: 20px;">
-              <img
-                id="detail-main-img"
-                src={product.primaryImage}
-                alt={product.title}
-                class="detail-media__main"
-                style="object-fit: contain;"
-              />
-            </div>
+        <ProductShowcaseCard product={product} mode="detail" />
 
-            {product.gallery.length > 1 && (
-              <div class="detail-thumbs" aria-label="Product gallery thumbnails">
-                {product.gallery.map((src, idx) => (
-                  <button
-                    type="button"
-                    class={`detail-thumb ${idx === 0 ? "is-active" : ""}`}
-                    data-src={src}
-                    aria-label={`View image ${idx + 1}`}
-                  >
-                    <img src={src} alt={`${product.title} view ${idx + 1}`} />
-                  </button>
-                ))}
-              </div>
-            )}
+        {product.description.length > 0 && (
+          <div class="detail-prose detail-prose--wide">
+            <PortableText value={product.description} />
           </div>
-
-          <div>
-            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:10px;">
-              <span class="eyebrow" style="margin:0;">{product.category}</span>
-              <span class="ball-swatch-pair">
-                <span class="ball-swatch-dot" style={`background:${product.swatches[0]};`}></span>
-                <span class="ball-swatch-dot" style={`background:${product.swatches[1]};`}></span>
-                <span>Custom Colors Available</span>
-              </span>
-            </div>
-
-            <h1 class="section-title detail-title" style="margin-bottom: 16px; font-size: clamp(2.1rem, 3.6vw, 3.1rem);">
-              {product.title}
-            </h1>
-            <p class="section-subtitle" style="margin-bottom: 20px;">
-              {product.shortDescription}
-            </p>
-
-            <div class="spec-chips">
-              {product.specs.map((chip) => (
-                <span class="spec-chip">{chip}</span>
-              ))}
-            </div>
-
-            <div class="detail-specs-box">
-              <h4>B2B Dog Ball Factory Specifications</h4>
-              <div class="detail-spec-row">
-                <span>Standard Diameter</span>
-                <strong>65mm (2.5") — Precision ±0.5mm Universal Launcher Fit</strong>
-              </div>
-              <div class="detail-spec-row">
-                <span>MOQ &amp; Trade Terms</span>
-                <strong>{product.moq} • FOB Vietnam / CIF Worldwide</strong>
-              </div>
-              <div class="detail-spec-row">
-                <span>OEM Customization</span>
-                <strong>Custom Dual-Color Molding • Embossed Logo • 2/4-Pack Retail Boxes</strong>
-              </div>
-              <div class="detail-spec-row">
-                <span>Safety Compliance</span>
-                <strong>BPA/Phthalate-Free • EN71, ASTM F963, REACH, BSCI, ISO 9001</strong>
-              </div>
-              <div class="detail-spec-row">
-                <span>Sample Lead Time</span>
-                <strong>3–5 Days Stock Kit • 7–10 Days Custom Samples</strong>
-              </div>
-            </div>
-
-            <div class="detail-actions">
-              <button
-                type="button"
-                class="btn btn--brand js-open-quote"
-                data-product={product.title}
-              >
-                Request Quote for This Model
-              </button>
-              <a
-                href={`https://wa.me/84977654455?text=${encodeURIComponent(`Hello Chopkii, I would like B2B FOB pricing and color samples for: ${product.title}`)}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn--outline"
-              >
-                WhatsApp Factory Desk
-              </a>
-            </div>
-
-            {product.description.length > 0 && (
-              <div class="detail-prose">
-                <PortableText value={product.description} />
-              </div>
-            )}
-          </div>
-        </div>
+        )}
 
         {related.length > 0 && (
           <section style="margin-top: 76px; padding-top: 56px; border-top: 1px solid var(--border-subtle);">
@@ -212,7 +120,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     />
     <QuoteModal defaultProduct={product.title} />
 
-    <script src="/i18n.js?v=20261209" is:inline></script>
+    <script src="/i18n.js?v=20261209b" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
   </body>
 </html>

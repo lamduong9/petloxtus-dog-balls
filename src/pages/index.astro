@@ -3,6 +3,7 @@ import HeadMeta from "../components/HeadMeta.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import QuoteModal from "../components/QuoteModal.astro";
+import ProductShowcaseCard from "../components/ProductShowcaseCard.astro";
 import { loadAllProducts, getCategoryCounts, resolveWebhookUrl } from "../data/catalog";
 
 const { products, cacheHint } = await loadAllProducts();
@@ -176,45 +177,9 @@ const FAQS = [
               ))}
             </div>
 
-            <div class="catalog-grid" id="home-ball-grid">
+            <div class="showcase-list" id="home-ball-grid">
               {products.map((prod) => (
-                <article class="product-card js-home-ball-card" data-category={prod.category}>
-                  <a href={`/products/${prod.slug}`} class="product-card__media" aria-label={prod.title}>
-                    <img src={prod.primaryImage} alt={prod.title} />
-                    <span class="product-card__badge">{prod.category}</span>
-                  </a>
-                  <div class="product-card__body">
-                    <div class="ball-swatch-row">
-                      <span class="ball-swatch-pair">
-                        <span class="ball-swatch-dot" style={`background:${prod.swatches[0]};`}></span>
-                        <span class="ball-swatch-dot" style={`background:${prod.swatches[1]};`}></span>
-                        <span>Dual-Tone Mold</span>
-                      </span>
-                    </div>
-                    <h3>
-                      <a href={`/products/${prod.slug}`}>{prod.title}</a>
-                    </h3>
-                    <p class="product-card__desc">{prod.shortDescription}</p>
-                    <div class="spec-tags">
-                      {prod.specs.slice(0, 3).map((tag) => (
-                        <span class="spec-tag">{tag}</span>
-                      ))}
-                    </div>
-                    <div class="product-card__footer">
-                      <span class="moq-label">{prod.moq}</span>
-                      <div class="product-card__actions">
-                        <a href={`/products/${prod.slug}`} class="btn btn--outline btn--xs">Specs</a>
-                        <button
-                          type="button"
-                          class="btn btn--brand btn--xs js-open-quote"
-                          data-product={prod.title}
-                        >
-                          Request Quote
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-                </article>
+                <ProductShowcaseCard product={prod} mode="listing" />
               ))}
             </div>
 
@@ -547,7 +512,7 @@ const FAQS = [
 
     <QuoteModal />
 
-    <script src="/i18n.js?v=20261209" is:inline></script>
+    <script src="/i18n.js?v=20261209b" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
     <script is:inline>
       (function () {
