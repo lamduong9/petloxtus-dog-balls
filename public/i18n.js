@@ -784,7 +784,7 @@ const CHOPKII_TRANSLATIONS = {
     btn_quote: "Yêu cầu báo giá",
     hero_eyebrow: "Nhà máy sản xuất bóng đồ chơi cho chó tại Việt Nam • Trực tiếp OEM / ODM",
     hero_title: "Thiết Kế Cho Trò Ném Bóng <em>Siêu Nảy</em> Ngoài Trời.",
-    hero_desc: "Chopkii chuyên sản xuất bóng ném cao su tự nhiên siêu nảy và bóng E-TPU nổi trên nước chuẩn chất lượng xuất khẩu trực tiếp từ nhà máy Việt Nam. Rãnh bám chữ X chống trượt, tương thích cần ném 65mm, đúc 2 màu sắc nét theo yêu cầu và MOQ chỉ từ 1.000 quả.",
+    hero_desc: "Chopkii chuyên sản xuất bóng ném cao su tự nhiên siêu nảy và bóng E-TPU nổi trên nước chuẩn chất lượng xuất khẩu trực tiếp từ nhà máy Việt Nam. Rãnh bám chống trượt, tương thích cần ném 65mm, đúc 2 màu sắc nét theo yêu cầu và MOQ chỉ từ 1.000 quả.",
     hero_check_1: "Độ nảy cao hơn 40% so với bóng tennis thường",
     hero_check_2: "Nổi cao trên mặt nước • Rửa sạch tức thì",
     hero_check_3: "Chuẩn size 65mm (2.5\") tương thích cần ném Launcher",
