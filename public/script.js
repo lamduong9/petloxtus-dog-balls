@@ -351,6 +351,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // 6b. Listing Card Pack / Ball View Switcher
+  document.querySelectorAll(".js-card-view-btn").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const wrap = btn.closest(".showcase-media-wrap");
+      const img = wrap && wrap.querySelector(".js-card-main-img");
+      const src = btn.getAttribute("data-src");
+      if (!img || !src) return;
+      img.src = src;
+      wrap.querySelectorAll(".js-card-view-btn").forEach((b) => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+    });
+  });
+
   // 7. Scroll Reveal Observer
   const revealEls = document.querySelectorAll(".reveal");
   if ("IntersectionObserver" in window && revealEls.length) {

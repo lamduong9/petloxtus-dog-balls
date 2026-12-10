@@ -16,6 +16,8 @@ export interface CatalogProduct {
   shortDescription: string;
   description: PortableTextBlock[];
   primaryImage: string;
+  ballImage: string;
+  packagingImage: string;
   gallery: string[];
   swatches: [string, string];
 }
@@ -54,27 +56,80 @@ const SWATCH_MAP: Record<string, [string, string]> = {
   "4-color-retail-value-pack-custom-pantone-oem": ["#F26522", "#16B5BC"],
 };
 
+const PACKAGING_MAP: Record<string, string> = {
+  "ultra-fetch-ball-signature-orange-navy": "/assets/balls/pkg-orange-navy.webp?v=pkg1",
+  "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/pkg-sky-pink.webp?v=pkg1",
+  "all-terrain-fetch-ball-volt-lime-charcoal": "/assets/balls/pkg-lime-charcoal.webp?v=pkg1",
+  "hydro-float-water-fetch-ball-aqua-coral": "/assets/balls/pkg-aqua-coral.webp?v=pkg1",
+  "acoustic-whistler-fetch-ball-yellow-cobalt": "/assets/balls/pkg-yellow-cobalt.webp?v=pkg1",
+  "max-glow-night-fetch-ball-luminescent-mint": "/assets/balls/pkg-glow-mint.webp?v=pkg1",
+  "heavy-chewer-tough-ball-crimson-obsidian": "/assets/balls/pkg-crimson-black.webp?v=pkg1",
+  "soft-bounce-fetch-ball-lavender-sage-mint": "/assets/balls/pkg-lavender-mint.webp?v=pkg1",
+  "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/pkg-multipack-4color.webp?v=pkg1",
+};
+
+const BALL_CLOSEUP_MAP: Record<string, string> = {
+  "ultra-fetch-ball-signature-orange-navy": "/assets/balls/ball-orange-navy.webp?v=crinkle3",
+  "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/ball-sky-pink.webp?v=crinkle3",
+  "all-terrain-fetch-ball-volt-lime-charcoal": "/assets/balls/ball-lime-charcoal.webp?v=crinkle3",
+  "hydro-float-water-fetch-ball-aqua-coral": "/assets/balls/ball-aqua-coral.webp?v=crinkle3",
+  "acoustic-whistler-fetch-ball-yellow-cobalt": "/assets/balls/ball-yellow-cobalt.webp?v=crinkle3",
+  "max-glow-night-fetch-ball-luminescent-mint": "/assets/balls/ball-glow-mint.webp?v=crinkle3",
+  "heavy-chewer-tough-ball-crimson-obsidian": "/assets/balls/ball-crimson-black.webp?v=crinkle3",
+  "soft-bounce-fetch-ball-lavender-sage-mint": "/assets/balls/ball-lavender-mint.webp?v=crinkle3",
+  "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/ball-multipack-4color.webp?v=crinkle3",
+};
+
 function normalizeRawProduct(
   slug: string,
   data: Partial<Product> & { title: string; category?: string }
 ): CatalogProduct {
-  const bustBallUrl = (u: string) =>
-    u.startsWith("/assets/balls/") && !u.includes("?v=") ? `${u}?v=crinkle3` : u;
+  const bustAssetUrl = (u: string) => {
+    if (!u) return u;
+    const base = u.split("?")[0];
+    if (base === "/assets/balls/oem-factory-pack.webp") {
+      return "/assets/balls/pkg-lineup-flat.webp?v=pkg1";
+    }
+    if (base.startsWith("/assets/balls/pkg-")) {
+      return `${base}?v=pkg1`;
+    }
+    if (base.startsWith("/assets/balls/ball-")) {
+      return `${base}?v=crinkle3`;
+    }
+    return u;
+  };
 
   const uploadedSrc = data.featured_image?.src || "";
-  const staticSrc = bustBallUrl(data.image_url || "/assets/balls/ball-orange-navy.webp");
-  const primaryImage = uploadedSrc ? bustBallUrl(uploadedSrc) : staticSrc;
+  const ballImage =
+    BALL_CLOSEUP_MAP[slug] || bustAssetUrl(data.image_url || "/assets/balls/ball-orange-navy.webp");
+  const packagingImage = PACKAGING_MAP[slug] || "";
+  const primaryImage = uploadedSrc
+    ? bustAssetUrl(uploadedSrc)
+    : packagingImage || ballImage;
 
   const rawGallery = (data.gallery_urls || "")
     .split(/\r?\n/)
-    .map((s) => bustBallUrl(s.trim()))
+    .map((s) => bustAssetUrl(s.trim()))
     .filter(Boolean);
 
-  const gallery = uploadedSrc
-    ? [primaryImage, ...rawGallery.filter((g) => g !== primaryImage)]
-    : rawGallery.length > 0
-      ? rawGallery
-      : [primaryImage];
+  const orderedGalleryCandidates = [
+    primaryImage,
+    packagingImage,
+    ballImage,
+    ...rawGallery,
+    "/assets/balls/pkg-lineup-flat.webp?v=pkg1",
+    "/assets/balls/pkg-2pack-angle.webp?v=pkg1",
+  ].filter(Boolean);
+
+  const seenPaths = new Set<string>();
+  const gallery: string[] = [];
+  for (const url of orderedGalleryCandidates) {
+    const key = url.split("?")[0];
+    if (!seenPaths.has(key)) {
+      seenPaths.add(key);
+      gallery.push(url);
+    }
+  }
 
   const specs = (data.specs || "Natural High-Bounce Rubber, 65mm (2.5\") Standard, Launcher Compatible, Pet-Safe")
     .split(",")
@@ -94,7 +149,9 @@ function normalizeRawProduct(
     shortDescription: data.short_description || "",
     description: Array.isArray(data.description) ? (data.description as PortableTextBlock[]) : [],
     primaryImage,
-    gallery,
+    ballImage,
+    packagingImage: packagingImage || primaryImage,
+    gallery: gallery.slice(0, 5),
     swatches: SWATCH_MAP[slug] || ["#F26522", "#17181A"],
   };
 }

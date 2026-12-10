@@ -26,15 +26,37 @@ const isDetail = mode === "detail";
         />
       </div>
     ) : (
-      <a href={`/products/${product.slug}`} class="showcase-media-card showcase-media-card--link" aria-label={product.title}>
-        <span class="showcase-media-badge" data-i18n-cat={product.category}>{product.category}</span>
-        <img
-          src={product.primaryImage}
-          alt={product.title}
-          class="showcase-media-card__img"
-          loading="lazy"
-        />
-      </a>
+      <div class="showcase-media-wrap">
+        <a href={`/products/${product.slug}`} class="showcase-media-card showcase-media-card--link" aria-label={product.title}>
+          <span class="showcase-media-badge" data-i18n-cat={product.category}>{product.category}</span>
+          <img
+            src={product.primaryImage}
+            alt={product.title}
+            class="showcase-media-card__img js-card-main-img"
+            loading="lazy"
+          />
+        </a>
+        {product.packagingImage && product.ballImage && product.packagingImage !== product.ballImage && (
+          <div class="card-view-toggle" role="group" aria-label="Switch product image view">
+            <button
+              type="button"
+              class="card-view-btn is-active js-card-view-btn"
+              data-src={product.packagingImage}
+              data-i18n="view_pack"
+            >
+              Pack
+            </button>
+            <button
+              type="button"
+              class="card-view-btn js-card-view-btn"
+              data-src={product.ballImage}
+              data-i18n="view_ball"
+            >
+              Ball
+            </button>
+          </div>
+        )}
+      </div>
     )}
 
     {isDetail && product.gallery.length > 1 && (

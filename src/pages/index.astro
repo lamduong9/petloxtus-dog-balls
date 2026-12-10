@@ -125,7 +125,7 @@ const FAQS = [
             <div class="colorway-strip__items">
               {quickColorways.map((ball) => (
                 <a href={`/products/${ball.slug}`} class="colorway-pill">
-                  <img src={ball.primaryImage} alt={ball.title} />
+                  <img src={ball.ballImage} alt={ball.title} />
                   <span data-i18n-prod-pill={ball.slug}>{ball.title.split("—")[1]?.trim() || ball.title}</span>
                 </a>
               ))}
@@ -398,14 +398,14 @@ const FAQS = [
               </div>
 
               <div class="origin-visual">
-                <div class="origin-visual__main">
+                <div class="origin-visual__main" style="background:#FFFFFF; padding: 14px 14px 62px;">
                   <img
-                    src="/assets/balls/oem-factory-pack.webp"
-                    alt="Chopkii 65mm dog balls beside color swatches, kraft retail boxes, and stainless steel caliper"
+                    src="/assets/balls/oem-factory-pack.webp?v=pkg1"
+                    alt="Chopkii Matte Black and Orange flat-sealed 1-Pack and 2-Pack retail dog ball packaging"
                   />
                 </div>
                 <span class="origin-visual__caption" data-i18n="oem_caption">
-                  Dual-Color Molding • 65mm Caliper QC • FSC Kraft Retail Boxes
+                  Chopkii® Matte Black &amp; Orange Flat-Sealed Retail Packaging • 1-Pack &amp; 2-Pack
                 </span>
               </div>
             </div>
@@ -501,8 +501,8 @@ const FAQS = [
 
     <QuoteModal />
 
-    <script src="/i18n.js?v=20261209m" is:inline></script>
-    <script src="/script.js?v=20261209f" is:inline></script>
+    <script src="/i18n.js?v=20261210a" is:inline></script>
+    <script src="/script.js?v=20261210a" is:inline></script>
     <script is:inline>
       (function () {
         const pills = document.querySelectorAll(".js-home-filter");
