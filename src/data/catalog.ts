@@ -58,17 +58,20 @@ function normalizeRawProduct(
   slug: string,
   data: Partial<Product> & { title: string; category?: string }
 ): CatalogProduct {
+  const bustBallUrl = (u: string) =>
+    u.startsWith("/assets/balls/") && !u.includes("?v=") ? `${u}?v=crinkle3` : u;
+
   const uploadedSrc = data.featured_image?.src || "";
-  const staticSrc = data.image_url || "/assets/balls/ball-orange-navy.webp";
-  const primaryImage = uploadedSrc || staticSrc;
+  const staticSrc = bustBallUrl(data.image_url || "/assets/balls/ball-orange-navy.webp");
+  const primaryImage = uploadedSrc ? bustBallUrl(uploadedSrc) : staticSrc;
 
   const rawGallery = (data.gallery_urls || "")
     .split(/\r?\n/)
-    .map((s) => s.trim())
+    .map((s) => bustBallUrl(s.trim()))
     .filter(Boolean);
 
   const gallery = uploadedSrc
-    ? [uploadedSrc, ...rawGallery.filter((g) => g !== uploadedSrc)]
+    ? [primaryImage, ...rawGallery.filter((g) => g !== primaryImage)]
     : rawGallery.length > 0
       ? rawGallery
       : [primaryImage];
