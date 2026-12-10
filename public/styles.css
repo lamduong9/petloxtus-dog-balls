@@ -3793,3 +3793,131 @@ body.modal-open .mobile-sticky-bar {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================================
+   HIGH-CONTRAST DARK COMPLIANCE SECTION (#quality) & CTA BANNER
+   ========================================================================== */
+.section--dark {
+  background: linear-gradient(180deg, #0D121A 0%, #111827 100%);
+  color: #F8FAFC;
+}
+
+.section--dark .eyebrow {
+  color: #FF7D3B;
+}
+
+.section--dark .section-title {
+  color: #FFFFFF;
+}
+
+.section--dark .section-subtitle {
+  color: #CBD5E1;
+  max-width: 740px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.quality-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 42px;
+}
+
+.quality-card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 18px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.quality-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 125, 59, 0.65);
+  background: rgba(255, 255, 255, 0.09);
+}
+
+.quality-card__tag {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(242, 101, 34, 0.18);
+  border: 1px solid rgba(255, 125, 59, 0.45);
+  color: #FF945C;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.quality-card h3 {
+  font-family: var(--font-display, "Barlow Condensed", sans-serif);
+  font-size: 1.42rem;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #FFFFFF;
+  margin: 16px 0 10px;
+  letter-spacing: 0.01em;
+}
+
+.quality-card p {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #D5DDE8;
+  margin: 0;
+}
+
+.cta-banner {
+  margin-top: 40px;
+  background: linear-gradient(135deg, rgba(242, 101, 34, 0.18) 0%, rgba(255, 255, 255, 0.06) 100%);
+  border: 1px solid rgba(255, 125, 59, 0.45);
+  border-radius: 22px;
+  padding: 32px 38px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.cta-banner h3 {
+  font-family: var(--font-display, "Barlow Condensed", sans-serif);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  font-weight: 800;
+  line-height: 1.18;
+  color: #FFFFFF;
+  margin: 0 0 8px;
+}
+
+.cta-banner p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #E2E8F0;
+  margin: 0;
+  max-width: 660px;
+}
+
+@media (max-width: 1100px) {
+  .quality-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .quality-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-banner {
+    padding: 24px 20px;
+  }
+
+  .cta-banner .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
