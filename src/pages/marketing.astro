@@ -1,0 +1,617 @@
+---
+import HeadMeta from "../components/HeadMeta.astro";
+import { resolveWebhookUrl } from "../data/catalog";
+
+const webhookUrl = resolveWebhookUrl(Astro.locals);
+
+const COLORWAYS = [
+  {
+    slug: "ultra-fetch-ball-signature-orange-navy",
+    name: "Signature Orange & Navy",
+    ballImg: "/assets/balls/ball-orange-navy.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-orange-navy.webp?v=pkg4",
+  },
+  {
+    slug: "ultra-fetch-ball-pastel-sky-pink",
+    name: "Sky Blue & Blush Pink",
+    ballImg: "/assets/balls/ball-sky-pink.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-sky-pink.webp?v=pkg4",
+  },
+  {
+    slug: "all-terrain-fetch-ball-volt-lime-charcoal",
+    name: "Volt Lime & Charcoal",
+    ballImg: "/assets/balls/ball-lime-charcoal.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-lime-charcoal.webp?v=pkg4",
+  },
+  {
+    slug: "hydro-float-water-fetch-ball-aqua-coral",
+    name: "Aqua Teal & Bright Coral",
+    ballImg: "/assets/balls/ball-aqua-coral.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-aqua-coral.webp?v=pkg4",
+  },
+  {
+    slug: "acoustic-whistler-fetch-ball-yellow-cobalt",
+    name: "Sunburst Yellow & Cobalt",
+    ballImg: "/assets/balls/ball-yellow-cobalt.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-yellow-cobalt.webp?v=pkg4",
+  },
+  {
+    slug: "max-glow-night-fetch-ball-luminescent-mint",
+    name: "Luminescent Mint & Slate",
+    ballImg: "/assets/balls/ball-glow-mint.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-glow-mint.webp?v=pkg4",
+  },
+  {
+    slug: "heavy-chewer-tough-ball-crimson-obsidian",
+    name: "Crimson Red & Obsidian",
+    ballImg: "/assets/balls/ball-crimson-black.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-crimson-black.webp?v=pkg4",
+  },
+  {
+    slug: "soft-bounce-fetch-ball-lavender-sage-mint",
+    name: "Lilac Lavender & Sage Mint",
+    ballImg: "/assets/balls/ball-lavender-mint.webp?v=crinkle4",
+    packImg: "/assets/balls/pkg-lavender-mint.webp?v=pkg4",
+  },
+];
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <HeadMeta
+      title="Chopkii® Vietnam Dog Ball OEM Factory — 48h Samples & FOB Hai Phong | chopkii.com"
+      description="Direct Vietnam manufacturer of 65mm (2.5-inch, 85g) high-bounce natural rubber dog fetch balls with 1/2/3/4-Pack retail packaging. 48h sample dispatch, 1,000 PCS MOQ, 19 Vietnam FTAs, FOB Hai Phong."
+      ogImage="/assets/balls/oem-factory-pack.webp?v=pkg4"
+    />
+    <link rel="stylesheet" href="/marketing.css?v=20261210a" />
+  </head>
+  <body class="mkt-page" data-webhook-url={webhookUrl}>
+    <!-- STICKY CONVERSION HEADER (NO LEAD GATE — INSTANT AD LANDING) -->
+    <header class="mkt-header">
+      <div class="mkt-container mkt-header__inner">
+        <a href="/" class="mkt-brand" aria-label="Chopkii Home">
+          <img src="/assets/brand/chopkii-logo-header.png" alt="Chopkii®" />
+          <span class="mkt-brand__tag" data-i18n="mkt_brand_tag">Direct Vietnam Factory</span>
+        </a>
+
+        <nav class="mkt-nav" aria-label="Marketing navigation">
+          <a href="#packaging" data-i18n="mkt_nav_pack">Retail Packs</a>
+          <a href="#why-chopkii" data-i18n="mkt_nav_why">Why Vietnam</a>
+          <a href="#colorways" data-i18n="mkt_nav_colors">8 Colorways</a>
+          <a href="#export-ready" data-i18n="mkt_nav_export">US &amp; EU Export</a>
+          <a href="/" data-i18n="mkt_nav_catalog">Full Catalog</a>
+        </nav>
+
+        <div class="mkt-header__actions">
+          <select aria-label="Website Language" class="mkt-lang js-lang-switcher">
+            <option value="en">🇬🇧 EN</option>
+            <option value="vi">🇻🇳 VI</option>
+            <option value="zh">🇨🇳 中文</option>
+            <option value="ja">🇯🇵 日本語</option>
+            <option value="ko">🇰🇷 한국어</option>
+            <option value="de">🇩🇪 DE</option>
+            <option value="fr">🇫🇷 FR</option>
+          </select>
+          <a href="#sample-form" class="mkt-btn mkt-btn--primary mkt-btn--sm" data-i18n="mkt_nav_cta">
+            Get 48h Sample
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. CONVERSION HERO -->
+      <section class="mkt-hero">
+        <div class="mkt-container mkt-hero__grid">
+          <div>
+            <span class="mkt-eyebrow-pill" data-i18n="mkt_hero_eyebrow">
+              Vietnam OEM/ODM Dog Ball Manufacturer • FOB Hai Phong
+            </span>
+            <h1 data-i18n="mkt_hero_title">
+              Direct Vietnam 65mm Dog Balls — Cut Import Tariffs, Own the Retail Shelf.
+            </h1>
+            <p class="mkt-hero__lead" data-i18n="mkt_hero_sub">
+              Built for pet retail chains, Amazon FBA sellers, and global distributors. Precision 65mm (2.5") • 85g high-bounce natural rubber balls with flat-sealed 1/2/3/4-Pack retail cards, 48h physical sample dispatch, and Vietnam C/O tariff advantages.
+            </p>
+
+            <div class="mkt-spec-pills">
+              <span class="mkt-spec-pill"><strong>65mm (2.5")</strong> • 85g</span>
+              <span class="mkt-spec-pill" data-i18n="mkt_pill_2"><strong>48h</strong> Sample Dispatch</span>
+              <span class="mkt-spec-pill" data-i18n="mkt_pill_3"><strong>1,000 PCS</strong> Low MOQ</span>
+              <span class="mkt-spec-pill" data-i18n="mkt_pill_4"><strong>100%</strong> Squeaker-Free Safe Rubber</span>
+            </div>
+
+            <div class="mkt-hero__ctas">
+              <a href="#sample-form" class="mkt-btn mkt-btn--primary" data-i18n="mkt_hero_cta_1">
+                Request 48h Sample &amp; FOB Quote →
+              </a>
+              <a
+                href="https://wa.me/84977654455?text=Hello%20Chopkii%2C%20I%20would%20like%2048h%20samples%20and%20FOB%20Hai%20Phong%20pricing%20for%2065mm%20dog%20balls."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mkt-btn mkt-btn--ghost"
+                data-i18n="mkt_hero_cta_2"
+              >
+                WhatsApp Factory Direct
+              </a>
+            </div>
+          </div>
+
+          <div class="mkt-hero__visual">
+            <img
+              src="/assets/balls/oem-factory-pack.webp?v=pkg4"
+              alt="Chopkii Matte Black and Orange flat-sealed 1-Pack and 2-Pack 65mm natural rubber dog balls"
+              class="mkt-hero__visual-main"
+            />
+            <div class="mkt-hero__visual-strip">
+              <div class="mkt-hero__metric">
+                <strong>19 FTAs</strong>
+                <span data-i18n="mkt_hm_1">EVFTA / CPTPP / RCEP</span>
+              </div>
+              <div class="mkt-hero__metric">
+                <strong>12 Hours</strong>
+                <span data-i18n="mkt_hm_2">FOB Hai Phong Quote</span>
+              </div>
+              <div class="mkt-hero__metric">
+                <strong>1–4 Pack</strong>
+                <span data-i18n="mkt_hm_3">Shelf-Ready Cards</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ORANGE KPI ADVANTAGE BAND -->
+      <section class="mkt-kpi-band" aria-label="Key factory advantages">
+        <div class="mkt-container mkt-kpi-grid">
+          <div class="mkt-kpi">
+            <strong>48h</strong>
+            <span data-i18n="mkt_kpi_1">Physical Sample Kit Ready</span>
+          </div>
+          <div class="mkt-kpi">
+            <strong>65mm / 85g</strong>
+            <span data-i18n="mkt_kpi_2">Universal Launcher Fit (±0.5mm)</span>
+          </div>
+          <div class="mkt-kpi">
+            <strong>0% – Low</strong>
+            <span data-i18n="mkt_kpi_3">Tariffs via Vietnam C/O (Form B / EUR.1)</span>
+          </div>
+          <div class="mkt-kpi">
+            <strong>US &amp; EU</strong>
+            <span data-i18n="mkt_kpi_4">REACH / Prop 65 / EN71-3 / ASTM F963 Ready</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SHELF-READY MATTE BLACK & ORANGE PACKAGING SHOWCASE -->
+      <section id="packaging" class="mkt-section mkt-section--cream">
+        <div class="mkt-container">
+          <div class="mkt-section__head">
+            <span class="mkt-eyebrow" data-i18n="mkt_pack_eyebrow">Exclusive Flat-Sealed Retail Packaging</span>
+            <h2 class="mkt-section__title" data-i18n="mkt_pack_title">
+              Built to Dominate Pet Supermarkets &amp; Amazon Thumbnails
+            </h2>
+            <p class="mkt-section__sub" data-i18n="mkt_pack_sub">
+              Our signature Matte Black &amp; Orange flat-sealed chamfered hang cards eliminate wasted carton space while making every ball colorway pop on the shelf — ready in 1-Pack, 2-Pack, 3-Pack, 4-Pack, or your private-label artwork.
+            </p>
+          </div>
+
+          <div class="mkt-pack-grid">
+            <article class="mkt-pack-card">
+              <div class="mkt-pack-card__media">
+                <img src="/assets/balls/pkg-lineup-flat.webp?v=pkg4" alt="Chopkii 1-Pack and 2-Pack retail lineup" />
+              </div>
+              <div class="mkt-pack-card__body">
+                <span class="mkt-pack-badge">1-PACK &amp; 2-PACK</span>
+                <h3 data-i18n="mkt_p1_title">Entry &amp; Impulse Shelf Hooks</h3>
+                <p data-i18n="mkt_p1_desc">High-velocity peg-hook cards for pet supermarkets, convenience counters, and boutique pet chains.</p>
+              </div>
+            </article>
+
+            <article class="mkt-pack-card">
+              <div class="mkt-pack-card__media">
+                <img src="/assets/balls/pkg-orange-navy.webp?v=pkg4" alt="Chopkii 2-Pack Ultra Fetch Ball" />
+              </div>
+              <div class="mkt-pack-card__body">
+                <span class="mkt-pack-badge">2-PACK BESTSELLER</span>
+                <h3 data-i18n="mkt_p2_title">#1 Retail &amp; E-Commerce Format</h3>
+                <p data-i18n="mkt_p2_desc">Proven sweet-spot retail price tier with zero-gap flat-sealed construction for tight master-carton loading.</p>
+              </div>
+            </article>
+
+            <article class="mkt-pack-card">
+              <div class="mkt-pack-card__media">
+                <img src="/assets/balls/pkg-3pack-orange-navy.webp?v=pkg4" alt="Chopkii 3-Pack Ultra Fetch Ball" />
+              </div>
+              <div class="mkt-pack-card__body">
+                <span class="mkt-pack-badge">3-PACK VALUE</span>
+                <h3 data-i18n="mkt_p3_title">Higher Average Order Value</h3>
+                <p data-i18n="mkt_p3_desc">Balanced 3-ball triangle window tailored for active dog owners and higher Amazon FBA unit margins.</p>
+              </div>
+            </article>
+
+            <article class="mkt-pack-card">
+              <div class="mkt-pack-card__media">
+                <img src="/assets/balls/pkg-multipack-4color.webp?v=pkg4" alt="Chopkii 4-Pack Ultra Fetch Ball" />
+              </div>
+              <div class="mkt-pack-card__body">
+                <span class="mkt-pack-badge">4-PACK CLUB &amp; FBA</span>
+                <h3 data-i18n="mkt_p4_title">Club Store &amp; Assorted Multi-Color</h3>
+                <p data-i18n="mkt_p4_desc">Mix 4 vibrant colorways in one slim flat-bonded pack to maximize gift appeal and lower shipping cost per ball.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. WHY BUYERS SWITCH TO CHOPKII VIETNAM (COMPARISON) -->
+      <section id="why-chopkii" class="mkt-section">
+        <div class="mkt-container">
+          <div class="mkt-section__head">
+            <span class="mkt-eyebrow" data-i18n="mkt_cmp_eyebrow">Side-by-Side Commercial Advantage</span>
+            <h2 class="mkt-section__title" data-i18n="mkt_cmp_title">
+              Why Importers &amp; Pet Brands Switch to Chopkii® Vietnam
+            </h2>
+            <p class="mkt-section__sub" data-i18n="mkt_cmp_sub">
+              Replace abrasive felt tennis balls and high-tariff supply chains with direct Ninh Binh factory manufacturing.
+            </p>
+          </div>
+
+          <div class="mkt-compare-wrap">
+            <table class="mkt-compare-table">
+              <thead>
+                <tr>
+                  <th data-i18n="mkt_cmp_col_1">Commercial Factor</th>
+                  <th class="is-highlight" data-i18n="mkt_cmp_col_2">Chopkii® Vietnam Direct Factory</th>
+                  <th data-i18n="mkt_cmp_col_3">Standard Felt Balls / Trading Brokers</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="mkt_cmp_r1_f">Tariffs &amp; Origin Advantage</td>
+                  <td class="is-highlight"><span class="mkt-check-yes">✓</span><span data-i18n="mkt_cmp_r1_a">19 Vietnam FTAs (EVFTA, CPTPP, RCEP) • C/O Form B / EUR.1</span></td>
+                  <td><span class="mkt-check-no">✕</span><span data-i18n="mkt_cmp_r1_b">Heavy import tariffs &amp; middleman markups</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="mkt_cmp_r2_f">Dog Safety &amp; Durability</td>
+                  <td class="is-highlight"><span class="mkt-check-yes">✓</span><span data-i18n="mkt_cmp_r2_a">100% Natural Rubber • 0% Abrasive Felt • 0% Loose Squeakers</span></td>
+                  <td><span class="mkt-check-no">✕</span><span data-i18n="mkt_cmp_r2_b">Tooth-wearing fuzz, splits quickly, swallowable squeakers</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="mkt_cmp_r3_f">Sample Evaluation Speed</td>
+                  <td class="is-highlight"><span class="mkt-check-yes">✓</span><span data-i18n="mkt_cmp_r3_a">Physical 65mm (85g) sample kit dispatched within 48h</span></td>
+                  <td><span class="mkt-check-no">✕</span><span data-i18n="mkt_cmp_r3_b">2–3 weeks waiting through brokers</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="mkt_cmp_r4_f">Retail Packaging Readiness</td>
+                  <td class="is-highlight"><span class="mkt-check-yes">✓</span><span data-i18n="mkt_cmp_r4_a">Flat-sealed 1/2/3/4-Pack cards + Custom OEM artwork</span></td>
+                  <td><span class="mkt-check-no">✕</span><span data-i18n="mkt_cmp_r4_b">Bulk polybags only or bulky high-CBM blister packs</span></td>
+                </tr>
+                <tr>
+                  <td data-i18n="mkt_cmp_r5_f">Export Compliance Support</td>
+                  <td class="is-highlight"><span class="mkt-check-yes">✓</span><span data-i18n="mkt_cmp_r5_a">REACH, CA Prop 65, EN71-3, ASTM F963 (SGS/Intertek/TÜV on request)</span></td>
+                  <td><span class="mkt-check-no">✕</span><span data-i18n="mkt_cmp_r5_b">Unverified compounds &amp; missing export paperwork</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. INTERACTIVE 8 COLORWAYS SELECTOR -->
+      <section id="colorways" class="mkt-section mkt-section--sand">
+        <div class="mkt-container">
+          <div class="mkt-section__head">
+            <span class="mkt-eyebrow" data-i18n="mkt_col_eyebrow">8 Ready-to-Ship Dual-Tone Colorways</span>
+            <h2 class="mkt-section__title" data-i18n="mkt_col_title">
+              Pick Your Sample Colorways in One Click
+            </h2>
+            <p class="mkt-section__sub" data-i18n="mkt_col_sub">
+              Every colorway shares the exact same 65mm (2.5") • 85g natural rubber crinkle-grip mold. Click any colorway to add it directly to your 48h sample request below.
+            </p>
+          </div>
+
+          <div class="mkt-color-grid">
+            {COLORWAYS.map((c) => (
+              <article class="mkt-color-card js-mkt-color-card" data-color={c.name}>
+                <img
+                  src={c.ballImg}
+                  alt={c.name}
+                  class="mkt-color-card__img js-mkt-color-img"
+                  data-ball={c.ballImg}
+                  data-pack={c.packImg}
+                  loading="lazy"
+                />
+                <h3 data-i18n-prod-pill={c.slug}>{c.name}</h3>
+                <div class="mkt-color-card__actions">
+                  <button type="button" class="mkt-chip-btn is-active js-mkt-mode" data-mode="ball" data-i18n="view_ball">
+                    Ball
+                  </button>
+                  <button type="button" class="mkt-chip-btn js-mkt-mode" data-mode="pack">
+                    2-Pack
+                  </button>
+                  <button
+                    type="button"
+                    class="mkt-chip-btn mkt-chip-btn--select js-mkt-pick"
+                    data-color={c.name}
+                    data-i18n="mkt_pick_btn"
+                  >
+                    + Sample
+                  </button>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. US & EU EXPORT COMPLIANCE BAND -->
+      <section id="export-ready" class="mkt-section mkt-section--dark">
+        <div class="mkt-container">
+          <div class="mkt-section__head">
+            <span class="mkt-eyebrow" data-i18n="mkt_exp_eyebrow">Export Standards &amp; Port Logistics</span>
+            <h2 class="mkt-section__title" data-i18n="mkt_exp_title">
+              Ready for US &amp; European Customs via Hai Phong Port
+            </h2>
+            <p class="mkt-section__sub" data-i18n="mkt_exp_sub">
+              Manufactured by DeLam International Co., Ltd. in Ninh Binh, Vietnam — 100% transparent documentation from sample to container.
+            </p>
+          </div>
+
+          <div class="mkt-comp-grid">
+            <article class="mkt-comp-card">
+              <span class="mkt-comp-card__tag">REACH / CA PROP 65</span>
+              <h3 data-i18n="qual_1_title">Pet-Safe Non-Toxic Formula</h3>
+              <p data-i18n="qual_1_desc">BPA-free, phthalate-free, and heavy-metal-free rubber engineered to pass REACH, CA Prop 65, EN71-3, and ASTM F963 testing.</p>
+            </article>
+            <article class="mkt-comp-card">
+              <span class="mkt-comp-card__tag">SGS / INTERTEK / TÜV</span>
+              <h3 data-i18n="qual_2_title">Third-Party Testing On Request</h3>
+              <p data-i18n="qual_2_desc">Flexible third-party lab testing and compliance reporting tailored to each buyer's destination market and retail specifications.</p>
+            </article>
+            <article class="mkt-comp-card">
+              <span class="mkt-comp-card__tag">65MM • 85G QC</span>
+              <h3 data-i18n="qual_3_title">Batch-Level Physical Inspection</h3>
+              <p data-i18n="qual_3_desc">Caliper diameter verification (±0.5mm launcher fit), 85g weight control, rebound bounce checks, and float validation before shipping.</p>
+            </article>
+            <article class="mkt-comp-card">
+              <span class="mkt-comp-card__tag">FOB HAI PHONG</span>
+              <h3 data-i18n="qual_4_title">US &amp; EU Customs Ready</h3>
+              <p data-i18n="qual_4_desc">Full Vietnam export paperwork including Certificate of Origin (Form B / EUR.1 for EVFTA), SDS/MSDS, and buyer customs support.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. DIRECT 48H SAMPLE & FOB QUOTE CONVERSION FORM -->
+      <section id="sample-form" class="mkt-section mkt-section--cream">
+        <div class="mkt-container mkt-convert-grid">
+          <div class="mkt-contact-card">
+            <span class="mkt-eyebrow" data-i18n="mkt_form_eyebrow">Fast-Track Factory Desk</span>
+            <h3 data-i18n="mkt_contact_title">Get Physical 65mm Samples Within 48h &amp; FOB Pricing in 12h</h3>
+            <p data-i18n="mkt_contact_desc">
+              Work directly with our Vietnam manufacturing &amp; export team — no brokers, no hidden markups, clear MOQ from 1,000 PCS.
+            </p>
+
+            <ul class="mkt-contact-list">
+              <li>
+                <span data-i18n="mkt_lbl_company">Manufacturer</span>
+                <strong>DeLam International Co., Ltd. (Chopkii®)</strong>
+              </li>
+              <li>
+                <span data-i18n="footer_lbl_address">Address</span>
+                <strong data-i18n="footer_address_val">Nghia Tan Village, Quy Nhat Commune, Ninh Binh Province, Viet Nam</strong>
+              </li>
+              <li>
+                <span>Port of Loading</span>
+                <strong>Hai Phong Port, Viet Nam (FOB / CIF / Air)</strong>
+              </li>
+              <li>
+                <span>WhatsApp / Direct Tel</span>
+                <a href="https://wa.me/84977654455" target="_blank" rel="noopener noreferrer">(+84) 977-654-455</a>
+              </li>
+              <li>
+                <span>Export Email</span>
+                <a href="mailto:info@chopkii.com">info@chopkii.com</a>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/84977654455?text=Hello%20Chopkii%2C%20please%20send%20me%20the%2048h%20sample%20kit%20and%20FOB%20Hai%20Phong%20price%20sheet."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mkt-btn mkt-btn--primary"
+              style="width:100%;"
+              data-i18n="mkt_wa_btn"
+            >
+              Chat on WhatsApp Now →
+            </a>
+          </div>
+
+          <div class="mkt-form-card">
+            <h3 data-i18n="mkt_form_title">Request 48h Sample Kit &amp; FOB Quote</h3>
+            <p class="mkt-form-card__sub" data-i18n="mkt_form_sub">
+              Fill out your requirements below — our export desk replies within 12 hours with factory FOB Hai Phong pricing.
+            </p>
+
+            <form id="mkt-lead-form">
+              <div class="mkt-form-grid">
+                <div class="mkt-field">
+                  <label for="mkt-name" data-i18n="lbl_name">Full Name *</label>
+                  <input id="mkt-name" name="name" type="text" required placeholder="Alex Morgan" />
+                </div>
+                <div class="mkt-field">
+                  <label for="mkt-company" data-i18n="lbl_company">Company / Brand *</label>
+                  <input id="mkt-company" name="company" type="text" required placeholder="Northstar Pet Supplies" />
+                </div>
+                <div class="mkt-field">
+                  <label for="mkt-email" data-i18n="lbl_email">Business Email *</label>
+                  <input id="mkt-email" name="email" type="email" required placeholder="buyer@company.com" />
+                </div>
+                <div class="mkt-field">
+                  <label for="mkt-phone" data-i18n="lbl_phone">WhatsApp / Phone *</label>
+                  <input id="mkt-phone" name="phone" type="tel" required placeholder="+1 / +44 / +84 ..." />
+                </div>
+                <div class="mkt-field">
+                  <label for="mkt-country" data-i18n="lbl_country">Destination Market *</label>
+                  <input id="mkt-country" name="country" type="text" required placeholder="USA, Germany, Japan..." />
+                </div>
+                <div class="mkt-field">
+                  <label for="mkt-pack" data-i18n="mkt_lbl_pack">Preferred Packaging</label>
+                  <select id="mkt-pack" name="packFormat">
+                    <option value="2-Pack Flat-Sealed Retail Card">2-Pack Retail Card (Bestseller)</option>
+                    <option value="3-Pack Flat-Sealed Retail Card">3-Pack Retail Card</option>
+                    <option value="4-Pack Assorted Value Card">4-Pack Value Card</option>
+                    <option value="1-Pack Retail Card">1-Pack Retail Card</option>
+                    <option value="Custom Private-Label OEM Packaging">Custom OEM / Private Label</option>
+                  </select>
+                </div>
+                <div class="mkt-field mkt-field--full">
+                  <label for="mkt-volume" data-i18n="lbl_volume">Estimated Order Quantity</label>
+                  <select id="mkt-volume" name="volume">
+                    <option value="48h Sample Kit Evaluation">48h Sample Kit Evaluation First</option>
+                    <option value="1,000 – 5,000 PCS">1,000 – 5,000 PCS</option>
+                    <option value="5,000 – 20,000 PCS">5,000 – 20,000 PCS</option>
+                    <option value="20,000+ PCS / Container">20,000+ PCS / Full Container (20ft / 40ft)</option>
+                  </select>
+                </div>
+                <div class="mkt-field mkt-field--full">
+                  <label for="mkt-notes" data-i18n="mkt_lbl_notes">Selected Colorways &amp; Notes</label>
+                  <textarea id="mkt-notes" name="notes" rows="3" placeholder="Colorways, custom logo, lab testing (REACH / Prop 65 / ASTM), target port..."></textarea>
+                </div>
+              </div>
+
+              <div style="margin-top: 20px;">
+                <button type="submit" id="mkt-submit-btn" class="mkt-btn mkt-btn--primary" style="width:100%;" data-i18n="mkt_submit_btn">
+                  Send 48h Sample &amp; FOB Quote Request →
+                </button>
+              </div>
+              <div id="mkt-form-status" class="mkt-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="mkt-footer">
+      <div class="mkt-container mkt-footer__inner">
+        <span data-i18n="footer_copy">&copy; 2026 DeLam International Co., Ltd. Vietnam Dog Ball Toys Manufacturer. All rights reserved.</span>
+        <div style="display:flex; gap:18px; flex-wrap:wrap;">
+          <a href="/" data-i18n="nav_home">Home</a>
+          <a href="/products" data-i18n="footer_all_products">All Products</a>
+          <a href="/privacy-policy" data-i18n="footer_privacy">Privacy Policy</a>
+          <a href="/terms-of-service" data-i18n="footer_terms">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/i18n.js?v=20261210k" is:inline></script>
+    <script is:inline>
+      document.addEventListener("DOMContentLoaded", () => {
+        // 1. Multi-language sync
+        if (window.ChopkiiI18n) {
+          const detected = window.ChopkiiI18n.detectPreferredLanguage();
+          window.ChopkiiI18n.applyLanguage(detected);
+          document.querySelectorAll(".js-lang-switcher").forEach((sel) => {
+            sel.addEventListener("change", (e) => window.ChopkiiI18n.applyLanguage(e.target.value));
+          });
+        }
+
+        // 2. Colorway card Ball / 2-Pack toggle
+        document.querySelectorAll(".js-mkt-mode").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const card = btn.closest(".js-mkt-color-card");
+            const img = card && card.querySelector(".js-mkt-color-img");
+            if (!img) return;
+            const mode = btn.getAttribute("data-mode");
+            img.src = mode === "pack" ? img.getAttribute("data-pack") : img.getAttribute("data-ball");
+            card.querySelectorAll(".js-mkt-mode").forEach((b) => b.classList.toggle("is-active", b === btn));
+          });
+        });
+
+        // 3. One-click sample colorway picker -> syncs into notes textarea
+        const selectedColors = new Set();
+        const notesEl = document.getElementById("mkt-notes");
+        document.querySelectorAll(".js-mkt-pick").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const card = btn.closest(".js-mkt-color-card");
+            const color = btn.getAttribute("data-color");
+            if (!color) return;
+            if (selectedColors.has(color)) {
+              selectedColors.delete(color);
+              btn.classList.remove("is-selected");
+              if (card) card.classList.remove("is-selected");
+            } else {
+              selectedColors.add(color);
+              btn.classList.add("is-selected");
+              if (card) card.classList.add("is-selected");
+            }
+            if (notesEl) {
+              const list = Array.from(selectedColors).join(", ");
+              notesEl.value = list ? `Selected 48h Sample Colorways: ${list}` : "";
+            }
+          });
+        });
+
+        // 4. Direct submission to /api/lead (Lark Base CRM)
+        const form = document.getElementById("mkt-lead-form");
+        const statusEl = document.getElementById("mkt-form-status");
+        const submitBtn = document.getElementById("mkt-submit-btn");
+        if (form && statusEl && submitBtn) {
+          form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const fd = new FormData(form);
+            const originalLabel = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = "Sending...";
+            statusEl.className = "mkt-form-status";
+
+            const payload = {
+              source: "marketing_landing_page",
+              brand: "Chopkii® (DeLam International Co., Ltd.)",
+              domain: "chopkii.com",
+              pageUrl: window.location.href,
+              language: document.documentElement.lang || "en",
+              timestamp: new Date().toISOString(),
+              name: String(fd.get("name") || "").trim(),
+              company: String(fd.get("company") || "").trim(),
+              email: String(fd.get("email") || "").trim(),
+              phone: String(fd.get("phone") || "").trim(),
+              country: String(fd.get("country") || "").trim(),
+              product: `Chopkii 65mm (85g) Dog Ball — ${String(fd.get("packFormat") || "2-Pack")}`,
+              volume: String(fd.get("volume") || ""),
+              message: String(fd.get("notes") || "").trim(),
+            };
+
+            try {
+              const res = await fetch("/api/lead", {
+                method: "POST",
+                headers: { "Content-Type": "application/json", Accept: "application/json" },
+                body: JSON.stringify(payload),
+              });
+              if (res.ok) {
+                const tr = window.ChopkiiI18n && window.ChopkiiI18n.t;
+                statusEl.textContent = tr
+                  ? tr("mkt_msg_ok", "Thank you! Your 48h sample & FOB quote request has been received. Our export desk will reply within 12 hours.")
+                  : "Thank you! Your 48h sample & FOB quote request has been received. Our export desk will reply within 12 hours.";
+                statusEl.className = "mkt-form-status is-success";
+                form.reset();
+                selectedColors.clear();
+                document.querySelectorAll(".is-selected").forEach((el) => el.classList.remove("is-selected"));
+              } else {
+                throw new Error("Request failed");
+              }
+            } catch (_) {
+              statusEl.textContent = "Could not submit right now. Please contact us directly via WhatsApp (+84) 977-654-455 or info@chopkii.com.";
+              statusEl.className = "mkt-form-status is-error";
+            } finally {
+              submitBtn.disabled = false;
+              submitBtn.textContent = originalLabel;
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
