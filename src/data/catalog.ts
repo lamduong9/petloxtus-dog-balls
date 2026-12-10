@@ -57,15 +57,15 @@ const SWATCH_MAP: Record<string, [string, string]> = {
 };
 
 const PACKAGING_MAP: Record<string, string> = {
-  "ultra-fetch-ball-signature-orange-navy": "/assets/balls/pkg-orange-navy.webp?v=pkg1",
-  "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/pkg-sky-pink.webp?v=pkg1",
-  "all-terrain-fetch-ball-volt-lime-charcoal": "/assets/balls/pkg-lime-charcoal.webp?v=pkg1",
-  "hydro-float-water-fetch-ball-aqua-coral": "/assets/balls/pkg-aqua-coral.webp?v=pkg1",
-  "acoustic-whistler-fetch-ball-yellow-cobalt": "/assets/balls/pkg-yellow-cobalt.webp?v=pkg1",
-  "max-glow-night-fetch-ball-luminescent-mint": "/assets/balls/pkg-glow-mint.webp?v=pkg1",
-  "heavy-chewer-tough-ball-crimson-obsidian": "/assets/balls/pkg-crimson-black.webp?v=pkg1",
-  "soft-bounce-fetch-ball-lavender-sage-mint": "/assets/balls/pkg-lavender-mint.webp?v=pkg1",
-  "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/pkg-multipack-4color.webp?v=pkg1",
+  "ultra-fetch-ball-signature-orange-navy": "/assets/balls/pkg-orange-navy.webp?v=pkg2",
+  "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/pkg-sky-pink.webp?v=pkg2",
+  "all-terrain-fetch-ball-volt-lime-charcoal": "/assets/balls/pkg-lime-charcoal.webp?v=pkg2",
+  "hydro-float-water-fetch-ball-aqua-coral": "/assets/balls/pkg-aqua-coral.webp?v=pkg2",
+  "acoustic-whistler-fetch-ball-yellow-cobalt": "/assets/balls/pkg-yellow-cobalt.webp?v=pkg2",
+  "max-glow-night-fetch-ball-luminescent-mint": "/assets/balls/pkg-glow-mint.webp?v=pkg2",
+  "heavy-chewer-tough-ball-crimson-obsidian": "/assets/balls/pkg-crimson-black.webp?v=pkg2",
+  "soft-bounce-fetch-ball-lavender-sage-mint": "/assets/balls/pkg-lavender-mint.webp?v=pkg2",
+  "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/pkg-multipack-4color.webp?v=pkg2",
 };
 
 const BALL_CLOSEUP_MAP: Record<string, string> = {
@@ -88,10 +88,10 @@ function normalizeRawProduct(
     if (!u) return u;
     const base = u.split("?")[0];
     if (base === "/assets/balls/oem-factory-pack.webp") {
-      return "/assets/balls/pkg-lineup-flat.webp?v=pkg1";
+      return "/assets/balls/pkg-lineup-flat.webp?v=pkg2";
     }
     if (base.startsWith("/assets/balls/pkg-")) {
-      return `${base}?v=pkg1`;
+      return `${base}?v=pkg2`;
     }
     if (base.startsWith("/assets/balls/ball-")) {
       return `${base}?v=crinkle3`;
@@ -117,8 +117,8 @@ function normalizeRawProduct(
     packagingImage,
     ballImage,
     ...rawGallery,
-    "/assets/balls/pkg-lineup-flat.webp?v=pkg1",
-    "/assets/balls/pkg-2pack-angle.webp?v=pkg1",
+    "/assets/balls/pkg-lineup-flat.webp?v=pkg2",
+    "/assets/balls/pkg-2pack-angle.webp?v=pkg2",
   ].filter(Boolean);
 
   const seenPaths = new Set<string>();
