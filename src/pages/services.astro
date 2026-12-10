@@ -4,16 +4,28 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import QuoteModal from "../components/QuoteModal.astro";
 import { resolveWebhookUrl } from "../data/catalog";
+import { buildBreadcrumbJsonLd, buildServiceJsonLd } from "../data/seo";
 
 const webhookUrl = resolveWebhookUrl(Astro.locals);
+const servicesJsonLd = [
+  buildServiceJsonLd(),
+  buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "OEM & Packaging", path: "/services" },
+  ]),
+];
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title="OEM & Custom Dog Ball Manufacturing — Chopkii | chopkii.com"
-      description="Complete Vietnam OEM & ODM dog fetch ball manufacturing: dual-color molding, embossed mold logos, natural rubber & E-TPU compounding, and retail 2/4-pack FBA packaging."
+      title="OEM & Private-Label Dog Ball Manufacturing | Chopkii®"
+      description='Vietnam OEM/ODM 65mm (2.5") 85g natural rubber dog fetch balls: dual-color molding, 1/2/3/4-Pack retail cards, 48h samples, 19 Vietnam FTAs, FOB Hai Phong.'
+      ogImage="/assets/balls/oem-factory-pack.webp?v=pkg4"
+      ogImageAlt="Chopkii Matte Black & Orange 1-Pack and 2-Pack Flat-Sealed Retail Dog Ball Packaging"
+      canonicalPath="/services"
+      jsonLd={servicesJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>
@@ -26,7 +38,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
             <span class="eyebrow" data-i18n="srv_hero_eyebrow">OEM / ODM Dog Ball Manufacturing</span>
             <h1 data-i18n="srv_hero_title">Custom OEM Molds &amp; Retail-Ready Packs</h1>
             <p data-i18n="srv_hero_desc">
-              Launch your own pro-grade private-label dog fetch ball line direct from Vietnam — with 1,000 PCS MOQ, custom dual-color rubber &amp; E-TPU compounding, embossed logos, and signed NDA protection.
+              Launch your own pro-grade private-label 65mm (2.5") 85g natural rubber dog fetch ball line direct from Vietnam — with 1,000 PCS MOQ, 48h sample dispatch, 1/2/3/4-Pack retail cards, and signed NDA protection.
             </p>
             <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
               <button

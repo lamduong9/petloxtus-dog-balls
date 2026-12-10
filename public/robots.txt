@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /_emdash/
+Disallow: /api/
+Disallow: /search
+
+Sitemap: https://chopkii.com/sitemap.xml

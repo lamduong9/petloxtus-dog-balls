@@ -5,6 +5,7 @@ import SiteFooter from "../components/SiteFooter.astro";
 import QuoteModal from "../components/QuoteModal.astro";
 import ProductShowcaseCard from "../components/ProductShowcaseCard.astro";
 import { loadAllProducts, getCategoryCounts, resolveWebhookUrl } from "../data/catalog";
+import { buildFaqJsonLd, buildItemListJsonLd } from "../data/seo";
 
 const { products, cacheHint } = await loadAllProducts();
 if (Astro.cache?.enabled && cacheHint) {
@@ -24,12 +25,12 @@ const FAQS = [
   {
     id: 1,
     q: "What makes Chopkii dog fetch balls different from standard tennis balls?",
-    a: "Standard tennis balls use abrasive fiberglass felt that grinds down dogs' teeth and split easily. Chopkii dog balls are molded from 100% non-toxic natural rubber or closed-cell E-TPU with sculpted anti-slip grip grooves — delivering 40% higher bounce, zero tooth-wearing fuzz, easy rinsing, and far longer outdoor lifespan.",
+    a: "Standard tennis balls use abrasive fiberglass felt that grinds down dogs' teeth and split easily. Chopkii 65mm (2.5-inch, 85g) dog balls are molded from 100% non-toxic natural rubber with sculpted anti-slip grip grooves — delivering 40% higher bounce, zero tooth-wearing fuzz, 100% squeaker-free play, easy rinsing, and far longer outdoor lifespan.",
   },
   {
     id: 2,
     q: 'Are Chopkii 65mm (2.5") balls compatible with standard hands-free ball launchers?',
-    a: "Yes. Our precision-molded 65mm (2.5-inch) balls are engineered to ±0.5mm dimensional tolerances so they load, grip, and launch cleanly from universal 2.5-inch hands-free ball launchers — the #1 bestselling size for medium and large dogs worldwide.",
+    a: "Yes. Our precision-molded 65mm (2.5-inch) 85g balls are engineered to ±0.5mm dimensional tolerances so they load, grip, and launch cleanly from universal 2.5-inch hands-free ball launchers — the #1 bestselling size for medium and large dogs worldwide.",
   },
   {
     id: 3,
@@ -39,7 +40,7 @@ const FAQS = [
   {
     id: 5,
     q: "Do your dog balls meet US & European export safety requirements?",
-    a: "Yes. All natural rubber and E-TPU raw compounds are formulated BPA-free, phthalate-free, and heavy-metal-free. We support third-party lab testing (SGS, Intertek, TÜV) per customer requirements — including REACH, CA Prop 65, EN71-3, and ASTM F963 — along with full Vietnam C/O (Form B / EUR.1) and SDS documentation.",
+    a: "Yes. All natural rubber compounds are formulated BPA-free, phthalate-free, and heavy-metal-free. We support third-party lab testing (SGS, Intertek, TÜV) per customer requirements — including REACH, CA Prop 65, EN71-3, and ASTM F963 — along with full Vietnam C/O (Form B / EUR.1) and SDS documentation.",
   },
   {
     id: 8,
@@ -47,14 +48,21 @@ const FAQS = [
     a: "Absolutely. We sign strict mutual NDAs before reviewing your CAD drawings or sketches. Our tooling engineers handle 3D prototyping, steel multi-cavity mold fabrication, and dedicated storage of your exclusive molds at our Ninh Binh facility.",
   },
 ];
+
+const homeJsonLd = [
+  buildItemListJsonLd(products),
+  buildFaqJsonLd(FAQS),
+];
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title="CHOPKII — Vietnam High-Bounce Dog Ball Toys Manufacturer & OEM Factory | chopkii.com"
-      description="Direct Vietnam B2B & OEM/ODM manufacturer specializing exclusively in high-bounce natural rubber and floating E-TPU dog fetch balls. Low MOQ 1,000 PCS, custom dual-colorways, 65mm launcher fit, US & EU export standards ready."
+      title="Chopkii® — Vietnam 65mm Natural Rubber Dog Fetch Balls OEM"
+      description='Vietnam B2B & OEM manufacturer of 65mm (2.5") 85g high-bounce natural rubber dog fetch balls. 1/2/3/4-Pack retail cards, 48h samples, MOQ 1,000, FOB Hai Phong.'
+      canonicalPath="/"
+      jsonLd={homeJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>
@@ -73,7 +81,7 @@ const FAQS = [
                 Engineered For <em>High-Bounce</em> Outdoor Fetch.
               </h1>
               <p class="hero-desc" data-i18n="hero_desc">
-                Chopkii manufactures export-grade natural rubber and floating E-TPU dog fetch balls direct from our Vietnam factory. Sculpted anti-slip jaw grip, universal 65mm ball launcher compatibility, custom dual-color molding, and low 1,000 PCS MOQ for global pet brands and retail chains.
+                Chopkii manufactures export-grade 65mm (2.5") 85g natural rubber dog fetch balls direct from our Vietnam factory. Sculpted anti-slip jaw grip, universal 65mm ball launcher compatibility, 100% squeaker-free solid rubber, custom dual-color molding, and low 1,000 PCS MOQ for global pet brands and retail chains.
               </p>
 
               <ul class="hero-checklist">
@@ -103,6 +111,8 @@ const FAQS = [
                 <img
                   src="/assets/balls/hero-fetch-action.webp"
                   alt="Golden retriever mid-leap catching Chopkii high-bounce orange and navy contoured rubber dog fetch ball"
+                  fetchpriority="high"
+                  decoding="async"
                 />
                 <div class="hero-telemetry">
                   <div>
@@ -130,7 +140,7 @@ const FAQS = [
             <div class="colorway-strip__items">
               {quickColorways.map((ball) => (
                 <a href={`/products/${ball.slug}`} class="colorway-pill">
-                  <img src={ball.ballImage} alt={ball.title} />
+                  <img src={ball.ballImage} alt={ball.title} loading="lazy" decoding="async" />
                   <span data-i18n-prod-pill={ball.slug}>{ball.title.split("—")[1]?.trim() || ball.title}</span>
                 </a>
               ))}
@@ -198,6 +208,8 @@ const FAQS = [
                   <img
                     src="/assets/balls/water-fetch-action.webp"
                     alt="Chocolate Labrador splashing into lake chasing floating Chopkii aqua and coral dog fetch ball"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <span class="origin-visual__caption" data-i18n="why_caption">
@@ -210,7 +222,7 @@ const FAQS = [
                   High Bounce. High Buoyancy. Zero Abrasive Felt.
                 </h2>
                 <p class="section-subtitle" data-i18n="why_sub">
-                  Consumers are rapidly replacing cheap fuzzy tennis balls with durable dual-tone rubber and E-TPU fetch balls. Chopkii gives your brand proven pro-grade bounce, floating performance, and tooth-safe durability at direct Vietnam factory margins.
+                  Consumers are rapidly replacing cheap fuzzy tennis balls with durable dual-tone natural rubber fetch balls. Chopkii gives your brand proven pro-grade bounce, floating performance, and tooth-safe durability at direct Vietnam factory margins.
                 </p>
                 <div class="origin-metrics">
                   <div class="metric-box">
@@ -381,6 +393,8 @@ const FAQS = [
                   <img
                     src="/assets/balls/oem-factory-pack.webp?v=pkg4"
                     alt="Chopkii Matte Black and Orange flat-sealed 1-Pack and 2-Pack retail dog ball packaging"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
                 <span class="origin-visual__caption" data-i18n="oem_caption">

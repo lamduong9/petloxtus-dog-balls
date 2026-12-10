@@ -5,6 +5,7 @@ import SiteFooter from "../../components/SiteFooter.astro";
 import QuoteModal from "../../components/QuoteModal.astro";
 import ProductShowcaseCard from "../../components/ProductShowcaseCard.astro";
 import { loadAllProducts, getCategoryCounts, resolveWebhookUrl } from "../../data/catalog";
+import { buildBreadcrumbJsonLd, buildItemListJsonLd } from "../../data/seo";
 
 const { products, cacheHint } = await loadAllProducts();
 if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
@@ -12,14 +13,24 @@ if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
 const categoryCounts = getCategoryCounts(products);
 const initialCategory = Astro.url.searchParams.get("category") || "all";
 const webhookUrl = resolveWebhookUrl(Astro.locals);
+
+const catalogJsonLd = [
+  buildItemListJsonLd(products),
+  buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Dog Balls", path: "/products" },
+  ]),
+];
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title="Dog Ball Toys Catalog — Chopkii Vietnam OEM Factory | chopkii.com"
-      description="Explore Chopkii's full line of 65mm (2.5-inch, 85g) high-bounce natural rubber dog fetch balls across 8 vibrant & pastel dual-tone colorways and 1/2/3/4-Pack retail packaging. Low MOQ 1,000 PCS."
+      title="65mm Natural Rubber Dog Fetch Balls Catalog | Chopkii®"
+      description='Explore 9 Chopkii® 65mm (2.5") 85g natural rubber dog fetch balls in 8 dual-tone colorways & 1/2/3/4-Pack retail cards. 48h samples, MOQ 1,000, FOB Hai Phong.'
+      canonicalPath="/products"
+      jsonLd={catalogJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>

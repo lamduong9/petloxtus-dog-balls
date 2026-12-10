@@ -12,12 +12,15 @@ export interface BlogSiteIdentitySettings {
 	favicon?: MediaReference;
 }
 
-const DEFAULT_SITE_TITLE = "My Blog";
-const DEFAULT_SITE_TAGLINE = "Thoughts, stories, and ideas.";
+const DEFAULT_SITE_TITLE = "Chopkii®";
+const DEFAULT_SITE_TAGLINE = 'Vietnam 65mm (2.5") 85g Natural Rubber Dog Fetch Balls Manufacturer';
 
 export function resolveBlogSiteIdentity(settings?: BlogSiteIdentitySettings) {
+	const rawTitle = settings?.title?.trim();
+	const normalizedTitle =
+		!rawTitle || /petloxtus/i.test(rawTitle) ? DEFAULT_SITE_TITLE : rawTitle;
 	return {
-		siteTitle: settings?.title ?? DEFAULT_SITE_TITLE,
+		siteTitle: normalizedTitle,
 		siteTagline: settings?.tagline ?? DEFAULT_SITE_TAGLINE,
 		siteLogo: settings?.logo?.url ? settings.logo : null,
 	};

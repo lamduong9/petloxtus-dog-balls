@@ -6,6 +6,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import QuoteModal from "../components/QuoteModal.astro";
 import { resolveWebhookUrl, getSeedFallbackPage } from "../data/catalog";
+import { buildBreadcrumbJsonLd } from "../data/seo";
 
 const { entry: page, cacheHint } = await getEmDashEntry("pages", "privacy-policy");
 if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
@@ -13,14 +14,20 @@ const fallbackPage = !page ? getSeedFallbackPage("privacy-policy") : null;
 const pageTitle = page?.data.title || fallbackPage?.title || "Privacy Policy";
 const pageContent = page?.data.content || fallbackPage?.content || null;
 const webhookUrl = resolveWebhookUrl(Astro.locals);
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Privacy Policy", path: "/privacy-policy" },
+]);
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title="Privacy Policy — DeLam International Co., Ltd. | chopkii.com"
+      title="Privacy Policy — DeLam International Co., Ltd. | Chopkii®"
       description="Privacy Policy of DeLam International Co., Ltd. (chopkii.com) explaining how we collect, use, and protect your business and personal data."
+      canonicalPath="/privacy-policy"
+      jsonLd={breadcrumbJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>

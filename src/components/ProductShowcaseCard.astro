@@ -23,6 +23,8 @@ const isDetail = mode === "detail";
           src={product.primaryImage}
           alt={product.title}
           class="showcase-media-card__img"
+          fetchpriority="high"
+          decoding="async"
         />
       </div>
     ) : (
@@ -34,6 +36,7 @@ const isDetail = mode === "detail";
             alt={product.title}
             class="showcase-media-card__img js-card-main-img"
             loading="lazy"
+            decoding="async"
           />
         </a>
         {product.packagingImage && product.ballImage && product.packagingImage !== product.ballImage && (

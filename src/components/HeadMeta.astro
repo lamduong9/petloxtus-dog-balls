@@ -1,30 +1,99 @@
 ---
+import {
+  DEFAULT_OG_IMAGE,
+  DEFAULT_OG_IMAGE_ALT,
+  LEGAL_NAME,
+  buildCanonicalUrl,
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+  toAbsoluteUrl,
+} from "../data/seo";
+
 interface Props {
   title: string;
   description: string;
   ogImage?: string;
+  ogImageAlt?: string;
+  ogType?: "website" | "product" | "article";
+  canonicalPath?: string;
+  noindex?: boolean;
+  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
 }
 
 const {
   title,
   description,
-  ogImage = "/assets/balls/hero-fetch-action.jpg",
+  ogImage = DEFAULT_OG_IMAGE,
+  ogImageAlt = DEFAULT_OG_IMAGE_ALT,
+  ogType = "website",
+  canonicalPath,
+  noindex = false,
+  jsonLd,
 } = Astro.props;
+
+const canonicalUrl = buildCanonicalUrl(canonicalPath ?? Astro.url.pathname);
+const absoluteOgImage = toAbsoluteUrl(ogImage);
+const isDefaultOg = ogImage === DEFAULT_OG_IMAGE;
+const robotsContent = noindex
+  ? "noindex, nofollow"
+  : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+
+const extraSchemas = Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [];
+const jsonLdGraph = !noindex
+  ? {
+      "@context": "https://schema.org",
+      "@graph": [
+        buildOrganizationJsonLd(),
+        buildWebSiteJsonLd(),
+        ...extraSchemas,
+      ],
+    }
+  : null;
+const jsonLdScript = jsonLdGraph
+  ? JSON.stringify(jsonLdGraph).replaceAll("</", "<\\/")
+  : null;
 ---
 
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{title}</title>
 <meta name="description" content={description} />
-<meta property="og:type" content="website" />
+<meta name="robots" content={robotsContent} />
+<meta name="author" content={LEGAL_NAME} />
+<meta name="theme-color" content="#F26522" />
+{!noindex && <link rel="canonical" href={canonicalUrl} />}
+
+<!-- Open Graph -->
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content="Chopkii®" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:url" content={canonicalUrl} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:image" content={ogImage} />
-<meta property="og:site_name" content="Chopkii" />
+<meta property="og:image" content={absoluteOgImage} />
+<meta property="og:image:alt" content={ogImageAlt} />
+{isDefaultOg && (
+  <>
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+  </>
+)}
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@chopkii" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={absoluteOgImage} />
+<meta name="twitter:image:alt" content={ogImageAlt} />
+
+<!-- Favicons & App Icons -->
 <link rel="icon" type="image/x-icon" href="/favicon.ico?v=3" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=3" />
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=3" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+
+<!-- Fonts & Styles -->
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link
@@ -32,6 +101,11 @@ const {
   rel="stylesheet"
 />
 <link rel="stylesheet" href="/styles.css?v=20261210c" />
+
+{jsonLdScript && (
+  <script type="application/ld+json" set:html={jsonLdScript} />
+)}
+
 <script is:inline>
   try {
     if (localStorage.getItem("chopkii_gate_unlocked_v1") !== "true") {

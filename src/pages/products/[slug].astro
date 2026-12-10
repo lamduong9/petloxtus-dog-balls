@@ -6,6 +6,7 @@ import SiteFooter from "../../components/SiteFooter.astro";
 import QuoteModal from "../../components/QuoteModal.astro";
 import ProductShowcaseCard from "../../components/ProductShowcaseCard.astro";
 import { loadProductBySlug, loadAllProducts, resolveWebhookUrl } from "../../data/catalog";
+import { buildBreadcrumbJsonLd, buildProductJsonLd } from "../../data/seo";
 
 const slug = decodeSlug(Astro.params.slug);
 if (!slug) {
@@ -28,15 +29,36 @@ const related = allProducts
   .slice(0, 3);
 
 const webhookUrl = resolveWebhookUrl(Astro.locals);
+const rawDesc =
+  product.shortDescription ||
+  `${product.title} — 65mm (2.5") 85g natural rubber dog fetch ball in 1/2/3/4-Pack retail cards. 48h samples, FOB Hai Phong, by DeLam International Co., Ltd.`;
+const productDescription =
+  rawDesc.length > 158 ? `${rawDesc.slice(0, 155).replace(/\s+\S*$/, "")}...` : rawDesc;
+const pageTitle = product.title.toLowerCase().includes("chopkii")
+  ? `${product.title} (65mm, 85g)`
+  : `${product.title} (65mm, 85g) | Chopkii®`;
+
+const productJsonLd = [
+  buildProductJsonLd(product),
+  buildBreadcrumbJsonLd([
+    { name: "Home", path: "/" },
+    { name: "Dog Balls", path: "/products" },
+    { name: product.title, path: `/products/${product.slug}` },
+  ]),
+];
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title={`${product.title} — Chopkii Dog Ball OEM | chopkii.com`}
-      description={product.shortDescription || `${product.title} manufactured in Vietnam by DeLam International Co., Ltd..`}
+      title={pageTitle}
+      description={productDescription}
       ogImage={product.primaryImage}
+      ogImageAlt={`${product.title} — Chopkii 65mm (2.5") 85g Natural Rubber Dog Fetch Ball`}
+      ogType="product"
+      canonicalPath={`/products/${product.slug}`}
+      jsonLd={productJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>
@@ -70,7 +92,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
               {related.map((rel) => (
                 <article class="product-card">
                   <a href={`/products/${rel.slug}`} class="product-card__media">
-                    <img src={rel.primaryImage} alt={rel.title} />
+                    <img src={rel.primaryImage} alt={rel.title} loading="lazy" decoding="async" />
                     <span class="product-card__badge" data-i18n-cat={rel.category}>{rel.category}</span>
                   </a>
                   <div class="product-card__body">

@@ -6,6 +6,7 @@ import SiteHeader from "../components/SiteHeader.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import QuoteModal from "../components/QuoteModal.astro";
 import { resolveWebhookUrl, getSeedFallbackPage } from "../data/catalog";
+import { buildBreadcrumbJsonLd } from "../data/seo";
 
 const { entry: page, cacheHint } = await getEmDashEntry("pages", "terms-of-service");
 if (Astro.cache?.enabled && cacheHint) Astro.cache.set(cacheHint);
@@ -13,14 +14,20 @@ const fallbackPage = !page ? getSeedFallbackPage("terms-of-service") : null;
 const pageTitle = page?.data.title || fallbackPage?.title || "Terms Of Service";
 const pageContent = page?.data.content || fallbackPage?.content || null;
 const webhookUrl = resolveWebhookUrl(Astro.locals);
+const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+  { name: "Home", path: "/" },
+  { name: "Terms of Service", path: "/terms-of-service" },
+]);
 ---
 
 <!DOCTYPE html>
 <html lang="en">
   <head>
     <HeadMeta
-      title="Terms of Service — DeLam International Co., Ltd. | chopkii.com"
+      title="Terms of Service — DeLam International Co., Ltd. | Chopkii®"
       description="Terms and Conditions governing the use of DeLam International Co., Ltd. (chopkii.com) website and B2B manufacturing services."
+      canonicalPath="/terms-of-service"
+      jsonLd={breadcrumbJsonLd}
     />
   </head>
   <body data-webhook-url={webhookUrl}>
