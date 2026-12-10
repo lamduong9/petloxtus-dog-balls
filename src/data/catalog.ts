@@ -18,6 +18,7 @@ export interface CatalogProduct {
   primaryImage: string;
   ballImage: string;
   packagingImage: string;
+  pack3Image: string;
   gallery: string[];
   swatches: [string, string];
 }
@@ -68,6 +69,18 @@ const PACKAGING_MAP: Record<string, string> = {
   "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/pkg-multipack-4color.webp?v=pkg2",
 };
 
+const PACKAGING_3P_MAP: Record<string, string> = {
+  "ultra-fetch-ball-signature-orange-navy": "/assets/balls/pkg-3pack-orange-navy.webp?v=pkg3",
+  "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/pkg-3pack-sky-pink.webp?v=pkg3",
+  "all-terrain-fetch-ball-volt-lime-charcoal": "/assets/balls/pkg-3pack-lime-charcoal.webp?v=pkg3",
+  "hydro-float-water-fetch-ball-aqua-coral": "/assets/balls/pkg-3pack-aqua-coral.webp?v=pkg3",
+  "acoustic-whistler-fetch-ball-yellow-cobalt": "/assets/balls/pkg-3pack-yellow-cobalt.webp?v=pkg3",
+  "max-glow-night-fetch-ball-luminescent-mint": "/assets/balls/pkg-3pack-glow-mint.webp?v=pkg3",
+  "heavy-chewer-tough-ball-crimson-obsidian": "/assets/balls/pkg-3pack-crimson-black.webp?v=pkg3",
+  "soft-bounce-fetch-ball-lavender-sage-mint": "/assets/balls/pkg-3pack-lavender-mint.webp?v=pkg3",
+  "4-color-retail-value-pack-custom-pantone-oem": "/assets/balls/pkg-3pack-orange-navy.webp?v=pkg3",
+};
+
 const BALL_CLOSEUP_MAP: Record<string, string> = {
   "ultra-fetch-ball-signature-orange-navy": "/assets/balls/ball-orange-navy.webp?v=crinkle3",
   "ultra-fetch-ball-pastel-sky-pink": "/assets/balls/ball-sky-pink.webp?v=crinkle3",
@@ -90,6 +103,9 @@ function normalizeRawProduct(
     if (base === "/assets/balls/oem-factory-pack.webp") {
       return "/assets/balls/pkg-lineup-flat.webp?v=pkg2";
     }
+    if (base.startsWith("/assets/balls/pkg-3pack-")) {
+      return `${base}?v=pkg3`;
+    }
     if (base.startsWith("/assets/balls/pkg-")) {
       return `${base}?v=pkg2`;
     }
@@ -103,6 +119,7 @@ function normalizeRawProduct(
   const ballImage =
     BALL_CLOSEUP_MAP[slug] || bustAssetUrl(data.image_url || "/assets/balls/ball-orange-navy.webp");
   const packagingImage = PACKAGING_MAP[slug] || "";
+  const pack3Image = PACKAGING_3P_MAP[slug] || "/assets/balls/pkg-3pack-orange-navy.webp?v=pkg3";
   const primaryImage = uploadedSrc
     ? bustAssetUrl(uploadedSrc)
     : packagingImage || ballImage;
@@ -114,10 +131,10 @@ function normalizeRawProduct(
 
   const orderedGalleryCandidates = [
     primaryImage,
-    packagingImage,
+    pack3Image,
     ballImage,
-    ...rawGallery,
     "/assets/balls/pkg-lineup-flat.webp?v=pkg2",
+    ...rawGallery,
     "/assets/balls/pkg-2pack-angle.webp?v=pkg2",
   ].filter(Boolean);
 
@@ -151,6 +168,7 @@ function normalizeRawProduct(
     primaryImage,
     ballImage,
     packagingImage: packagingImage || primaryImage,
+    pack3Image,
     gallery: gallery.slice(0, 5),
     swatches: SWATCH_MAP[slug] || ["#F26522", "#17181A"],
   };

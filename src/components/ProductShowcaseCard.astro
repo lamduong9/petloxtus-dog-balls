@@ -42,10 +42,18 @@ const isDetail = mode === "detail";
               type="button"
               class="card-view-btn is-active js-card-view-btn"
               data-src={product.packagingImage}
-              data-i18n="view_pack"
             >
-              Pack
+              {product.slug === "4-color-retail-value-pack-custom-pantone-oem" ? "4-Pack" : "2-Pack"}
             </button>
+            {product.pack3Image && (
+              <button
+                type="button"
+                class="card-view-btn js-card-view-btn"
+                data-src={product.pack3Image}
+              >
+                3-Pack
+              </button>
+            )}
             <button
               type="button"
               class="card-view-btn js-card-view-btn"
