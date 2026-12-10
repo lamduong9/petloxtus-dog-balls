@@ -322,17 +322,18 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".faq-question").forEach((btn) => {
     btn.addEventListener("click", () => {
       const item = btn.closest(".faq-item");
-      const answer = item.querySelector(".faq-answer");
+      if (!item) return;
       const isOpen = item.classList.contains("is-open");
 
       document.querySelectorAll(".faq-item.is-open").forEach((openItem) => {
         openItem.classList.remove("is-open");
-        openItem.querySelector(".faq-answer").style.maxHeight = null;
+        const openBtn = openItem.querySelector(".faq-question");
+        if (openBtn) openBtn.setAttribute("aria-expanded", "false");
       });
 
       if (!isOpen) {
         item.classList.add("is-open");
-        answer.style.maxHeight = answer.scrollHeight + "px";
+        btn.setAttribute("aria-expanded", "true");
       }
     });
   });

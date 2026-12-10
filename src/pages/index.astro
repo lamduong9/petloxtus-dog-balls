@@ -532,12 +532,15 @@ const FAQS = [
             <div class="faq-list">
               {FAQS.map((item, idx) => (
                 <div class={`faq-item${idx === 0 ? " is-open" : ""}`}>
-                  <button type="button" class="faq-q">
-                    <span data-i18n={`faq_q_${idx + 1}`}>{item.q}</span>
-                    <span class="faq-icon">+</span>
+                  <button type="button" class="faq-question" aria-expanded={idx === 0 ? "true" : "false"}>
+                    <span class="faq-num">{String(idx + 1).padStart(2, "0")}</span>
+                    <span class="faq-q-text" data-i18n={`faq_q_${idx + 1}`}>{item.q}</span>
+                    <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
-                  <div class="faq-a">
-                    <p data-i18n={`faq_a_${idx + 1}`}>{item.a}</p>
+                  <div class="faq-answer">
+                    <div class="faq-answer__inner">
+                      <p data-i18n={`faq_a_${idx + 1}`}>{item.a}</p>
+                    </div>
                   </div>
                 </div>
               ))}
@@ -552,7 +555,7 @@ const FAQS = [
     <QuoteModal />
 
     <script src="/i18n.js?v=20261209e" is:inline></script>
-    <script src="/script.js?v=20261208c" is:inline></script>
+    <script src="/script.js?v=20261209f" is:inline></script>
     <script is:inline>
       (function () {
         const pills = document.querySelectorAll(".js-home-filter");
