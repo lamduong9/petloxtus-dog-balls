@@ -17,34 +17,37 @@ const quickColorways = products.slice(0, 7);
 
 const FAQS = [
   {
+    id: 1,
     q: "What makes Chopkii dog fetch balls different from standard tennis balls?",
     a: "Standard tennis balls use abrasive fiberglass felt that grinds down dogs' teeth and split easily. Chopkii dog balls are molded from 100% non-toxic natural rubber or closed-cell E-TPU with sculpted X-rib grip channels — delivering 40% higher bounce, zero tooth-wearing fuzz, easy rinsing, and far longer outdoor lifespan.",
   },
   {
+    id: 2,
     q: "Are your Medium (65mm) balls compatible with Chuckit! and standard ball launchers?",
     a: "Yes. Our precision-molded 65mm (2.5-inch) balls are engineered to ±0.5mm dimensional tolerances so they load, grip, and launch cleanly from universal 2.5-inch hands-free ball launchers — the #1 bestselling size for medium and large dogs worldwide.",
   },
   {
+    id: 3,
     q: "What is your Minimum Order Quantity (MOQ) for custom colors and logos?",
     a: "Our low B2B factory MOQ starts at just 1,000 PCS per colorway for custom dual-color body + X-rib molding.",
   },
   {
-    q: "Which polymer compounds can we customize?",
-    a: "We offer high-bounce Natural Rubber for everyday fetch and heavy chewers, closed-cell Hydro-Float E-TPU for water play, and battery-free Max-Glow photoluminescent rubber for evening fetch.",
-  },
-  {
+    id: 5,
     q: "Do your dog balls pass US, EU, UK, and Australia pet-safety lab tests?",
     a: "Yes. All raw rubber and E-TPU compounds are formulated BPA-free, phthalate-free, and lead-free to pass EN71, ASTM F963, CPSIA, and REACH chemical & mechanical safety standards. Our Vietnam factory holds BSCI, ISO9001, Sedex, and Walmart FCCA/SCS compliance.",
   },
   {
+    id: 6,
     q: "How fast can we receive physical color samples and bulk production?",
     a: "Stock color sample kits ship within 3–5 business days. Custom color & logo approval samples take 7–10 days. Standard mass production runs 25–35 days after sample approval, shipped FOB Hai Phong or CIF worldwide.",
   },
   {
+    id: 7,
     q: "What retail and Amazon FBA packaging options do you provide?",
     a: "We supply turnkey retail-ready packaging including FSC-certified kraft 2-pack / 4-pack window sleeves, breathable mesh bags with custom header cards, PDQ retail counter displays, hang-tag singles, and Amazon FBA polybags with FNSKU & master carton barcoding.",
   },
   {
+    id: 8,
     q: "Can Chopkii develop an exclusive custom mold under an NDA?",
     a: "Absolutely. We sign strict mutual NDAs before reviewing your CAD drawings or sketches. Our tooling engineers handle 3D prototyping, steel multi-cavity mold fabrication, and dedicated storage of your exclusive molds at our Ninh Binh facility.",
   },
@@ -488,12 +491,12 @@ const FAQS = [
                 <div class={`faq-item${idx === 0 ? " is-open" : ""}`}>
                   <button type="button" class="faq-question" aria-expanded={idx === 0 ? "true" : "false"}>
                     <span class="faq-num">{String(idx + 1).padStart(2, "0")}</span>
-                    <span class="faq-q-text" data-i18n={`faq_q_${idx + 1}`}>{item.q}</span>
+                    <span class="faq-q-text" data-i18n={`faq_q_${item.id}`}>{item.q}</span>
                     <span class="faq-icon" aria-hidden="true">+</span>
                   </button>
                   <div class="faq-answer">
                     <div class="faq-answer__inner">
-                      <p data-i18n={`faq_a_${idx + 1}`}>{item.a}</p>
+                      <p data-i18n={`faq_a_${item.id}`}>{item.a}</p>
                     </div>
                   </div>
                 </div>
