@@ -358,7 +358,7 @@
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 1,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "Natural High-Bounce Rubber, 65mm (2.5\") Standard, Floats on Water, Launcher Compatible",
           "short_description": "Our flagship high-visibility outdoor fetch ball engineered with precision contoured X-rib grip grooves, ultra-high bounce natural rubber core, and standard 2.5-inch ball launcher compatibility.",
           "description": [
@@ -430,7 +430,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-pro-orange-navy_5s",
-                  "text": "Custom embossed brand logo inside the mold cavity, custom Pantone dual-color combinations, recyclable kraft retail display sleeves (1-pack, 2-pack, 4-pack), and master export cartons with barcode labeling. Samples ready in 7–10 days."
+                  "text": "Custom embossed brand logo inside the mold cavity, custom color dual-color combinations, recyclable kraft retail display sleeves (1-pack, 2-pack, 4-pack), and master export cartons with barcode labeling. Samples ready in 7–10 days."
                 }
               ]
             }
@@ -453,7 +453,7 @@
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 2,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "Natural Pet-Safe Rubber, Gentle on Teeth & Gums, 65mm (2.5\") Standard, Easy-Rinse Surface",
           "short_description": "Modern boutique-ready pastel colorway pairing powder sky blue with blush pink contoured X-rib bands. Built with our signature high-bounce rubber mold for DTC pet brands and specialty retailers.",
           "description": [
@@ -501,7 +501,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-pastel-sky-pink_3s",
-                  "text": "• Compound: Tooth-friendly Shore 55A natural rubber — zero abrasive tennis fuzz that wears down canine enamel. • Surface: Pebbled non-slip finish that rinses mud and saliva clean in seconds. • Compatibility: Precision-molded 65mm Medium size snaps smoothly into standard fetch launchers."
+                  "text": "• Compound: Tooth-friendly natural rubber — zero abrasive tennis fuzz that wears down canine enamel. • Surface: Pebbled non-slip finish that rinses mud and saliva clean in seconds. • Compatibility: Precision-molded 65mm Medium size snaps smoothly into standard fetch launchers."
                 }
               ]
             },
@@ -548,7 +548,7 @@
           "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 3,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "High-Rebound Rubber, All-Weather Mud Grip, Launcher Ready (65mm), Non-Abrasive",
           "short_description": "High-contrast volt lime and stealth charcoal fetch ball built for parks, trails, and multi-surface bounce. Engineered for rapid spotting in brush, gravel, and low light.",
           "description": [
@@ -643,7 +643,7 @@
           "category": "Water & Floating",
           "featured": true,
           "sort_order": 4,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "100% High-Buoyancy Float, Ultralight E-TPU / Rubber, Saltwater Safe, Quick-Dry",
           "short_description": "Ultra-buoyant lake, beach, and pool fetch ball that rides high on the waterline for effortless spotting. Engineered in lightweight closed-cell E-TPU & waterproof rubber.",
           "description": [
@@ -691,7 +691,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-hydro-aqua-coral_3s",
-                  "text": "• Zero Water Absorption: Sealed closed-cell structure never gets waterlogged or mildewed. • Featherlight Jaw Carry: Gentle on teeth while still delivering long-distance throw aerodynamics and launcher compatibility. • Salt & Chlorine Resistant: Holds vivid Pantone pigments after repeated ocean and pool use."
+                  "text": "• Zero Water Absorption: Sealed closed-cell structure never gets waterlogged or mildewed. • Featherlight Jaw Carry: Gentle on teeth while still delivering long-distance throw aerodynamics and launcher compatibility. • Salt & Chlorine Resistant: Holds vivid custom color pigments after repeated ocean and pool use."
                 }
               ]
             },
@@ -738,7 +738,7 @@
           "category": "Sound & Glow",
           "featured": true,
           "sort_order": 5,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "Canine High-Contrast Colors, Precision Air-Whistle Option, High Bounce, BPA-Free",
           "short_description": "Canine-optimized yellow & cobalt blue spectrum (the exact two hues dogs see sharpest!) paired with optional mid-air acoustic whistle vents that ignite chasing instinct.",
           "description": [
@@ -833,7 +833,7 @@
           "category": "Sound & Glow",
           "featured": true,
           "sort_order": 6,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
           "specs": "Photoluminescent Glow Rubber, 5-Min Rapid Charge, Battery-Free Safe, Launcher Fit",
           "short_description": "Battery-free photoluminescent dog ball that charges under sunlight or a flashlight in minutes for 30+ minutes of bright dusk and nighttime fetch.",
           "description": [
@@ -928,9 +928,9 @@
           "category": "Heavy Chewer",
           "featured": true,
           "sort_order": 7,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
-          "specs": "Extra-Thick Wall Shore 65A, Puncture-Resistant Rubber, Large Breed Ready, 65mm (2.5\") Standard",
-          "short_description": "Reinforced extra-thick natural rubber wall (Shore 65A) built specifically for power chewers and large breeds like German Shepherds, Pitbulls, and Huskies.",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
+          "specs": "Extra-Thick Heavy Wall, Puncture-Resistant Rubber, Large Breed Ready, 65mm (2.5\") Standard",
+          "short_description": "Reinforced extra-thick natural rubber wall  built specifically for power chewers and large breeds like German Shepherds, Pitbulls, and Huskies.",
           "description": [
             {
               "_type": "block",
@@ -952,7 +952,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-tough-crimson-black_1s",
-                  "text": "Standard hollow balls collapse quickly under powerful jaws. Our Heavy-Chewer Crimson & Obsidian edition steps up to a higher-durometer Shore 65A vulcanized natural rubber formulation with thickened rib walls that resist punctures while still preserving lively bounce."
+                  "text": "Standard hollow balls collapse quickly under powerful jaws. Our Heavy-Chewer Crimson & Obsidian edition steps up to a higher-compound vulcanized natural rubber formulation with thickened rib walls that resist punctures while still preserving lively bounce."
                 }
               ]
             },
@@ -1000,7 +1000,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-tough-crimson-black_5s",
-                  "text": "Every production batch undergoes durometer, tensile tear, and drop-rebound inspection at our Vietnam factory prior to shipment."
+                  "text": "Every production batch undergoes compound, tensile tear, and drop-rebound inspection at our Vietnam factory prior to shipment."
                 }
               ]
             }
@@ -1023,9 +1023,9 @@
           "category": "Ultra Rubber",
           "featured": false,
           "sort_order": 8,
-          "moq": "MOQ 1,000 PCS • Custom Pantone & Logo",
-          "specs": "Soft Shore 50A Rubber, Puppy & Small Breed Friendly, S/M Sizes (50–65mm), Non-Toxic",
-          "short_description": "Gentle-durometer Shore 50A pastel fetch ball crafted for puppies, seniors, and small-to-medium breeds. Pairs seamlessly with our Sky Blue & Pink boutique collection.",
+          "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
+          "specs": "Soft Rubber, Puppy & Small Breed Friendly, S/M Sizes (50–65mm), Non-Toxic",
+          "short_description": "Gentle-compound pastel fetch ball crafted for puppies, seniors, and small-to-medium breeds. Pairs seamlessly with our Sky Blue & Pink boutique collection.",
           "description": [
             {
               "_type": "block",
@@ -1047,7 +1047,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-pastel-lavender-mint_1s",
-                  "text": "Formulated with a slightly softer Shore 50A elastic natural rubber compound, the Lilac Lavender & Sage Mint ball cushions impact for teething puppies, small breeds, and indoor hardwood fetch while maintaining vibrant matte colorfastness."
+                  "text": "Formulated with a slightly softer elastic natural rubber compound, the Lilac Lavender & Sage Mint ball cushions impact for teething puppies, small breeds, and indoor hardwood fetch while maintaining vibrant matte colorfastness."
                 }
               ]
             },
@@ -1090,13 +1090,13 @@
         "slug": "4-color-retail-value-pack-custom-pantone-oem",
         "status": "published",
         "data": {
-          "title": "Chopkii 4-Color Retail Value Pack & Custom Pantone OEM Kit",
+          "title": "Chopkii 4-Color Retail Value Pack & Custom Colors OEM Kit",
           "category": "Multipacks & OEM",
           "featured": true,
           "sort_order": 9,
           "moq": "MOQ 500 Packs (2,000 Balls) • Full Retail Packaging",
-          "specs": "Mixed 4-Color Assortment, Custom Pantone Matching, FSC Kraft / Mesh Pack, FBA Ready",
-          "short_description": "Turnkey 2-pack and 4-pack retail assortment ready for Amazon FBA, pet supermarkets, and private-label launches. Mix any Pantone colorways, sizes, and branded packaging.",
+          "specs": "Mixed 4-Color Assortment, Custom Colors Matching, FSC Kraft / Mesh Pack, FBA Ready",
+          "short_description": "Turnkey 2-pack and 4-pack retail assortment ready for Amazon FBA, pet supermarkets, and private-label launches. Mix any custom colorways, sizes, and branded packaging.",
           "description": [
             {
               "_type": "block",
@@ -1118,7 +1118,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-multipack-4color-oem_1s",
-                  "text": "Boost average order value with curated 2-pack, 3-pack, or 4-pack assortments combining our top-performing colorways — or specify your own exclusive Pantone palette across the body and contoured X-rib grip."
+                  "text": "Boost average order value with curated 2-pack, 3-pack, or 4-pack assortments combining our top-performing colorways — or specify your own exclusive custom color palette across the body and contoured X-rib grip."
                 }
               ]
             },
@@ -1142,7 +1142,7 @@
                 {
                   "_type": "span",
                   "_key": "ball-multipack-4color-oem_3s",
-                  "text": "• Packaging Styles: Recyclable FSC kraft window sleeve, breathable mesh bag with custom header card, PDQ counter display trays, or FBA polybags with FNSKU stickers. • Mold Customization: Embossed/debossed brand logo in the X-rib center, custom durometer tuning (50A / 55A / 65A), and mixed size packs. • Lead Time: 7–10 days for custom color samples; 25–35 days for mass production."
+                  "text": "• Packaging Styles: Recyclable FSC kraft window sleeve, breathable mesh bag with custom header card, PDQ counter display trays, or FBA polybags with FNSKU stickers. • Mold Customization: Embossed/debossed brand logo in the X-rib center, custom compound tuning (50A / 55A / 65A), and mixed size packs. • Lead Time: 7–10 days for custom color samples; 25–35 days for mass production."
                 }
               ]
             },
@@ -1188,7 +1188,7 @@
         "status": "published",
         "data": {
           "title": "Natural Rubber vs. E-TPU Dog Balls: Choosing the Right Compound for Your Pet Brand",
-          "excerpt": "A technical B2B sourcing breakdown of bounce height, buoyancy, Shore A hardness, chew durability, and landed unit cost for high-performance dog fetch balls.",
+          "excerpt": "A technical B2B sourcing breakdown of bounce height, buoyancy, rubber compound, chew durability, and landed unit cost for high-performance dog fetch balls.",
           "content": [
             {
               "_type": "block",
@@ -1210,7 +1210,7 @@
                 {
                   "_type": "span",
                   "_key": "post1_1s",
-                  "text": "1. High-Bounce Natural Rubber (Shore 50A–65A)"
+                  "text": "1. High-Bounce Natural Rubber"
                 }
               ]
             },
@@ -1222,7 +1222,7 @@
                 {
                   "_type": "span",
                   "_key": "post1_2s",
-                  "text": "Natural rubber delivers the classic athletic snap, superior abrasion resistance on concrete and gravel, and rich matte dual-color molding. Tuning durometer from Shore 50A (puppy/soft fetch) up to 65A (heavy chewer) lets brands serve multiple breed sizes from a unified mold family."
+                  "text": "Natural rubber delivers the classic athletic snap, superior abrasion resistance on concrete and gravel, and rich matte dual-color molding. Tuning compound from (puppy/soft fetch) up to 65A (heavy chewer) lets brands serve multiple breed sizes from a unified mold family."
                 }
               ]
             },
@@ -1294,7 +1294,7 @@
         "slug": "custom-pantone-colorways-and-retail-packaging-for-dog-balls",
         "status": "published",
         "data": {
-          "title": "How Dual-Color Pantone Molding & Multipack Packaging Double Retail Sell-Through",
+          "title": "How Dual-Color custom color Molding & Multipack Packaging Double Retail Sell-Through",
           "excerpt": "Why two-tone contoured fetch balls outperform plain single-color toys on Amazon and retail shelves — plus MOQ and mold embossing specs from our Vietnam factory.",
           "content": [
             {
@@ -1353,7 +1353,7 @@
                 {
                   "_type": "span",
                   "_key": "post2_4s",
-                  "text": "At Chopkii Vietnam, buyers can pair custom Pantone body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."
+                  "text": "At Chopkii Vietnam, buyers can pair custom color body and X-rib colors with embossed brand logos and FSC-certified kraft 2-pack or 4-pack sleeves starting from just 1,000 PCS per colorway, with physical approval samples delivered in 7–10 days."
                 }
               ]
             }
@@ -1472,7 +1472,7 @@
                 {
                   "_type": "span",
                   "_key": "about_2s",
-                  "text": "From our 2,000 m² Ninh Binh facility with 50+ skilled manufacturing technicians and a 20-member OEM/sourcing team, we manage every stage from Pantone color compounding and precision dual-color molding to drop-bounce QC, custom retail packaging, and worldwide FOB/CIF export."
+                  "text": "From our 2,000 m² Ninh Binh facility with 50+ skilled manufacturing technicians and a 20-member OEM/sourcing team, we manage every stage from custom color compounding and precision dual-color molding to drop-bounce QC, custom retail packaging, and worldwide FOB/CIF export."
                 }
               ]
             }

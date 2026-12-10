@@ -86,7 +86,7 @@ function normalizeRawProduct(
     category: data.category || "Ultra Rubber",
     featured: Boolean(data.featured),
     sortOrder: typeof data.sort_order === "number" ? data.sort_order : 999,
-    moq: data.moq || "MOQ 1,000 PCS • Custom Pantone & Logo",
+    moq: data.moq || "MOQ 1,000 PCS • Custom Colors & Logo",
     specs,
     shortDescription: data.short_description || "",
     description: Array.isArray(data.description) ? (data.description as PortableTextBlock[]) : [],
