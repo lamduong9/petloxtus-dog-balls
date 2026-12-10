@@ -25,11 +25,14 @@ export interface CatalogProduct {
 
 export const CATEGORY_ORDER = [
   "Ultra Rubber",
+  "Multipacks & OEM",
+] as const;
+
+const CONSOLIDATED_TO_ULTRA = new Set([
   "Water & Floating",
   "Sound & Glow",
   "Heavy Chewer",
-  "Multipacks & OEM",
-] as const;
+]);
 
 // Legacy multi-category pet products from the old WordPress import — hidden so the
 // storefront remains 100% focused on Chopkii Dog Ball Toys even before clearing old D1 rows.
@@ -154,11 +157,14 @@ function normalizeRawProduct(
     .filter(Boolean)
     .slice(0, 4);
 
+  const rawCategory = data.category || "Ultra Rubber";
+  const category = CONSOLIDATED_TO_ULTRA.has(rawCategory) ? "Ultra Rubber" : rawCategory;
+
   return {
     id: data.id || slug,
     slug,
     title: data.title,
-    category: data.category || "Ultra Rubber",
+    category,
     featured: Boolean(data.featured),
     sortOrder: typeof data.sort_order === "number" ? data.sort_order : 999,
     moq: data.moq || "MOQ 1,000 PCS • Custom Colors & Logo",

@@ -172,18 +172,6 @@
           "label": "Ultra Rubber"
         },
         {
-          "slug": "water-floating",
-          "label": "Water & Floating"
-        },
-        {
-          "slug": "sound-glow",
-          "label": "Sound & Glow"
-        },
-        {
-          "slug": "heavy-chewer",
-          "label": "Heavy Chewer"
-        },
-        {
           "slug": "multipacks-oem",
           "label": "Multipacks & OEM"
         }
@@ -421,7 +409,7 @@
         "status": "published",
         "data": {
           "title": "Chopkii Hydro-Float E-TPU Dog Ball — Aqua Teal & Bright Coral",
-          "category": "Water & Floating",
+          "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 4,
           "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
@@ -433,7 +421,7 @@
         },
         "taxonomies": {
           "product_category": [
-            "water-floating"
+            "ultra-rubber"
           ]
         }
       },
@@ -443,7 +431,7 @@
         "status": "published",
         "data": {
           "title": "Chopkii Acoustic Whistler Ball — Sunburst Yellow & Cobalt Blue",
-          "category": "Sound & Glow",
+          "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 5,
           "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
@@ -455,7 +443,7 @@
         },
         "taxonomies": {
           "product_category": [
-            "sound-glow"
+            "ultra-rubber"
           ]
         }
       },
@@ -465,7 +453,7 @@
         "status": "published",
         "data": {
           "title": "Chopkii Max-Glow Night Fetch Ball — Luminescent Mint & Slate",
-          "category": "Sound & Glow",
+          "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 6,
           "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
@@ -477,7 +465,7 @@
         },
         "taxonomies": {
           "product_category": [
-            "sound-glow"
+            "ultra-rubber"
           ]
         }
       },
@@ -487,7 +475,7 @@
         "status": "published",
         "data": {
           "title": "Chopkii Heavy-Chewer Tough Ball — Crimson Red & Obsidian Black",
-          "category": "Heavy Chewer",
+          "category": "Ultra Rubber",
           "featured": true,
           "sort_order": 7,
           "moq": "MOQ 1,000 PCS • Custom Colors & Logo",
@@ -499,7 +487,7 @@
         },
         "taxonomies": {
           "product_category": [
-            "heavy-chewer"
+            "ultra-rubber"
           ]
         }
       },
