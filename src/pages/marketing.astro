@@ -568,6 +568,7 @@ const COLORWAYS = [
             statusEl.className = "mkt-form-status";
 
             const payload = {
+              event: "marketing_landing_page",
               source: "marketing_landing_page",
               brand: "Chopkii® (DeLam International Co., Ltd.)",
               domain: "chopkii.com",
@@ -581,7 +582,7 @@ const COLORWAYS = [
               country: String(fd.get("country") || "").trim(),
               product: `Chopkii 65mm (85g) Dog Ball — ${String(fd.get("packFormat") || "2-Pack")}`,
               volume: String(fd.get("volume") || ""),
-              message: String(fd.get("notes") || "").trim(),
+              notes: String(fd.get("notes") || "").trim(),
             };
 
             try {

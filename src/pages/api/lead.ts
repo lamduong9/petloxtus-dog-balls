@@ -8,6 +8,8 @@ const DEFAULT_LARK_API_BASE = "https://open.larksuite.com/open-apis";
 
 interface LeadPayload {
   event?: string;
+  source?: string;
+  name?: string;
   company?: string;
   email?: string;
   phone?: string;
@@ -15,6 +17,7 @@ interface LeadPayload {
   product?: string;
   volume?: string;
   notes?: string;
+  message?: string;
   pageUrl?: string;
   language?: string;
   timezone?: string;
@@ -216,7 +219,13 @@ function buildSmartLarkFields(
   const result: Record<string, unknown> = {};
   const tsMs = Date.parse(lead.timestamp) || Date.now();
   const eventLabel =
-    lead.event === "quote_request" ? "Yêu cầu báo giá (Quote)" : "Đăng ký vào Web (Lead Gate)";
+    lead.event === "facebook_lead_ad"
+      ? "Facebook Lead Ads"
+      : lead.event === "marketing_landing_page"
+        ? "Trang Marketing / Ads (Mẫu 48h)"
+        : lead.event === "quote_request"
+          ? "Yêu cầu báo giá (Quote)"
+          : "Đăng ký vào Web (Lead Gate)";
 
   const valueByCol: Record<string, { value: string; isDate?: boolean; isUrl?: boolean }> = {
     "Tên công ty / Khách hàng": { value: lead.company },
@@ -408,14 +417,19 @@ export const POST: APIRoute = async ({ request }) => {
   try {
     const raw = (await request.json().catch(() => ({}))) as LeadPayload;
 
-    const company = normalizeStr(raw.company, 200);
+    const rawName = normalizeStr(raw.name, 120);
+    const rawCompany = normalizeStr(raw.company, 200);
+    const company =
+      rawCompany && rawName && !rawCompany.toLowerCase().includes(rawName.toLowerCase())
+        ? `${rawName} — ${rawCompany}`.slice(0, 200)
+        : rawCompany || rawName;
     const email = normalizeStr(raw.email, 200);
     const phone = normalizeStr(raw.phone, 80);
     const country = normalizeStr(raw.country, 120);
     const product = normalizeStr(raw.product, 240);
     const volume = normalizeStr(raw.volume, 160);
-    const notes = normalizeStr(raw.notes, 2000);
-    const event = normalizeStr(raw.event, 60) || "lead_gate_unlock";
+    const notes = normalizeStr(raw.notes || raw.message, 2000);
+    const event = normalizeStr(raw.event || raw.source, 60) || "lead_gate_unlock";
     const pageUrl = normalizeStr(raw.pageUrl, 400) || "https://chopkii.com/";
     const language = normalizeStr(raw.language, 16) || "en";
     const timezone = normalizeStr(raw.timezone, 80) || "UTC";
