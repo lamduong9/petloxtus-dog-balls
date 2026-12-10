@@ -29,9 +29,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
       <section class="products-hero">
         <div class="container products-hero__inner">
           <div>
-            <span class="eyebrow">Vietnam Dog Ball Toys Factory Catalog</span>
-            <h1>{products.length} High-Bounce 65mm Dog Fetch Balls</h1>
-            <p>
+            <span class="eyebrow" data-i18n="cat_hero_eyebrow">Vietnam Dog Ball Toys Factory Catalog</span>
+            <h1 data-i18n="cat_hero_title">9 High-Bounce 65mm Dog Fetch Balls</h1>
+            <p data-i18n="cat_hero_desc">
               Filter by performance line or search by color, compound, or feature. Precision-molded in the universal 65mm (2.5") launcher-fit standard with custom dual-color OEM molding.
             </p>
           </div>
@@ -57,7 +57,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                 class={`filter-pill js-cat-filter ${initialCategory === "all" ? "is-active" : ""}`}
                 data-category="all"
               >
-                All Dog Balls ({products.length})
+                <span data-i18n="filter_all">All Dog Balls</span> ({products.length})
               </button>
               {categoryCounts.map((c) => (
                 <button
@@ -65,7 +65,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                   class={`filter-pill js-cat-filter ${initialCategory === c.name ? "is-active" : ""}`}
                   data-category={c.name}
                 >
-                  {c.name} ({c.count})
+                  <span data-i18n-cat={c.name}>{c.name}</span> ({c.count})
                 </button>
               ))}
             </div>
@@ -74,6 +74,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
               <input
                 type="search"
                 id="catalog-search"
+                data-i18n-placeholder="ph_catalog_search"
                 placeholder="Search colorway, float, glow, heavy chewer..."
                 aria-label="Search Dog Ball Models"
               />
@@ -91,12 +92,12 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           </div>
 
           <div id="catalog-empty" class="empty-catalog" style="display:none;">
-            <h3>No matching dog ball models</h3>
-            <p style="color:var(--ink-700); margin:10px 0 20px;">
+            <h3 data-i18n="cat_empty_title">No matching dog ball models</h3>
+            <p style="color:var(--ink-700); margin:10px 0 20px;" data-i18n="cat_empty_desc">
               Try clearing your filter or request a custom OEM mold directly from our factory.
             </p>
-            <button type="button" id="reset-catalog-filters" class="btn btn--dark">
-              Show All {products.length} Models
+            <button type="button" id="reset-catalog-filters" class="btn btn--dark" data-i18n="cat_empty_btn">
+              Show All 9 Models
             </button>
           </div>
         </div>
@@ -106,7 +107,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     <SiteFooter mobileLeftHref="/" mobileLeftLabelKey="nav_home" mobileLeftLabel="Home" />
     <QuoteModal />
 
-    <script src="/i18n.js?v=20261209c" is:inline></script>
+    <script src="/i18n.js?v=20261209d" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
     <script is:inline>
       (function () {
@@ -124,7 +125,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
 
           cards.forEach((card) => {
             const cat = card.getAttribute("data-category") || "";
-            const text = card.getAttribute("data-search") || "";
+            const text = (card.getAttribute("data-search") || "") + " " + (card.textContent || "").toLowerCase();
             const matchCat = activeFilter === "all" || cat.toLowerCase() === activeFilter.toLowerCase();
             const matchSearch = !q || text.includes(q);
             const show = matchCat && matchSearch;
@@ -133,8 +134,12 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           });
 
           if (countEl) {
-            countEl.textContent = `Showing ${visible} of ${cards.length} dog ball models` +
-              (activeFilter !== "all" ? ` in ${activeFilter}` : "");
+            const i18n = window.ChopkiiI18n;
+            const tpl = i18n && i18n.t ? i18n.t("cat_showing_tpl", "Showing {v} of {t} dog ball models") : "Showing {v} of {t} dog ball models";
+            const catLabel = activeFilter !== "all" && i18n && i18n.cat ? i18n.cat(activeFilter) : activeFilter;
+            const inWord = i18n && i18n.t ? i18n.t("cat_showing_in", "in") : "in";
+            countEl.textContent = tpl.replace("{v}", String(visible)).replace("{t}", String(cards.length)) +
+              (activeFilter !== "all" ? ` ${inWord} ${catLabel}` : "");
           }
           if (emptyEl) emptyEl.style.display = visible === 0 ? "block" : "none";
         }
@@ -160,6 +165,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           });
         }
 
+        window.addEventListener("chopkii:langchange", applyFilters);
         applyFilters();
       })();
     </script>

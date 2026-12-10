@@ -46,13 +46,13 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     <main class="detail-wrap">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="/">Home</a>
+          <a href="/" data-i18n="nav_home">Home</a>
           <span>/</span>
-          <a href="/products">Dog Balls</a>
+          <a href="/products" data-i18n="nav_products">Dog Balls</a>
           <span>/</span>
-          <a href={`/products?category=${encodeURIComponent(product.category)}`}>{product.category}</a>
+          <a href={`/products?category=${encodeURIComponent(product.category)}`} data-i18n-cat={product.category}>{product.category}</a>
           <span>/</span>
-          <span>{product.title}</span>
+          <span data-i18n-prod-title={product.slug}>{product.title}</span>
         </nav>
 
         <ProductShowcaseCard product={product} mode="detail" />
@@ -67,10 +67,10 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           <section style="margin-top: 76px; padding-top: 56px; border-top: 1px solid var(--border-subtle);">
             <div style="display:flex; justify-content:space-between; align-items:flex-end; gap:16px; flex-wrap:wrap; margin-bottom:28px;">
               <div>
-                <span class="eyebrow">More Colorways &amp; Performance Lines</span>
-                <h2 class="section-title" style="margin:0;">Other Dog Ball Models</h2>
+                <span class="eyebrow" data-i18n="rel_eyebrow">More Colorways &amp; Performance Lines</span>
+                <h2 class="section-title" style="margin:0;" data-i18n="rel_title">Other Dog Ball Models</h2>
               </div>
-              <a href="/products" class="btn btn--outline btn--sm">View All {allProducts.length} Models →</a>
+              <a href="/products" class="btn btn--outline btn--sm" data-i18n="rel_view_all">View All {allProducts.length} Models →</a>
             </div>
 
             <div class="catalog-grid">
@@ -78,26 +78,27 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                 <article class="product-card">
                   <a href={`/products/${rel.slug}`} class="product-card__media">
                     <img src={rel.primaryImage} alt={rel.title} />
-                    <span class="product-card__badge">{rel.category}</span>
+                    <span class="product-card__badge" data-i18n-cat={rel.category}>{rel.category}</span>
                   </a>
                   <div class="product-card__body">
                     <div class="ball-swatch-row">
                       <span class="ball-swatch-pair">
                         <span class="ball-swatch-dot" style={`background:${rel.swatches[0]};`}></span>
                         <span class="ball-swatch-dot" style={`background:${rel.swatches[1]};`}></span>
-                        <span>Dual-Tone Mold</span>
+                        <span data-i18n="dual_tone_mold">Dual-Tone Mold</span>
                       </span>
                     </div>
-                    <h3><a href={`/products/${rel.slug}`}>{rel.title}</a></h3>
-                    <p class="product-card__desc">{rel.shortDescription}</p>
+                    <h3><a href={`/products/${rel.slug}`} data-i18n-prod-title={rel.slug}>{rel.title}</a></h3>
+                    <p class="product-card__desc" data-i18n-prod-desc={rel.slug}>{rel.shortDescription}</p>
                     <div class="product-card__footer">
-                      <span class="moq-label">{rel.moq}</span>
+                      <span class="moq-label" data-i18n-prod-moq={rel.slug}>{rel.moq}</span>
                       <div class="product-card__actions">
-                        <a href={`/products/${rel.slug}`} class="btn btn--outline btn--xs">Specs</a>
+                        <a href={`/products/${rel.slug}`} class="btn btn--outline btn--xs" data-i18n="btn_specs_xs">Specs</a>
                         <button
                           type="button"
                           class="btn btn--brand btn--xs js-open-quote"
                           data-product={rel.title}
+                          data-i18n="btn_quote_xs"
                         >
                           Quote
                         </button>
@@ -120,7 +121,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     />
     <QuoteModal defaultProduct={product.title} />
 
-    <script src="/i18n.js?v=20261209c" is:inline></script>
+    <script src="/i18n.js?v=20261209d" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
   </body>
 </html>

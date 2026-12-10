@@ -23,9 +23,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
       <section class="products-hero">
         <div class="container products-hero__inner">
           <div>
-            <span class="eyebrow">OEM / ODM Dog Ball Manufacturing</span>
-            <h1>Custom OEM Molds &amp; Retail-Ready Packs</h1>
-            <p>
+            <span class="eyebrow" data-i18n="srv_hero_eyebrow">OEM / ODM Dog Ball Manufacturing</span>
+            <h1 data-i18n="srv_hero_title">Custom OEM Molds &amp; Retail-Ready Packs</h1>
+            <p data-i18n="srv_hero_desc">
               Launch your own Chuckit!-caliber private-label dog fetch ball line direct from Vietnam — with 1,000 PCS MOQ, custom dual-color rubber &amp; E-TPU compounding, embossed logos, and signed NDA protection.
             </p>
             <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
@@ -33,10 +33,11 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                 type="button"
                 class="btn btn--brand js-open-quote"
                 data-product="Chopkii 4-Color Retail Value Pack & Custom OEM Kit"
+                data-i18n="srv_cta_1"
               >
                 Request Custom OEM Quote &amp; Samples
               </button>
-              <a href="/products" class="btn btn--outline-light">
+              <a href="/products" class="btn btn--outline-light" data-i18n="srv_cta_2">
                 Browse 9 Ready Ball Models
               </a>
             </div>
@@ -53,9 +54,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                 alt="Chopkii 65mm dog fetch balls with color swatches, kraft retail display boxes, and caliper"
               />
               <div class="story-photo-card__content">
-                <span>Custom Colorways &amp; Retail Packs</span>
-                <h3>Dual-Color Molding &amp; Caliper-Verified QC</h3>
-                <p>
+                <span data-i18n="srv_story_1_tag">Custom Colorways &amp; Retail Packs</span>
+                <h3 data-i18n="srv_story_1_title">Dual-Color Molding &amp; Caliper-Verified QC</h3>
+                <p data-i18n="srv_story_1_desc">
                   Choose custom colors for the textured outer shell and contoured X-rib grip, add embossed branding, and ship in FSC kraft 2-pack/4-pack retail sleeves or Amazon FBA cartons.
                 </p>
               </div>
@@ -67,9 +68,9 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
                 alt="Labrador swimming after floating Chopkii aqua and coral dog fetch ball"
               />
               <div class="story-photo-card__content">
-                <span>Polymer Compound Engineering</span>
-                <h3>Natural Rubber, Hydro-Float E-TPU &amp; Max-Glow</h3>
-                <p>
+                <span data-i18n="srv_story_2_tag">Polymer Compound Engineering</span>
+                <h3 data-i18n="srv_story_2_title">Natural Rubber, Hydro-Float E-TPU &amp; Max-Glow</h3>
+                <p data-i18n="srv_story_2_desc">
                   Choose from high-bounce natural rubber, buoyant closed-cell E-TPU, acoustic whistle channels, and battery-free night luminescence.
                 </p>
               </div>
@@ -79,33 +80,33 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
           <div class="services-grid">
             <article class="service-card">
               <div class="service-card__icon">01</div>
-              <h3>Dual-Color Rubber Molding</h3>
-              <p>Exact color matching for both main sphere and X-rib channel using non-toxic, fade-resistant pigments starting at 1,000 PCS per colorway.</p>
+              <h3 data-i18n="srv_card_1_title">Dual-Color Rubber Molding</h3>
+              <p data-i18n="srv_card_1_desc">Exact color matching for both main sphere and X-rib channel using non-toxic, fade-resistant pigments starting at 1,000 PCS per colorway.</p>
             </article>
             <article class="service-card">
               <div class="service-card__icon">02</div>
-              <h3>Embossed Brand Logo Tooling</h3>
-              <p>Integrate your permanent brand logo or paw emblem inside our mold cavity — zero ink rubbing off during outdoor chewing and washing.</p>
+              <h3 data-i18n="srv_card_2_title">Embossed Brand Logo Tooling</h3>
+              <p data-i18n="srv_card_2_desc">Integrate your permanent brand logo or paw emblem inside our mold cavity — zero ink rubbing off during outdoor chewing and washing.</p>
             </article>
             <article class="service-card">
               <div class="service-card__icon">03</div>
-              <h3>65mm (2.5") Launcher-Fit Precision</h3>
-              <p>Tight ±0.5mm tolerances on our standard 65mm (2.5") production mold ensure smooth fit with universal hands-free ball launchers worldwide.</p>
+              <h3 data-i18n="srv_card_3_title">65mm (2.5") Launcher-Fit Precision</h3>
+              <p data-i18n="srv_card_3_desc">Tight ±0.5mm tolerances on our standard 65mm (2.5") production mold ensure smooth fit with universal hands-free ball launchers worldwide.</p>
             </article>
             <article class="service-card">
               <div class="service-card__icon">04</div>
-              <h3>Retail Multipacks &amp; FBA Prep</h3>
-              <p>FSC kraft window boxes, breathable mesh header bags, PDQ counter displays, FNSKU labels, and master export cartons ready for warehouse receiving.</p>
+              <h3 data-i18n="srv_card_4_title">Retail Multipacks &amp; FBA Prep</h3>
+              <p data-i18n="srv_card_4_desc">FSC kraft window boxes, breathable mesh header bags, PDQ counter displays, FNSKU labels, and master export cartons ready for warehouse receiving.</p>
             </article>
             <article class="service-card">
               <div class="service-card__icon">05</div>
-              <h3>Lab Testing &amp; Compliance</h3>
-              <p>Full material traceability and batch testing support for EN71, ASTM F963, CPSIA, and REACH chemical &amp; physical toy safety standards.</p>
+              <h3 data-i18n="srv_card_5_title">Lab Testing &amp; Compliance</h3>
+              <p data-i18n="srv_card_5_desc">Full material traceability and batch testing support for EN71, ASTM F963, CPSIA, and REACH chemical &amp; physical toy safety standards.</p>
             </article>
             <article class="service-card">
               <div class="service-card__icon">06</div>
-              <h3>Exclusive Custom Molds &amp; NDA</h3>
-              <p>Dedicated steel mold fabrication for proprietary dog ball shapes, airflow vents, or treat cavities under strict legal NDA confidentiality.</p>
+              <h3 data-i18n="srv_card_6_title">Exclusive Custom Molds &amp; NDA</h3>
+              <p data-i18n="srv_card_6_desc">Dedicated steel mold fabrication for proprietary dog ball shapes, airflow vents, or treat cavities under strict legal NDA confidentiality.</p>
             </article>
           </div>
         </div>
@@ -115,7 +116,7 @@ const webhookUrl = resolveWebhookUrl(Astro.locals);
     <SiteFooter mobileLeftHref="/products" mobileLeftLabelKey="nav_products" mobileLeftLabel="Dog Balls" />
     <QuoteModal defaultProduct="Chopkii 4-Color Retail Value Pack & Custom OEM Kit" />
 
-    <script src="/i18n.js?v=20261209c" is:inline></script>
+    <script src="/i18n.js?v=20261209d" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
   </body>
 </html>

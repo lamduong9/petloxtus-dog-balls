@@ -54,18 +54,18 @@ const isDetail = mode === "detail";
 
   <div class="showcase-row__info-col">
     {isDetail ? (
-      <h1 class="showcase-title">{product.title}</h1>
+      <h1 class="showcase-title" data-i18n-prod-title={product.slug}>{product.title}</h1>
     ) : (
       <h3 class="showcase-title">
-        <a href={`/products/${product.slug}`}>{product.title}</a>
+        <a href={`/products/${product.slug}`} data-i18n-prod-title={product.slug}>{product.title}</a>
       </h3>
     )}
 
-    <p class="showcase-desc">{product.shortDescription}</p>
+    <p class="showcase-desc" data-i18n-prod-desc={product.slug}>{product.shortDescription}</p>
 
     <div class="showcase-tags">
-      {product.specs.map((tag) => (
-        <span class="showcase-tag">{tag}</span>
+      {product.specs.map((tag, idx) => (
+        <span class="showcase-tag" data-i18n-prod-spec={`${product.slug}:${idx}`}>{tag}</span>
       ))}
     </div>
 
@@ -85,7 +85,7 @@ const isDetail = mode === "detail";
           <span class="showcase-check" aria-hidden="true">✓</span>
           <span>
             <strong data-i18n="std_moq_lbl">MOQ Policy:</strong>{" "}
-            <span>{product.moq} • 65mm (2.5") Standard</span>
+            <span data-i18n-prod-moq={product.slug}>{product.moq} • 65mm (2.5") Standard</span>
           </span>
         </li>
         <li>

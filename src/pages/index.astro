@@ -71,7 +71,7 @@ const FAQS = [
               <span class="eyebrow" data-i18n="hero_eyebrow">
                 Vietnam B2B Dog Ball Toys Factory • Direct OEM / ODM
               </span>
-              <h1 class="hero-title" data-i18n="hero_title">
+              <h1 class="hero-title" data-i18n-html="hero_title">
                 Engineered For <em>High-Bounce</em> Outdoor Fetch.
               </h1>
               <p class="hero-desc" data-i18n="hero_desc">
@@ -109,15 +109,15 @@ const FAQS = [
                 <div class="hero-telemetry">
                   <div>
                     <strong>65mm (2.5")</strong>
-                    <span>Standard Launcher Fit</span>
+                    <span data-i18n="hero_stat_1">Standard Launcher Fit</span>
                   </div>
                   <div>
-                    <strong>1,000 PCS</strong>
-                    <span>Low OEM MOQ</span>
+                    <strong data-i18n="hero_stat_2_val">1,000 PCS</strong>
+                    <span data-i18n="hero_stat_2">Low OEM MOQ</span>
                   </div>
                   <div>
-                    <strong>7–10 Days</strong>
-                    <span>Custom Samples</span>
+                    <strong data-i18n="hero_stat_3_val">7–10 Days</strong>
+                    <span data-i18n="hero_stat_3">Custom Samples</span>
                   </div>
                 </div>
               </div>
@@ -128,12 +128,12 @@ const FAQS = [
         <!-- 2. QUICK COLORWAY STRIP -->
         <section class="colorway-strip-band" aria-label="Available Colorways">
           <div class="container colorway-strip">
-            <span class="colorway-strip__label">Ready Mold Colorways &amp; OEM Options:</span>
+            <span class="colorway-strip__label" data-i18n="colorway_label">Ready Mold Colorways &amp; OEM Options:</span>
             <div class="colorway-strip__items">
               {quickColorways.map((ball) => (
                 <a href={`/products/${ball.slug}`} class="colorway-pill">
                   <img src={ball.primaryImage} alt={ball.title} />
-                  <span>{ball.title.split("—")[1]?.trim() || ball.title}</span>
+                  <span data-i18n-prod-pill={ball.slug}>{ball.title.split("—")[1]?.trim() || ball.title}</span>
                 </a>
               ))}
             </div>
@@ -144,11 +144,11 @@ const FAQS = [
         <section class="trust-bar">
           <div class="container">
             <div class="trust-bar__grid">
-              <div class="trust-item"><strong>100%</strong><span>Pet-Safe BPA-Free Rubber &amp; E-TPU</span></div>
-              <div class="trust-item"><strong>65mm (2.5")</strong><span>Universal Launcher Standard</span></div>
-              <div class="trust-item"><strong>±0.5mm</strong><span>Universal Launcher Fit Precision</span></div>
-              <div class="trust-item"><strong>EN71 / ASTM</strong><span>US, EU, UK &amp; AU Lab Ready</span></div>
-              <div class="trust-item"><strong>FOB / CIF</strong><span>Direct Vietnam Tariff Advantage</span></div>
+              <div class="trust-item"><strong>100%</strong><span data-i18n="trust_1">Pet-Safe BPA-Free Rubber &amp; E-TPU</span></div>
+              <div class="trust-item"><strong>65mm (2.5")</strong><span data-i18n="trust_2">Universal Launcher Standard</span></div>
+              <div class="trust-item"><strong>±0.5mm</strong><span data-i18n="trust_3">Universal Launcher Fit Precision</span></div>
+              <div class="trust-item"><strong>EN71 / ASTM</strong><span data-i18n="trust_4">US, EU, UK &amp; AU Lab Ready</span></div>
+              <div class="trust-item"><strong>FOB / CIF</strong><span data-i18n="trust_5">Direct Vietnam Tariff Advantage</span></div>
             </div>
           </div>
         </section>
@@ -168,11 +168,11 @@ const FAQS = [
 
             <div class="filter-bar" role="tablist" aria-label="Filter Dog Balls by Line" style="justify-content: center; margin-top: 28px;">
               <button type="button" class="filter-pill is-active js-home-filter" data-category="all">
-                All Dog Balls ({products.length})
+                <span data-i18n="filter_all">All Dog Balls</span> ({products.length})
               </button>
               {categoryCounts.map((c) => (
                 <button type="button" class="filter-pill js-home-filter" data-category={c.name}>
-                  {c.name} ({c.count})
+                  <span data-i18n-cat={c.name}>{c.name}</span> ({c.count})
                 </button>
               ))}
             </div>
@@ -184,7 +184,7 @@ const FAQS = [
             </div>
 
             <div class="text-center" style="margin-top: 38px;">
-              <a href="/products" class="btn btn--dark">
+              <a href="/products" class="btn btn--dark" data-i18n="catalog_cta_all">
                 Open Full Catalog &amp; Search Specs →
               </a>
             </div>
@@ -202,30 +202,30 @@ const FAQS = [
                     alt="Chocolate Labrador splashing into lake chasing floating Chopkii aqua and coral dog fetch ball"
                   />
                 </div>
-                <span class="origin-visual__caption">
+                <span class="origin-visual__caption" data-i18n="why_caption">
                   Hydro-Float &amp; High-Bounce Testing • Built for Land &amp; Water
                 </span>
               </div>
               <div>
-                <span class="eyebrow">Engineered Like the #1 Outdoor Fetch Brands</span>
-                <h2 class="section-title">
+                <span class="eyebrow" data-i18n="why_eyebrow">Engineered Like the #1 Outdoor Fetch Brands</span>
+                <h2 class="section-title" data-i18n="why_title">
                   High Bounce. High Buoyancy. Zero Abrasive Felt.
                 </h2>
-                <p class="section-subtitle">
+                <p class="section-subtitle" data-i18n="why_sub">
                   Consumers are rapidly replacing cheap fuzzy tennis balls with durable dual-tone rubber and E-TPU fetch balls. Chopkii gives your brand proven Chuckit!-level bounce, floating performance, and tooth-safe durability at direct Vietnam factory margins.
                 </p>
                 <div class="origin-metrics">
                   <div class="metric-box">
                     <strong>40%+</strong>
-                    <span>Higher Rebound</span>
+                    <span data-i18n="why_metric_1">Higher Rebound</span>
                   </div>
                   <div class="metric-box">
                     <strong>100%</strong>
-                    <span>Water-Safe Rinse</span>
+                    <span data-i18n="why_metric_2">Water-Safe Rinse</span>
                   </div>
                   <div class="metric-box">
                     <strong>0%</strong>
-                    <span>Tooth-Wearing Fuzz</span>
+                    <span data-i18n="why_metric_3">Tooth-Wearing Fuzz</span>
                   </div>
                 </div>
               </div>
@@ -234,23 +234,23 @@ const FAQS = [
             <div class="perf-grid">
               <div class="perf-card">
                 <div class="perf-card__num">01</div>
-                <h3>Ultra-High Bounce</h3>
-                <p>Vulcanized high-elasticity natural rubber shell rebounds higher on grass, sand, and turf to trigger nonstop fetch drive.</p>
+                <h3 data-i18n="perf_1_title">Ultra-High Bounce</h3>
+                <p data-i18n="perf_1_desc">Vulcanized high-elasticity natural rubber shell rebounds higher on grass, sand, and turf to trigger nonstop fetch drive.</p>
               </div>
               <div class="perf-card">
                 <div class="perf-card__num">02</div>
-                <h3>High-Water Float</h3>
-                <p>Precision hollow-core rubber &amp; closed-cell E-TPU options sit high above ripples for instant lake, beach, and pool spotting.</p>
+                <h3 data-i18n="perf_2_title">High-Water Float</h3>
+                <p data-i18n="perf_2_desc">Precision hollow-core rubber &amp; closed-cell E-TPU options sit high above ripples for instant lake, beach, and pool spotting.</p>
               </div>
               <div class="perf-card">
                 <div class="perf-card__num">03</div>
-                <h3>Sculpted X-Rib Grip</h3>
-                <p>Micro-pebbled surface plus deep contoured X-rib channels give dogs secure jaw hold and let owners pick up wet balls cleanly.</p>
+                <h3 data-i18n="perf_3_title">Sculpted X-Rib Grip</h3>
+                <p data-i18n="perf_3_desc">Micro-pebbled surface plus deep contoured X-rib channels give dogs secure jaw hold and let owners pick up wet balls cleanly.</p>
               </div>
               <div class="perf-card">
                 <div class="perf-card__num">04</div>
-                <h3>Universal Launcher Fit</h3>
-                <p>Tight ±0.5mm mold tolerances ensure our 65mm (2.5") Medium balls fit standard hands-free ball throwers seamlessly.</p>
+                <h3 data-i18n="perf_4_title">Universal Launcher Fit</h3>
+                <p data-i18n="perf_4_desc">Tight ±0.5mm mold tolerances ensure our 65mm (2.5") Medium balls fit standard hands-free ball throwers seamlessly.</p>
               </div>
             </div>
           </div>
@@ -260,11 +260,11 @@ const FAQS = [
         <section id="sizes" class="section section--cream">
           <div class="container">
             <div class="text-center">
-              <span class="eyebrow">Standard 65mm Tooling &amp; Compound Guide</span>
-              <h2 class="section-title">
+              <span class="eyebrow" data-i18n="sizes_eyebrow">Standard 65mm Tooling &amp; Compound Guide</span>
+              <h2 class="section-title" data-i18n="sizes_title">
                 Precision 65mm (2.5") Standard • 4 Performance Compounds
               </h2>
-              <p class="section-subtitle">
+              <p class="section-subtitle" data-i18n="sizes_sub">
                 Engineered exclusively around the #1 bestselling 65mm (2.5-inch) universal ball-launcher diameter (±0.5mm tolerance). Choose from 4 pet-safe rubber and E-TPU formulations tailored to your target dogs.
               </p>
             </div>
@@ -273,46 +273,46 @@ const FAQS = [
               <table class="size-table">
                 <thead>
                   <tr>
-                    <th>Line</th>
-                    <th>Diameter</th>
-                    <th>Polymer Compound</th>
-                    <th>Avg. Weight</th>
-                    <th>Launcher Fit</th>
-                    <th>MOQ / Colorway</th>
+                    <th data-i18n="tbl_line">Line</th>
+                    <th data-i18n="tbl_diameter">Diameter</th>
+                    <th data-i18n="tbl_compound">Polymer Compound</th>
+                    <th data-i18n="tbl_weight">Avg. Weight</th>
+                    <th data-i18n="tbl_launcher">Launcher Fit</th>
+                    <th data-i18n="tbl_moq">MOQ / Colorway</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td><span class="size-badge">Soft</span></td>
+                    <td><span class="size-badge" data-i18n="line_soft">Soft</span></td>
                     <td><strong>65 mm (2.5")</strong></td>
-                    <td>Soft-Bounce Natural Rubber</td>
+                    <td data-i18n="comp_soft">Soft-Bounce Natural Rubber</td>
                     <td>82g</td>
-                    <td><span class="launcher-tag">✓ Universal 2.5" Fit</span></td>
-                    <td>1,000 PCS</td>
+                    <td><span class="launcher-tag" data-i18n="launcher_fit_tag">✓ Universal 2.5" Fit</span></td>
+                    <td data-i18n="moq_1000">1,000 PCS</td>
                   </tr>
                   <tr class="is-popular">
-                    <td><span class="size-badge size-badge--hot">Pro ★</span></td>
+                    <td><span class="size-badge size-badge--hot" data-i18n="line_pro">Pro ★</span></td>
                     <td><strong>65 mm (2.5")</strong></td>
-                    <td>Pro Ultra-Bounce Natural Rubber</td>
+                    <td data-i18n="comp_pro">Pro Ultra-Bounce Natural Rubber</td>
                     <td>88g</td>
-                    <td><span class="launcher-tag">✓ Universal 2.5" Fit</span></td>
-                    <td>1,000 PCS</td>
+                    <td><span class="launcher-tag" data-i18n="launcher_fit_tag">✓ Universal 2.5" Fit</span></td>
+                    <td data-i18n="moq_1000">1,000 PCS</td>
                   </tr>
                   <tr>
                     <td><span class="size-badge">E-TPU</span></td>
                     <td><strong>65 mm (2.5")</strong></td>
-                    <td>Hydro-Float Closed-Cell E-TPU (High Buoyancy)</td>
+                    <td data-i18n="comp_etpu">Hydro-Float Closed-Cell E-TPU (High Buoyancy)</td>
                     <td>58g</td>
-                    <td><span class="launcher-tag">✓ Universal 2.5" Fit</span></td>
-                    <td>1,000 PCS</td>
+                    <td><span class="launcher-tag" data-i18n="launcher_fit_tag">✓ Universal 2.5" Fit</span></td>
+                    <td data-i18n="moq_1000">1,000 PCS</td>
                   </tr>
                   <tr>
-                    <td><span class="size-badge">Tough</span></td>
+                    <td><span class="size-badge" data-i18n="line_tough">Tough</span></td>
                     <td><strong>65 mm (2.5")</strong></td>
-                    <td>Heavy-Chewer / Max-Glow Reinforced Rubber</td>
+                    <td data-i18n="comp_tough">Heavy-Chewer / Max-Glow Reinforced Rubber</td>
                     <td>105g</td>
-                    <td><span class="launcher-tag">✓ Universal 2.5" Fit</span></td>
-                    <td>1,000 PCS</td>
+                    <td><span class="launcher-tag" data-i18n="launcher_fit_tag">✓ Universal 2.5" Fit</span></td>
+                    <td data-i18n="moq_1000">1,000 PCS</td>
                   </tr>
                 </tbody>
               </table>
@@ -325,33 +325,33 @@ const FAQS = [
           <div class="container">
             <div class="origin-split">
               <div>
-                <span class="eyebrow">Turnkey Private Label &amp; OEM Manufacturing</span>
-                <h2 class="section-title">
+                <span class="eyebrow" data-i18n="oem_eyebrow">Turnkey Private Label &amp; OEM Manufacturing</span>
+                <h2 class="section-title" data-i18n="oem_title">
                   Your Brand Colors. Your Mold Logo. Retail-Ready Packs.
                 </h2>
-                <p class="section-subtitle">
+                <p class="section-subtitle" data-i18n="oem_sub">
                   From direct dual-color molding to mold logo embossing and FSC-certified retail sleeves, our Ninh Binh factory handles everything in-house with caliper-verified QC.
                 </p>
                 <div class="services-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 26px; gap: 16px;">
                   <article class="service-card" style="padding: 20px;">
                     <div class="service-card__icon">01</div>
-                    <h3>Custom Dual-Color Molding</h3>
-                    <p>Combine custom brand colors independently for the ball body and the contoured X-rib grip.</p>
+                    <h3 data-i18n="oem_1_title">Custom Dual-Color Molding</h3>
+                    <p data-i18n="oem_1_desc">Combine custom brand colors independently for the ball body and the contoured X-rib grip.</p>
                   </article>
                   <article class="service-card" style="padding: 20px;">
                     <div class="service-card__icon">02</div>
-                    <h3>Mold-Embossed Branding</h3>
-                    <p>Permanent raised or debossed brand wordmark/paw logo right inside the center X-rib panel.</p>
+                    <h3 data-i18n="oem_2_title">Mold-Embossed Branding</h3>
+                    <p data-i18n="oem_2_desc">Permanent raised or debossed brand wordmark/paw logo right inside the center X-rib panel.</p>
                   </article>
                   <article class="service-card" style="padding: 20px;">
                     <div class="service-card__icon">03</div>
-                    <h3>2-Pack / 4-Pack Retail Boxes</h3>
-                    <p>Recyclable FSC kraft display sleeves, breathable mesh bags with header cards, and Amazon FBA FNSKU prep.</p>
+                    <h3 data-i18n="oem_3_title">2-Pack / 4-Pack Retail Boxes</h3>
+                    <p data-i18n="oem_3_desc">Recyclable FSC kraft display sleeves, breathable mesh bags with header cards, and Amazon FBA FNSKU prep.</p>
                   </article>
                   <article class="service-card" style="padding: 20px;">
                     <div class="service-card__icon">04</div>
-                    <h3>Exclusive Molds Under NDA</h3>
-                    <p>Need custom textures, whistle vents, or treat-dispensing cavities? Full CAD &amp; steel tooling under signed NDA.</p>
+                    <h3 data-i18n="oem_4_title">Exclusive Molds Under NDA</h3>
+                    <p data-i18n="oem_4_desc">Need custom textures, whistle vents, or treat-dispensing cavities? Full CAD &amp; steel tooling under signed NDA.</p>
                   </article>
                 </div>
                 <div style="margin-top: 26px; display: flex; gap: 12px; flex-wrap: wrap;">
@@ -359,10 +359,11 @@ const FAQS = [
                     type="button"
                     class="btn btn--brand js-open-quote"
                     data-product="Chopkii 4-Color Retail Value Pack & Custom OEM Kit"
+                    data-i18n="oem_cta_1"
                   >
                     Request Custom OEM Quote
                   </button>
-                  <a href="/services" class="btn btn--outline">View Full OEM Capabilities →</a>
+                  <a href="/services" class="btn btn--outline" data-i18n="oem_cta_2">View Full OEM Capabilities →</a>
                 </div>
               </div>
 
@@ -373,7 +374,7 @@ const FAQS = [
                     alt="Chopkii 65mm dog balls beside color swatches, kraft retail boxes, and stainless steel caliper"
                   />
                 </div>
-                <span class="origin-visual__caption">
+                <span class="origin-visual__caption" data-i18n="oem_caption">
                   Dual-Color Molding • 65mm Caliper QC • FSC Kraft Retail Boxes
                 </span>
               </div>
@@ -385,11 +386,11 @@ const FAQS = [
         <section id="quality" class="section section--dark">
           <div class="container">
             <div class="text-center">
-              <span class="eyebrow">Global Pet Toy Safety &amp; Factory Audits</span>
-              <h2 class="section-title">
+              <span class="eyebrow" data-i18n="qual_eyebrow">Global Pet Toy Safety &amp; Factory Audits</span>
+              <h2 class="section-title" data-i18n="qual_title">
                 Certified for US, EU, UK &amp; Global Retail Chains
               </h2>
-              <p class="section-subtitle">
+              <p class="section-subtitle" data-i18n="qual_sub">
                 Every batch of Chopkii dog fetch balls is compounded from non-toxic, lab-testable elastomers in our audited Vietnam facility.
               </p>
             </div>
@@ -397,35 +398,36 @@ const FAQS = [
             <div class="quality-grid">
               <div class="quality-card">
                 <span class="quality-card__tag">EN71 / ASTM</span>
-                <h3>Pet-Safe Toy Standards</h3>
-                <p>BPA-free, phthalate-free, and heavy-metal-free formulations engineered to pass EN71, ASTM F963, REACH, and CPSIA testing.</p>
+                <h3 data-i18n="qual_1_title">Pet-Safe Toy Standards</h3>
+                <p data-i18n="qual_1_desc">BPA-free, phthalate-free, and heavy-metal-free formulations engineered to pass EN71, ASTM F963, REACH, and CPSIA testing.</p>
               </div>
               <div class="quality-card">
                 <span class="quality-card__tag">BSCI / SEDEX</span>
-                <h3>Ethical Vietnam Factory</h3>
-                <p>Audited social compliance and fair labor manufacturing at our 2,000 m² Ninh Binh production facility.</p>
+                <h3 data-i18n="qual_2_title">Ethical Vietnam Factory</h3>
+                <p data-i18n="qual_2_desc">Audited social compliance and fair labor manufacturing at our 2,000 m² Ninh Binh production facility.</p>
               </div>
               <div class="quality-card">
                 <span class="quality-card__tag">ISO 9001</span>
-                <h3>Batch Rebound &amp; Tear QC</h3>
-                <p>Every production lot undergoes caliper diameter (±0.5mm), water-float, and drop-rebound inspection.</p>
+                <h3 data-i18n="qual_3_title">Batch Rebound &amp; Tear QC</h3>
+                <p data-i18n="qual_3_desc">Every production lot undergoes caliper diameter (±0.5mm), water-float, and drop-rebound inspection.</p>
               </div>
               <div class="quality-card">
                 <span class="quality-card__tag">WALMART FCCA</span>
-                <h3>Retail Chain Ready</h3>
-                <p>FCCA, SCS, and GSV supply-chain security standards with Certificate of Origin (Form E/D/EUR.1) for tariff savings.</p>
+                <h3 data-i18n="qual_4_title">Retail Chain Ready</h3>
+                <p data-i18n="qual_4_desc">FCCA, SCS, and GSV supply-chain security standards with Certificate of Origin (Form E/D/EUR.1) for tariff savings.</p>
               </div>
             </div>
 
             <div class="cta-banner">
               <div>
-                <h3>Ready to Launch Your Private-Label Dog Ball Line?</h3>
-                <p>Send us your target colors, compound, and pack count. Get factory FOB pricing in 24–72 hours and custom 65mm samples in 7–10 days.</p>
+                <h3 data-i18n="cta_banner_title">Ready to Launch Your Private-Label Dog Ball Line?</h3>
+                <p data-i18n="cta_banner_desc">Send us your target colors, compound, and pack count. Get factory FOB pricing in 24–72 hours and custom 65mm samples in 7–10 days.</p>
               </div>
               <button
                 type="button"
                 class="btn btn--brand js-open-quote"
                 data-product="Chopkii Dog Ball Toys — Full OEM Catalog & Sample Kit"
+                data-i18n="cta_banner_btn"
               >
                 Request Color Sample Kit
               </button>
@@ -437,9 +439,9 @@ const FAQS = [
         <section id="process" class="section section--cream">
           <div class="container">
             <div class="text-center">
-              <span class="eyebrow">Fast Mold-to-Export Workflow</span>
-              <h2 class="section-title">From Brief to Container Loading</h2>
-              <p class="section-subtitle">
+              <span class="eyebrow" data-i18n="proc_eyebrow">Fast Mold-to-Export Workflow</span>
+              <h2 class="section-title" data-i18n="proc_title">From Brief to Container Loading</h2>
+              <p class="section-subtitle" data-i18n="proc_sub">
                 Streamlined 6-step Vietnam B2B manufacturing with transparent milestones and English-fluent project coordinators.
               </p>
             </div>
@@ -447,33 +449,33 @@ const FAQS = [
             <div class="process-grid">
               <div class="process-step">
                 <div class="process-step__num">01</div>
-                <h4>Spec &amp; Color Brief</h4>
-                <p>Confirm 65mm (2.5") compound (Rubber / E-TPU / Glow), colors, logo embossing, and packaging specs. Quote in 24–72h.</p>
+                <h4 data-i18n="proc_1_title">Spec &amp; Color Brief</h4>
+                <p data-i18n="proc_1_desc">Confirm 65mm (2.5") compound (Rubber / E-TPU / Glow), colors, logo embossing, and packaging specs. Quote in 24–72h.</p>
               </div>
               <div class="process-step">
                 <div class="process-step__num">02</div>
-                <h4>Sample Molding</h4>
-                <p>Custom dual-color samples with your embossed logo produced in 7–10 days.</p>
+                <h4 data-i18n="proc_2_title">Sample Molding</h4>
+                <p data-i18n="proc_2_desc">Custom dual-color samples with your embossed logo produced in 7–10 days.</p>
               </div>
               <div class="process-step">
                 <div class="process-step__num">03</div>
-                <h4>Bounce &amp; Lab Sign-Off</h4>
-                <p>Verify rebound height, launcher fit, water buoyancy, and optional third-party EN71/ASTM lab testing before production.</p>
+                <h4 data-i18n="proc_3_title">Bounce &amp; Lab Sign-Off</h4>
+                <p data-i18n="proc_3_desc">Verify rebound height, launcher fit, water buoyancy, and optional third-party EN71/ASTM lab testing before production.</p>
               </div>
               <div class="process-step">
                 <div class="process-step__num">04</div>
-                <h4>Dual-Color Mass Molding</h4>
-                <p>Precision vulcanized compression &amp; injection molding with in-line color consistency and wall-thickness checks.</p>
+                <h4 data-i18n="proc_4_title">Dual-Color Mass Molding</h4>
+                <p data-i18n="proc_4_desc">Precision vulcanized compression &amp; injection molding with in-line color consistency and wall-thickness checks.</p>
               </div>
               <div class="process-step">
                 <div class="process-step__num">05</div>
-                <h4>100% QC &amp; Retail Packing</h4>
-                <p>Visual seam inspection, caliper sizing, and custom packing into kraft display sleeves, mesh packs, or FBA cartons.</p>
+                <h4 data-i18n="proc_5_title">100% QC &amp; Retail Packing</h4>
+                <p data-i18n="proc_5_desc">Visual seam inspection, caliper sizing, and custom packing into kraft display sleeves, mesh packs, or FBA cartons.</p>
               </div>
               <div class="process-step">
                 <div class="process-step__num">06</div>
-                <h4>Global Export Shipping</h4>
-                <p>Fast sea or air export from Vietnam (FOB Hai Phong or CIF) with full C/O &amp; customs documentation.</p>
+                <h4 data-i18n="proc_6_title">Global Export Shipping</h4>
+                <p data-i18n="proc_6_desc">Fast sea or air export from Vietnam (FOB Hai Phong or CIF) with full C/O &amp; customs documentation.</p>
               </div>
             </div>
           </div>
@@ -483,9 +485,9 @@ const FAQS = [
         <section id="faq" class="section section--sand">
           <div class="container">
             <div class="text-center">
-              <span class="eyebrow">Buyer Questions</span>
-              <h2 class="section-title">Dog Ball OEM &amp; Wholesale FAQs</h2>
-              <p class="section-subtitle">
+              <span class="eyebrow" data-i18n="faq_eyebrow">Buyer Questions</span>
+              <h2 class="section-title" data-i18n="faq_title">Dog Ball OEM &amp; Wholesale FAQs</h2>
+              <p class="section-subtitle" data-i18n="faq_sub">
                 Everything pet brands, distributors, and Amazon sellers ask before ordering custom dog fetch balls from Vietnam.
               </p>
             </div>
@@ -494,11 +496,11 @@ const FAQS = [
               {FAQS.map((item, idx) => (
                 <div class={`faq-item${idx === 0 ? " is-open" : ""}`}>
                   <button type="button" class="faq-q">
-                    <span>{item.q}</span>
+                    <span data-i18n={`faq_q_${idx + 1}`}>{item.q}</span>
                     <span class="faq-icon">+</span>
                   </button>
                   <div class="faq-a">
-                    <p>{item.a}</p>
+                    <p data-i18n={`faq_a_${idx + 1}`}>{item.a}</p>
                   </div>
                 </div>
               ))}
@@ -512,7 +514,7 @@ const FAQS = [
 
     <QuoteModal />
 
-    <script src="/i18n.js?v=20261209c" is:inline></script>
+    <script src="/i18n.js?v=20261209d" is:inline></script>
     <script src="/script.js?v=20261208c" is:inline></script>
     <script is:inline>
       (function () {
