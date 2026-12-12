@@ -112,6 +112,9 @@ function normalizeRawProduct(
     if (base.startsWith("/assets/balls/pkg-")) {
       return `${base}?v=pkg4`;
     }
+    if (base.startsWith("/assets/balls/ball-") && base.endsWith("-side.webp")) {
+      return `${base}?v=crinkle5`;
+    }
     if (base.startsWith("/assets/balls/ball-")) {
       return `${base}?v=crinkle4`;
     }
